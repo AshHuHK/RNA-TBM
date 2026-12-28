@@ -55,6 +55,7 @@ class Config:
     cache_dir: Path | str | None = None
     reuse_q: bool = True
     lib_dir: Path | str | None = None
+    pack_options: str | None = None
 
 class Assets:
     def __init__(self,path=None):

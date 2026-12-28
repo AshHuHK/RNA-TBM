@@ -1,0 +1,29 @@
+2026-12-28T17:40:47.719573+00:00 Queued paired_max
+Acquired {'name': 'paired_max', 'command': ['bench.py', 'paired_max', '4'], 'start': '2026-12-28T17:40:55.385360+00:00', 'pid': 4002287, 'cpu': [32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111], 'gpu': 0, 'lock': '/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase4_exec/audit/TIMING_LOCK', 'inode': 1549239429930022068, 't0': 32608674.37324377, 'cuda_visible_devices': '0', 'workers': 4}
+paired_max 0 A cold 8.9209 {'threads': 5, 'rss_kib': 5420976}
+paired_max 0 B cold 7.9767 {'threads': 6, 'rss_kib': 3716620}
+paired_max 1 B cold 8.1314 {'threads': 6, 'rss_kib': 3945236}
+paired_max 1 A cold 8.2799 {'threads': 5, 'rss_kib': 5310772}
+paired_max 2 A cold 8.3971 {'threads': 5, 'rss_kib': 5439152}
+paired_max 2 B cold 7.5521 {'threads': 6, 'rss_kib': 3948272}
+paired_max 0 A warmup 8.0225 {'threads': 5, 'rss_kib': 5436256}
+paired_max 0 A warm 5.0036 {'threads': 5, 'rss_kib': 5665552}
+paired_max 0 B warmup 7.1502 {'threads': 6, 'rss_kib': 3909460}
+paired_max 0 B warm 4.6600 {'threads': 6, 'rss_kib': 4083504}
+paired_max 1 B warmup 7.3187 {'threads': 6, 'rss_kib': 3944756}
+paired_max 1 B warm 4.3670 {'threads': 6, 'rss_kib': 3955112}
+paired_max 1 A warmup 8.0591 {'threads': 5, 'rss_kib': 5410576}
+paired_max 1 A warm 5.1370 {'threads': 5, 'rss_kib': 5763436}
+paired_max 2 A warmup 7.5729 {'threads': 5, 'rss_kib': 5422940}
+paired_max 2 A warm 5.4356 {'threads': 5, 'rss_kib': 5597600}
+paired_max 2 B warmup 6.8875 {'threads': 6, 'rss_kib': 3937280}
+paired_max 2 B warm 4.2708 {'threads': 6, 'rss_kib': 4082872}
+paired_max 3 B warmup 7.6049 {'threads': 6, 'rss_kib': 3928740}
+paired_max 3 B warm 4.6254 {'threads': 6, 'rss_kib': 4088812}
+paired_max 3 A warmup 8.0075 {'threads': 5, 'rss_kib': 5432372}
+paired_max 3 A warm 5.3516 {'threads': 5, 'rss_kib': 5747028}
+paired_max 4 A warmup 8.0368 {'threads': 5, 'rss_kib': 5447908}
+paired_max 4 A warm 5.6451 {'threads': 5, 'rss_kib': 5809552}
+paired_max 4 B warmup 7.6470 {'threads': 6, 'rss_kib': 3894756}
+paired_max 4 B warm 4.4198 {'threads': 6, 'rss_kib': 4080400}
+paired_max OK 179.58669804409146

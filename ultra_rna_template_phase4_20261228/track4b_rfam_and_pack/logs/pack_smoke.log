@@ -1,0 +1,4 @@
+2026-12-28T17:22:04.024572+00:00 wait pack_smoke
+2026-12-28T17:22:05.324343+00:00 begin pack_smoke
+{"backend": "cpu-exact", "contract": "FullEvidenceV1", "manifest": "smoke/5f3f73a7bb6645e2b32c4073b76bcbbc/run_manifest.json", "run_id": "5f3f73a7bb6645e2b32c4073b76bcbbc"}
+2026-12-28T17:22:09.837887+00:00 end pack_smoke True

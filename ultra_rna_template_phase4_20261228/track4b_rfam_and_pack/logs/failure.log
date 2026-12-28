@@ -1,0 +1,14 @@
+2026-12-28T17:19:52.423282+00:00 wait failure
+2026-12-28T17:20:12.831965+00:00 begin failure
+test_both_panels (test_dynamic.DynamicTests.test_both_panels) ... ok
+test_invalid (test_dynamic.DynamicTests.test_invalid) ... ok
+test_missing_ok (test_dynamic.DynamicTests.test_missing_ok) ... ok
+test_nonzero (test_dynamic.DynamicTests.test_nonzero) ... ok
+test_plan_and_ties (test_dynamic.DynamicTests.test_plan_and_ties) ... ok
+test_wrong_query (test_dynamic.DynamicTests.test_wrong_query) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.954s
+
+OK
+2026-12-28T17:20:15.448166+00:00 end failure True

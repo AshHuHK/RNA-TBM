@@ -1,0 +1,7 @@
+{
+  "cpu_ref": "off",
+  "pack_cpu_exact": "all",
+  "rfam_1w": "static",
+  "rfam_4w": "dynamic",
+  "std_only": "off"
+}

@@ -1,0 +1,39 @@
+2026-12-28T17:44:11.318213+00:00 wait release_tests
+2026-12-28T17:44:11.318897+00:00 begin release_tests
+test_backend (test_contracts.Contracts.test_backend) ... ok
+test_bad_contract (test_contracts.Contracts.test_bad_contract) ... ok
+test_bad_workers (test_contracts.Contracts.test_bad_workers) ... ok
+test_closed (test_contracts.Contracts.test_closed) ... ok
+test_fasta_only (test_contracts.Contracts.test_fasta_only) ... ok
+test_geometry_mode (test_contracts.Contracts.test_geometry_mode) ... ok
+test_invalid_api (test_contracts.Contracts.test_invalid_api) ... ok
+test_missing_cache (test_contracts.Contracts.test_missing_cache) ... ok
+test_missing_contract (test_contracts.Contracts.test_missing_contract) ... ok
+test_missing_geometry (test_contracts.Contracts.test_missing_geometry) ... ok
+test_missing_priors (test_contracts.Contracts.test_missing_priors) ... ok
+test_mode (test_contracts.Contracts.test_mode) ... ok
+test_no_option_abbreviation (test_contracts.Contracts.test_no_option_abbreviation) ... ok
+test_reject_wrong_type (test_contracts.Contracts.test_reject_wrong_type) ... ok
+test_rfam_mode (test_contracts.Contracts.test_rfam_mode) ... ok
+test_rfam_panel (test_contracts.Contracts.test_rfam_panel) ... ok
+test_cache_damage (test_contracts.Development.test_cache_damage) ... ok
+test_real_cpu_only_lease (test_contracts.Development.test_real_cpu_only_lease) ... ok
+test_reference_contracts (test_contracts.Development.test_reference_contracts) ... ok
+test_single_writer_lock (test_contracts.Development.test_single_writer_lock) ... ok
+test_both_panels (test_dynamic.DynamicTests.test_both_panels) ... ok
+test_invalid (test_dynamic.DynamicTests.test_invalid) ... ok
+test_missing_ok (test_dynamic.DynamicTests.test_missing_ok) ... ok
+test_nonzero (test_dynamic.DynamicTests.test_nonzero) ... ok
+test_plan_and_ties (test_dynamic.DynamicTests.test_plan_and_ties) ... ok
+test_wrong_query (test_dynamic.DynamicTests.test_wrong_query) ... ok
+test_parse (test_pack.PackTests.test_parse) ... ok
+test_query_isolation (test_pack.PackTests.test_query_isolation) ... ok
+test_rank_still_rejects_corrupt_map (test_pack.PackTests.test_rank_still_rejects_corrupt_map) ... ok
+test_svd_and_block_boundary (test_pack.PackTests.test_svd_and_block_boundary) ... ok
+test_two_tiers (test_pack.PackTests.test_two_tiers) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 8.720s
+
+OK
+2026-12-28T17:44:20.849608+00:00 end release_tests True

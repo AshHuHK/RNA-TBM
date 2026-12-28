@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ultra-rtbm"
-version = "0.3.0"
-description = "Auditable dev-panel replay for RNA template benchmarks"
+version = "0.4.0"
+description = "Auditable dev-panel replay and bit-exact CPU/GPU acceleration for RNA template benchmarks"
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.23"]
 
@@ -14,3 +14,6 @@ ultra-tbm = "ultra_rtbm.cli:main"
 
 [tool.setuptools]
 packages = ["ultra_rtbm"]
+
+[tool.setuptools.package-data]
+ultra_rtbm = ["lib4.sha256"]

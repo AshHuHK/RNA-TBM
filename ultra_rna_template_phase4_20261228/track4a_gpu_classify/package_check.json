@@ -1,0 +1,33 @@
+{
+  "changed_library_rejected": true,
+  "cleanup": true,
+  "lookup": true,
+  "missing_rejected": true,
+  "probe": "GPU 0 sm_89",
+  "reference_matches": [
+    {
+      "fields": 10,
+      "form": "index",
+      "index": 0,
+      "map_elements": 8165
+    },
+    {
+      "fields": 10,
+      "form": "key",
+      "index": 22,
+      "map_elements": 29412
+    },
+    {
+      "fields": 10,
+      "form": "record",
+      "index": 58,
+      "map_elements": 134552
+    }
+  ],
+  "relative_import": true,
+  "threads": {
+    "rss_kib": 1981664,
+    "threads": 4
+  },
+  "wrong_identity_rejected": true
+}

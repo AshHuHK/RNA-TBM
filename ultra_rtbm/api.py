@@ -75,6 +75,8 @@ class RTBMEngine:
             raise ValueError("workers must be 1 or 4")
         if type(self.config.reuse_q)!=bool:raise ValueError("reuse_q must be boolean")
         self._session=self._dispatch=self._geo=None
+        self._gpu=False
+        self._gpu_lib_dir=None
         self._slot=0
         self._closed=False
         self.last_manifest=None
@@ -90,6 +92,8 @@ class RTBMEngine:
             self._dispatch.close()
             self._dispatch=None
         self._session=None
+        self._gpu=False
+        self._gpu_lib_dir=None
         self._slot=0
     def close(self):
         if self._geo is not None:
@@ -123,10 +127,46 @@ class RTBMEngine:
         return self._session
     def _search(self,kind,keys,mode,backend,export):
         self._check()
-        if mode!="exact" or backend not in ("auto","cpu-exact","cpu-ref"):
+        if mode!="exact" or backend not in ("auto","cpu-exact","cpu-ref","cuda-exact"):
             raise ValueError("invalid exact search backend or mode")
         if kind not in ("full_evidence","std_only"):
             raise ValueError("explicit full_evidence or std_only required")
+        if backend=="cuda-exact":
+            from .gpu_classify_adapter import GPUDispatch,_path,CACHE_SHA,_backend
+            _backend(kind,mode)
+            if self._dispatch is not None and not self._gpu:
+                self._retire_search()
+            run=Run(self.config,"FullEvidenceV1",mode,backend)
+            from .search import finalize
+            with run.trace.span("prepare"):
+                session=self._prepare("cpu-exact")
+                lib_dir=self.config.lib_dir or os.environ.get("ULTRA_RTBM_CLASSIFY_LIB_DIR") or (session.assets.p2.parent/"phase4_exec/track4a_gpu_classify")
+                if not self._gpu:
+                    self._dispatch=GPUDispatch(self.config.workers,[session],lib_dir=lib_dir)
+                    self._gpu=True
+                    self._gpu_lib_dir=lib_dir
+                indices=session.indices(keys)
+                d=self._dispatch
+            with run.trace.span("execute"):
+                rows,work_s,peaks=d.run(0,kind,indices,run.out)
+            with run.trace.span("validate_and_output"):
+                records,arrays,hashes=finalize(session,indices,kind,rows,run.out,export)
+            manifest=run.finish(backend,session.assets,hashes,workers=d.n,requested_workers=d.requested,
+                    setup=session.setup,rss_peak_kib=peaks,reuse_q=self.config.reuse_q,
+                    query_keys=[r['key']for r in records],worker_s=work_s,
+                    scheduling="dynamic" if d.n>1 else "static",
+                    cache_dir=str(session.config.cache_dir) if session.config.cache_dir else None,
+                    cache_source=("explicit" if self.config.cache_dir else
+                                  "accepted_default" if session.config.cache_dir else "none"),
+                    mmap_manifest_sha256=CACHE_SHA,resources=d.peaks,
+                    gpu_libs={k:digest(_path(k,self._gpu_lib_dir)) for k in ("libclassify4.so","libfinish4.so")})
+            self.last_manifest=manifest
+            return FullEvidenceV1(run.out,manifest,records)
+        if self._gpu:
+            raise RuntimeError("use a fresh CPU process for a CPU worker pool")
+        from .pack_opt_adapter import parse
+        if self.config.pack_options is not None and parse(self.config.pack_options) and (kind!="full_evidence" or backend=="cpu-ref"):
+            raise ValueError("pack optimization requires full_evidence and an optimized backend")
         cls=FullEvidenceV1 if kind=="full_evidence" else StandardV1
         run=Run(self.config,cls.__name__,mode,backend)
         from .search import Dispatch,finalize
@@ -142,6 +182,7 @@ class RTBMEngine:
             records,arrays,hashes=finalize(session,indices,kind,rows,run.out,export)
         manifest=run.finish(resolved,session.assets,hashes,workers=self.config.workers,setup=session.setup,
                 rss_peak_kib=peaks,reuse_q=self.config.reuse_q and cls is FullEvidenceV1,
+                pack_options=list(session.parts) if cls is FullEvidenceV1 else [],
                 query_keys=[r['key']for r in records],worker_s=work_s,
                 scheduling='dynamic' if cls is FullEvidenceV1 and self.config.workers==4 else 'static',
                 cache_dir=str(session.config.cache_dir) if session.config.cache_dir else None,
@@ -154,7 +195,7 @@ class RTBMEngine:
         return self._search("full_evidence",keys,mode,backend,False)
     def search_std(self,keys:Sequence[str]|None=None,*,mode:Literal["exact"]="exact",backend="auto",export=False)->StandardV1:
         return self._search("std_only",keys,mode,backend,export)
-    def rfam(self,panel:Literal["dev60","dev240"],*,mode:Literal["exact"]="exact",backend="auto")->RfamEvidenceV1:
+    def rfam(self,panel:Literal["dev60","dev240"],*,mode:Literal["exact"]="exact",backend="auto",schedule:Literal["static","dynamic"]|None=None)->RfamEvidenceV1:
         self._check()
         if mode!="exact" or backend not in ("auto","infernal-cpu") or panel not in ("dev60","dev240"):
             raise ValueError("invalid rfam panel, mode or backend")
@@ -162,8 +203,8 @@ class RTBMEngine:
         run=Run(self.config,"RfamEvidenceV1",mode,backend)
         from . import rfam
         assets=self._assets()
-        stats=rfam.execute(assets,panel,self.config.workers,run.out,run.trace)
-        self.last_manifest=run.finish("infernal-cpu",assets,stats['hashes'],panel=panel,stats=stats,workers=self.config.workers)
+        stats=rfam.execute(assets,panel,self.config.workers,run.out,run.trace,schedule)
+        self.last_manifest=run.finish("infernal-cpu",assets,stats['hashes'],panel=panel,stats=stats,schedule=stats["schedule"],workers=self.config.workers)
         return RfamEvidenceV1(run.out,self.last_manifest,stats)
     def build_cache(self,directory:Path|str|None=None)->CacheManifestV1:
         self._check()

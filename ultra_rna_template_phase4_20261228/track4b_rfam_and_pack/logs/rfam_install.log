@@ -1,0 +1,29 @@
+2026-12-28T17:18:28.379883+00:00 wait rfam_install
+2026-12-28T17:18:28.380679+00:00 begin rfam_install
+Processing /inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase4_exec/track4b_rfam_and_pack/offline/site-source
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: ultra-rtbm
+  Building wheel for ultra-rtbm (pyproject.toml): started
+  Building wheel for ultra-rtbm (pyproject.toml): finished with status 'done'
+  Created wheel for ultra-rtbm: filename=ultra_rtbm-0.3.0-py3-none-any.whl size=40250 sha256=f63b6cfeb3211f6e4a81122ae3931a1233d800b4cd0b7e1a8b8ef83489d53377
+  Stored in directory: /inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase4_exec/track4b_rfam_and_pack/tmp/pip/wheels/8e/5e/64/ed3f7cbadde0329560b52b6db4ea2399086b0d157dbf940752
+Successfully built ultra-rtbm
+Installing collected packages: ultra-rtbm
+Successfully installed ultra-rtbm-0.3.0
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+usage: ultra-tbm rfam [-h] [--manifest MANIFEST] [--out-dir OUT_DIR]
+                      [--workers {1,4}] [--mode {exact}]
+                      [--backend {auto,infernal-cpu}]
+                      [--schedule {static,dynamic}] --panel {dev60,dev240}
+
+options:
+  -h, --help            show this help message and exit
+  --manifest MANIFEST   Phase 3 asset manifest (or ULTRA_RTBM_MANIFEST)
+  --out-dir OUT_DIR, --output OUT_DIR
+  --workers {1,4}
+  --mode {exact}
+  --backend {auto,infernal-cpu}
+  --schedule {static,dynamic}
+  --panel {dev60,dev240}
+2026-12-28T17:18:32.057352+00:00 end rfam_install True

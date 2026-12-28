@@ -1,0 +1,29 @@
+2026-12-28T17:31:38.306397+00:00 Queued paired_one_ok
+Acquired {'name': 'paired_one_ok', 'command': ['bench.py', 'paired_one_ok', '1'], 'start': '2026-12-28T17:36:19.973084+00:00', 'pid': 3964673, 'cpu': [32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111], 'gpu': 0, 'lock': '/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase4_exec/audit/TIMING_LOCK', 'inode': 1549239429930022068, 't0': 32608398.960985996, 'cuda_visible_devices': '0', 'workers': 1}
+paired_one_ok 0 A cold 8.8669 {'threads': 5, 'rss_kib': 5393512}
+paired_one_ok 0 B cold 14.2236 {'threads': 4, 'rss_kib': 2000836}
+paired_one_ok 1 B cold 16.5238 {'threads': 4, 'rss_kib': 2001780}
+paired_one_ok 1 A cold 8.1857 {'threads': 5, 'rss_kib': 5267008}
+paired_one_ok 2 A cold 8.0138 {'threads': 5, 'rss_kib': 5437316}
+paired_one_ok 2 B cold 14.1142 {'threads': 4, 'rss_kib': 2000152}
+paired_one_ok 0 A warmup 7.6559 {'threads': 5, 'rss_kib': 5389816}
+paired_one_ok 0 A warm 5.2117 {'threads': 5, 'rss_kib': 5530920}
+paired_one_ok 0 B warmup 13.4699 {'threads': 4, 'rss_kib': 2000596}
+paired_one_ok 0 B warm 10.2444 {'threads': 4, 'rss_kib': 2000812}
+paired_one_ok 1 B warmup 14.1706 {'threads': 4, 'rss_kib': 1999440}
+paired_one_ok 1 B warm 13.9310 {'threads': 4, 'rss_kib': 1999660}
+paired_one_ok 1 A warmup 7.9149 {'threads': 5, 'rss_kib': 5490764}
+paired_one_ok 1 A warm 5.2671 {'threads': 5, 'rss_kib': 5819136}
+paired_one_ok 2 A warmup 7.2739 {'threads': 5, 'rss_kib': 5289624}
+paired_one_ok 2 A warm 5.3788 {'threads': 5, 'rss_kib': 5793932}
+paired_one_ok 2 B warmup 13.6553 {'threads': 4, 'rss_kib': 2066760}
+paired_one_ok 2 B warm 10.5969 {'threads': 4, 'rss_kib': 2067012}
+paired_one_ok 3 B warmup 14.5575 {'threads': 4, 'rss_kib': 2001936}
+paired_one_ok 3 B warm 10.9662 {'threads': 4, 'rss_kib': 2001984}
+paired_one_ok 3 A warmup 7.7132 {'threads': 5, 'rss_kib': 5428360}
+paired_one_ok 3 A warm 5.0959 {'threads': 5, 'rss_kib': 5472252}
+paired_one_ok 4 A warmup 7.8169 {'threads': 5, 'rss_kib': 5395000}
+paired_one_ok 4 A warm 5.2216 {'threads': 5, 'rss_kib': 5490864}
+paired_one_ok 4 B warmup 14.9392 {'threads': 4, 'rss_kib': 2000416}
+paired_one_ok 4 B warm 11.3085 {'threads': 4, 'rss_kib': 2000464}
+paired_one_ok OK 267.46023965626955

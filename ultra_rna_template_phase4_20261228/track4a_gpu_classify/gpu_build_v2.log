@@ -1,0 +1,92 @@
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Tue_May_27_02:21:03_PDT_2025
+Cuda compilation tools, release 12.9, V12.9.86
+Build cuda_12.9.r12.9/compiler.36037853_0
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b517advanceILi24ELi1ELb1EEEvPKNS_4TaskEiPKvPfPhPKh' for 'sm_89'
+ptxas info    : Function properties for _ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b517advanceILi24ELi1ELb1EEEvPKNS_4TaskEiPKvPfPhPKh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 0 barriers, 400 bytes cmem[0]
+ptxas info    : Compile time = 37.216 ms
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b519backtrackILi24EEEvPKNS_4TaskEiPKhPiS5_' for 'sm_89'
+ptxas info    : Function properties for _ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b519backtrackILi24EEEvPKNS_4TaskEiPKhPiS5_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 18 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 6.559 ms
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b517advanceILi16ELi1ELb1EEEvPKNS_4TaskEiPKvPfPhPKh' for 'sm_89'
+ptxas info    : Function properties for _ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b517advanceILi16ELi1ELb1EEEvPKNS_4TaskEiPKvPfPhPKh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 80 registers, used 0 barriers, 400 bytes cmem[0]
+ptxas info    : Compile time = 28.457 ms
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b519backtrackILi16EEEvPKNS_4TaskEiPKhPiS5_' for 'sm_89'
+ptxas info    : Function properties for _ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b519backtrackILi16EEEvPKNS_4TaskEiPKhPiS5_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 18 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 8.333 ms
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b517advanceILi8ELi1ELb1EEEvPKNS_4TaskEiPKvPfPhPKh' for 'sm_89'
+ptxas info    : Function properties for _ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b517advanceILi8ELi1ELb1EEEvPKNS_4TaskEiPKvPfPhPKh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 55 registers, used 0 barriers, 400 bytes cmem[0]
+ptxas info    : Compile time = 17.510 ms
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b519backtrackILi8EEEvPKNS_4TaskEiPKhPiS5_' for 'sm_89'
+ptxas info    : Function properties for _ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b519backtrackILi8EEEvPKNS_4TaskEiPKhPiS5_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 18 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 6.473 ms
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b517advanceILi4ELi1ELb1EEEvPKNS_4TaskEiPKvPfPhPKh' for 'sm_89'
+ptxas info    : Function properties for _ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b517advanceILi4ELi1ELb1EEEvPKNS_4TaskEiPKvPfPhPKh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers, 400 bytes cmem[0]
+ptxas info    : Compile time = 10.359 ms
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b519backtrackILi4EEEvPKNS_4TaskEiPKhPiS5_' for 'sm_89'
+ptxas info    : Function properties for _ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b519backtrackILi4EEEvPKNS_4TaskEiPKhPiS5_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 18 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 8.905 ms
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b517advanceILi2ELi1ELb1EEEvPKNS_4TaskEiPKvPfPhPKh' for 'sm_89'
+ptxas info    : Function properties for _ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b517advanceILi2ELi1ELb1EEEvPKNS_4TaskEiPKvPfPhPKh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers, 400 bytes cmem[0]
+ptxas info    : Compile time = 14.022 ms
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b519backtrackILi2EEEvPKNS_4TaskEiPKhPiS5_' for 'sm_89'
+ptxas info    : Function properties for _ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b519backtrackILi2EEEvPKNS_4TaskEiPKhPiS5_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 18 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 6.378 ms
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b517advanceILi1ELi1ELb1EEEvPKNS_4TaskEiPKvPfPhPKh' for 'sm_89'
+ptxas info    : Function properties for _ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b517advanceILi1ELi1ELb1EEEvPKNS_4TaskEiPKvPfPhPKh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 34 registers, used 0 barriers, 400 bytes cmem[0]
+ptxas info    : Compile time = 15.349 ms
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b519backtrackILi1EEEvPKNS_4TaskEiPKhPiS5_' for 'sm_89'
+ptxas info    : Function properties for _ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b519backtrackILi1EEEvPKNS_4TaskEiPKhPiS5_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 16 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 8.328 ms
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b516narrowENS_4WorkE' for 'sm_89'
+ptxas info    : Function properties for _ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b516narrowENS_4WorkE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, used 0 barriers, 464 bytes cmem[0]
+ptxas info    : Compile time = 3.157 ms
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b517scatterENS_4BankENS_4WorkE' for 'sm_89'
+ptxas info    : Function properties for _ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b517scatterENS_4BankENS_4WorkE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers, 512 bytes cmem[0]
+ptxas info    : Compile time = 4.230 ms
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b516settleENS_4BankENS_4WorkEi' for 'sm_89'
+ptxas info    : Function properties for _ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b516settleENS_4BankENS_4WorkEi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 24 registers, used 0 barriers, 516 bytes cmem[0]
+ptxas info    : Compile time = 6.512 ms
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b518originalENS_4WorkE' for 'sm_89'
+ptxas info    : Function properties for _ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b518originalENS_4WorkE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 18 registers, used 0 barriers, 464 bytes cmem[0]
+ptxas info    : Compile time = 2.882 ms
+ptxas info    : Compiling entry function '_ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b518corridorENS_4BankENS_4WorkE' for 'sm_89'
+ptxas info    : Function properties for _ZN44_GLOBAL__N__513b83f6_11_classify_cu_fea95b518corridorENS_4BankENS_4WorkE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 60 registers, used 0 barriers, 512 bytes cmem[0], 16 bytes cmem[2]
+ptxas info    : Compile time = 41.928 ms
+1b77e0bb7bdd3a2a91672b6ae8dec306a9bf6b253b7bdead337cc5cc2e2f1a0e  libclassify4.so

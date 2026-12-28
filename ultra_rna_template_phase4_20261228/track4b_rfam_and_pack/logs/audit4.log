@@ -1,0 +1,4 @@
+2026-12-28T17:30:04.827516+00:00 wait rfam-files-and-4w-summary
+2026-12-28T17:30:09.811111+00:00 begin rfam-files-and-4w-summary
+{'warm': -0.016966130955628822, 'paired': -0.007165693981540433, 'key_p95': 0.013814079091383435, 'cold': 0.029588015669418377} True {'dynamic_batches': 364, 'by_panel': {'dev240': 276, 'dev60': 88}, 'logs_ok': 364, 'tables_ok': 364}
+2026-12-28T17:30:10.041536+00:00 end rfam-files-and-4w-summary True

@@ -1,0 +1,13 @@
+2026-12-28T17:30:26.517662+00:00 Queued paired_one
+Acquired {'name': 'paired_one', 'command': ['bench.py', 'paired_one', '1'], 'start': '2026-12-28T17:31:12.521545+00:00', 'pid': 3959362, 'cpu': [32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111], 'gpu': 0, 'lock': '/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase4_exec/audit/TIMING_LOCK', 'inode': 1549239429930022068, 't0': 32608091.50945421, 'cuda_visible_devices': '0', 'workers': 1}
+paired_one FAILED 9.127404656261206
+Traceback (most recent call last):
+  File "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase4_exec/track4a_gpu_classify/bench.py", line 109, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase4_exec/track4a_gpu_classify/bench.py", line 95, in main
+    trial(rec['name'],rec['workers'],*schedule()[step],float(sys.argv[2]))
+  File "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase4_exec/track4a_gpu_classify/bench.py", line 46, in trial
+    assert len(pids)==count-1 and sum(meta['rss_peak_kib'])<64*1024**2
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

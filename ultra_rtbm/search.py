@@ -33,6 +33,9 @@ class Session:
             self.setup=native.attach(self.e)
         else:
             self.setup={}
+        from .pack_opt_adapter import parse, PackAdapter
+        self.parts=parse(config.pack_options) if self.fast else ()
+        self.packer=PackAdapter(self.e) if self.parts else None
         self.setup.update(init_s=t1-t,ready_s=now()-t)
     def indices(self,keys:Sequence[str] | None):
         if keys is None:return list(range(len(self.keys)))
@@ -50,7 +53,10 @@ class Session:
             if self.fast:e.counts.fill(0)
             result=None
             if task.kind=="full_evidence":
-                stats=reference.full(e,a,task.output,self.config.reuse_q)
+                if self.packer is not None:
+                    stats=self.packer.full(a,task.output,self.config.reuse_q,self.parts)
+                else:
+                    stats=reference.full(e,a,task.output,self.config.reuse_q)
                 if stats["scanned"]!=a["n_eligible_chains"]:
                     raise ValueError("incomplete evidence")
             elif task.kind=="std_only":

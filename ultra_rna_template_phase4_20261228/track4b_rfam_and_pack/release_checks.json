@@ -1,0 +1,67 @@
+{
+  "controls": {
+    "cpu_only": true,
+    "duplicate_rejected": true,
+    "flags": [
+      "off",
+      "all with no-reuse-q",
+      "uid,features"
+    ],
+    "smoke_files": 6,
+    "source_files_exact": 18
+  },
+  "cpu": [
+    {
+      "files_equal": 240,
+      "full": "b3a27bfbea1d45c0b24cdc0cd0c95450",
+      "n": 4,
+      "pack": [
+        "uid",
+        "nominate",
+        "medoid",
+        "features",
+        "fill"
+      ],
+      "std": "6138bb56fbe7431d8478ce38d71849f1"
+    },
+    {
+      "files_equal": 240,
+      "full": "06a8753aa467453c835acc89064bc61a",
+      "n": 1,
+      "pack": [
+        "uid",
+        "nominate",
+        "medoid",
+        "features",
+        "fill"
+      ],
+      "std": "4615954715714678a42670ca7e649c84"
+    }
+  ],
+  "rfam": [
+    {
+      "empty": 35,
+      "n": 4,
+      "outputs_equal": 4,
+      "panel": "dev60",
+      "run": "34cd7420ded940cfa88792ea9b0c3fe8",
+      "schedule": "dynamic"
+    },
+    {
+      "empty": 172,
+      "n": 4,
+      "outputs_equal": 4,
+      "panel": "dev240",
+      "run": "593c1d2af4e9481f946d7a588edd3179",
+      "schedule": "dynamic"
+    },
+    {
+      "empty": 35,
+      "n": 1,
+      "outputs_equal": 4,
+      "panel": "dev60",
+      "run": "4f8a9f7087a94ed0acebbc9345f66d30",
+      "schedule": "static"
+    }
+  ]
+}

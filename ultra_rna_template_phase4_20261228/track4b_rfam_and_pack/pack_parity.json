@@ -1,0 +1,1065 @@
+{
+  "bad": 0,
+  "batches": 30,
+  "details": {
+    "1_all_A": {
+      "bad": 0,
+      "details": {
+        "evidence/components": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 212319,
+          "files": 60
+        },
+        "evidence/decision": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/eligible_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 83903,
+          "files": 60
+        },
+        "evidence/feature_values": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 18270,
+          "files": 60
+        },
+        "evidence/four_maps": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 421728,
+          "files": 60
+        },
+        "evidence/n_aligned": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/n_direct": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/n_match": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/n_usable": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/nominated_rank": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/nominated_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/nominated_tier": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/pair_map": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 5935951,
+          "files": 60
+        },
+        "evidence/raw_cos": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 105432,
+          "files": 60
+        },
+        "evidence/reasons": {
+          "bad": 0,
+          "dtype": "<u2",
+          "elements": 770400,
+          "files": 60
+        },
+        "evidence/retrieval": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/retrieval_rank": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/retrieval_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/scores": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/selected_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 497,
+          "files": 60
+        },
+        "evidence/tier": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 70773,
+          "files": 60
+        },
+        "output/align_conf": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/align_coverage": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/atom_mask": {
+          "bad": 0,
+          "dtype": "|b1",
+          "elements": 173596,
+          "files": 60
+        },
+        "output/coords": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 520788,
+          "files": 60
+        },
+        "output/cos_conf": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/coverage": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/frame_axes": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 390591,
+          "files": 60
+        },
+        "output/frame_mask": {
+          "bad": 0,
+          "dtype": "|b1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/frame_origin": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 130197,
+          "files": 60
+        },
+        "output/frame_source": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/map_support": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/mapped_mask": {
+          "bad": 0,
+          "dtype": "|b1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/seq_id": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/t3_score": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/template_aatype": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/template_index": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 43399,
+          "files": 60
+        }
+      },
+      "elements": 9754681,
+      "fields": 37,
+      "files": 180,
+      "ledgers": 60,
+      "run": "5ab96d6005014e848812a44af8cf0b7a"
+    },
+    "1_default_S": {
+      "bad": 0,
+      "details": {
+        "output/feature_values": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 18000,
+          "files": 60
+        },
+        "output/four_maps": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 412720,
+          "files": 60
+        },
+        "output/nominated_rank": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1200,
+          "files": 60
+        },
+        "output/nominated_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1200,
+          "files": 60
+        },
+        "output/nominated_tier": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 1200,
+          "files": 60
+        },
+        "output/raw_cos": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 103180,
+          "files": 60
+        },
+        "output/retrieval_rank": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1200,
+          "files": 60
+        },
+        "output/scores": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 1200,
+          "files": 60
+        },
+        "output/selected_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 480,
+          "files": 60
+        }
+      },
+      "elements": 540380,
+      "fields": 9,
+      "files": 60,
+      "ledgers": 0,
+      "run": "2fc64f3777f545ec952653e600be0795"
+    },
+    "1_off_A": {
+      "bad": 0,
+      "details": {
+        "evidence/components": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 212319,
+          "files": 60
+        },
+        "evidence/decision": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/eligible_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 83903,
+          "files": 60
+        },
+        "evidence/feature_values": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 18270,
+          "files": 60
+        },
+        "evidence/four_maps": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 421728,
+          "files": 60
+        },
+        "evidence/n_aligned": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/n_direct": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/n_match": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/n_usable": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/nominated_rank": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/nominated_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/nominated_tier": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/pair_map": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 5935951,
+          "files": 60
+        },
+        "evidence/raw_cos": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 105432,
+          "files": 60
+        },
+        "evidence/reasons": {
+          "bad": 0,
+          "dtype": "<u2",
+          "elements": 770400,
+          "files": 60
+        },
+        "evidence/retrieval": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/retrieval_rank": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/retrieval_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/scores": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/selected_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 497,
+          "files": 60
+        },
+        "evidence/tier": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 70773,
+          "files": 60
+        },
+        "output/align_conf": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/align_coverage": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/atom_mask": {
+          "bad": 0,
+          "dtype": "|b1",
+          "elements": 173596,
+          "files": 60
+        },
+        "output/coords": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 520788,
+          "files": 60
+        },
+        "output/cos_conf": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/coverage": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/frame_axes": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 390591,
+          "files": 60
+        },
+        "output/frame_mask": {
+          "bad": 0,
+          "dtype": "|b1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/frame_origin": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 130197,
+          "files": 60
+        },
+        "output/frame_source": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/map_support": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/mapped_mask": {
+          "bad": 0,
+          "dtype": "|b1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/seq_id": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/t3_score": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/template_aatype": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/template_index": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 43399,
+          "files": 60
+        }
+      },
+      "elements": 9754681,
+      "fields": 37,
+      "files": 180,
+      "ledgers": 60,
+      "run": "3dfc34372aeb449d88e448a83b8fc3ea"
+    },
+    "4_all_A": {
+      "bad": 0,
+      "details": {
+        "evidence/components": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 212319,
+          "files": 60
+        },
+        "evidence/decision": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/eligible_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 83903,
+          "files": 60
+        },
+        "evidence/feature_values": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 18270,
+          "files": 60
+        },
+        "evidence/four_maps": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 421728,
+          "files": 60
+        },
+        "evidence/n_aligned": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/n_direct": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/n_match": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/n_usable": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/nominated_rank": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/nominated_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/nominated_tier": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/pair_map": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 5935951,
+          "files": 60
+        },
+        "evidence/raw_cos": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 105432,
+          "files": 60
+        },
+        "evidence/reasons": {
+          "bad": 0,
+          "dtype": "<u2",
+          "elements": 770400,
+          "files": 60
+        },
+        "evidence/retrieval": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/retrieval_rank": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/retrieval_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/scores": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/selected_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 497,
+          "files": 60
+        },
+        "evidence/tier": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 70773,
+          "files": 60
+        },
+        "output/align_conf": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/align_coverage": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/atom_mask": {
+          "bad": 0,
+          "dtype": "|b1",
+          "elements": 173596,
+          "files": 60
+        },
+        "output/coords": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 520788,
+          "files": 60
+        },
+        "output/cos_conf": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/coverage": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/frame_axes": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 390591,
+          "files": 60
+        },
+        "output/frame_mask": {
+          "bad": 0,
+          "dtype": "|b1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/frame_origin": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 130197,
+          "files": 60
+        },
+        "output/frame_source": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/map_support": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/mapped_mask": {
+          "bad": 0,
+          "dtype": "|b1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/seq_id": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/t3_score": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/template_aatype": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/template_index": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 43399,
+          "files": 60
+        }
+      },
+      "elements": 9754681,
+      "fields": 37,
+      "files": 180,
+      "ledgers": 60,
+      "run": "3627b6632e7d415eb66044d87314d0aa"
+    },
+    "4_default_S": {
+      "bad": 0,
+      "details": {
+        "output/feature_values": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 18000,
+          "files": 60
+        },
+        "output/four_maps": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 412720,
+          "files": 60
+        },
+        "output/nominated_rank": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1200,
+          "files": 60
+        },
+        "output/nominated_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1200,
+          "files": 60
+        },
+        "output/nominated_tier": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 1200,
+          "files": 60
+        },
+        "output/raw_cos": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 103180,
+          "files": 60
+        },
+        "output/retrieval_rank": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1200,
+          "files": 60
+        },
+        "output/scores": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 1200,
+          "files": 60
+        },
+        "output/selected_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 480,
+          "files": 60
+        }
+      },
+      "elements": 540380,
+      "fields": 9,
+      "files": 60,
+      "ledgers": 0,
+      "run": "fe727625b1a3498c8c416450cde4117c"
+    },
+    "4_off_A": {
+      "bad": 0,
+      "details": {
+        "evidence/components": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 212319,
+          "files": 60
+        },
+        "evidence/decision": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/eligible_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 83903,
+          "files": 60
+        },
+        "evidence/feature_values": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 18270,
+          "files": 60
+        },
+        "evidence/four_maps": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 421728,
+          "files": 60
+        },
+        "evidence/n_aligned": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/n_direct": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/n_match": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/n_usable": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/nominated_rank": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/nominated_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/nominated_tier": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/pair_map": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 5935951,
+          "files": 60
+        },
+        "evidence/raw_cos": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 105432,
+          "files": 60
+        },
+        "evidence/reasons": {
+          "bad": 0,
+          "dtype": "<u2",
+          "elements": 770400,
+          "files": 60
+        },
+        "evidence/retrieval": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/retrieval_rank": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/retrieval_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/scores": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/selected_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 497,
+          "files": 60
+        },
+        "evidence/tier": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 70773,
+          "files": 60
+        },
+        "output/align_conf": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/align_coverage": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/atom_mask": {
+          "bad": 0,
+          "dtype": "|b1",
+          "elements": 173596,
+          "files": 60
+        },
+        "output/coords": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 520788,
+          "files": 60
+        },
+        "output/cos_conf": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/coverage": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/frame_axes": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 390591,
+          "files": 60
+        },
+        "output/frame_mask": {
+          "bad": 0,
+          "dtype": "|b1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/frame_origin": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 130197,
+          "files": 60
+        },
+        "output/frame_source": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/map_support": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/mapped_mask": {
+          "bad": 0,
+          "dtype": "|b1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/seq_id": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/t3_score": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/template_aatype": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/template_index": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 43399,
+          "files": 60
+        }
+      },
+      "elements": 9754681,
+      "fields": 37,
+      "files": 180,
+      "ledgers": 60,
+      "run": "400fe90d72994736bd7e6e1b3f8f71f5"
+    }
+  },
+  "files_compared": 5160,
+  "full_batches": 28,
+  "std_batches": 2
+}

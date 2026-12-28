@@ -21,11 +21,14 @@ def parser():
         if mode:x.add_argument("--mode",choices=[mode],default=mode)
         x.add_argument("--backend",choices=backends or ["cpu"],default=backends[0] if backends else "cpu")
         return x
-    x=base("search","exact",["auto","cpu-exact","cpu-ref"])
+    x=base("search","exact",["auto","cpu-exact","cpu-ref","cuda-exact"])
     x.add_argument("--contract",required=True,choices=["full_evidence","std_only"])
     x.add_argument("--key",action="append",dest="keys",help="frozen dev60 key, repeat for a batch, default all")
     x.add_argument("--no-reuse-q",action="store_true")
+    x.add_argument("--pack",dest="pack_options",help="full_evidence only: off, all, or comma-separated uid,nominate,medoid,features,fill")
+    x.add_argument("--lib-dir",type=Path,help="optional library directory for explicit cuda-exact")
     x=base("rfam","exact",["auto","infernal-cpu"])
+    x.add_argument("--schedule",choices=["static","dynamic"])
     x.add_argument("--panel",choices=["dev60","dev240"],required=True)
     x=base("search3d","deterministic",["auto","cpu4","cuda"])
     x.add_argument("--panel",required=True,type=Path)
@@ -41,7 +44,7 @@ def main(argv=None):
         os.environ[k]="1"
     config=Config(manifest=args.manifest,out_dir=args.out_dir,workers=getattr(args,"workers",4),
                   cache_dir=getattr(args,"cache_dir",None),reuse_q=not getattr(args,"no_reuse_q",False),
-                  lib_dir=getattr(args,"lib_dir",None))
+                  lib_dir=getattr(args,"lib_dir",None),pack_options=getattr(args,"pack_options",None))
     try:
         with RTBMEngine(config,use_default_cache=not getattr(args,"no_cache",False)) as engine:
             if args.cmd=="search":
@@ -50,7 +53,7 @@ def main(argv=None):
                 else:
                     engine.search_std(args.keys,mode=args.mode,backend=args.backend,export=True)
             elif args.cmd=="rfam":
-                engine.rfam(args.panel,mode=args.mode,backend=args.backend)
+                engine.rfam(args.panel,mode=args.mode,backend=args.backend,schedule=args.schedule)
             elif args.cmd=="search3d":
                 engine.search3d(args.panel,mode=args.mode,backend=args.backend,audit=args.audit,export=True)
             elif args.cmd=="build-cache":

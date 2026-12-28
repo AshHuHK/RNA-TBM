@@ -1,0 +1,51 @@
+{
+  "audit_differences": 0,
+  "files": {
+    "deep": true,
+    "elements": 9754681,
+    "fields": 37,
+    "files": 180,
+    "keys": 60,
+    "paths": 5935951
+  },
+  "high": {
+    "assets": 585183452,
+    "dev": 3806408924,
+    "hi": 6793134080,
+    "rss_kib": 2069460,
+    "slot_used": 525513488,
+    "threads": 4
+  },
+  "measures": {
+    "compute": 33329.73552799225,
+    "d2h": 2.4201279655098915,
+    "h2d": 22.866047970950603,
+    "meta": 27504672,
+    "returned": 11871902,
+    "sp": 520771024,
+    "uid_pairs": 19728
+  },
+  "positions": [
+    5935951,
+    5750838,
+    4771010
+  ],
+  "scope": "cor + every active scoring matrix, affine FP32 score, int32 traceback, stop tags, final int16 map",
+  "steps": [
+    70773,
+    69152,
+    54017
+  ],
+  "stops": [
+    1380,
+    241,
+    11,
+    15124,
+    54017
+  ],
+  "wave_cells": [
+    603032992,
+    584487916,
+    502256327
+  ]
+}

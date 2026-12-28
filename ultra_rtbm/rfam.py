@@ -1,13 +1,15 @@
 """Run the unmodified Infernal executables. No prefiltering or query-result caches."""
-from . import _infernal as impl
+from . import _infernal as impl, rfam_dynamic_adapter as scheduler
 from .assets import digest, load, save
 
-def execute(assets,panel,workers,out,tracer):
+def execute(assets,panel,workers,out,tracer,schedule=None):
+    if schedule is None:schedule=scheduler.default_schedule(workers)
+    if schedule not in ("static","dynamic"):raise ValueError("invalid Rfam schedule")
     with tracer.span("verify"):
         assets.rfam(panel)
         fa,seqs=impl.panel(assets,panel)
     with tracer.span("scan"):
-        rows,stats=impl.scan(assets,out,fa,seqs,workers,0)
+        rows,stats=scheduler.scan(assets,out,fa,seqs,workers,0,schedule)
     with tracer.span("align"):
         raw,fetch,ali=impl.align(assets,out,seqs,rows,workers,0)
         raw.update(hit17=rows,order=list(seqs))
@@ -40,7 +42,7 @@ def execute(assets,panel,workers,out,tracer):
         save(out/'commands.json',dict(scan=stats,fetch=fetch,align=ali))
         for cm in out.glob("*.cm"):cm.unlink()
         hashes={p:digest(out/p) for p in ("canonical.json","hit17.tsv","projection.json","dev2171_projection.json")}
-    return dict(hashes=hashes,hits=len(rows),queries=len(seqs),families=len(raw['accessions']),
+    return dict(schedule=schedule,batches=len(stats["log"]),hashes=hashes,hits=len(rows),queries=len(seqs),families=len(raw['accessions']),
                 empty=sum(not v for v in by_key.values()),mapped=len(mapping),
                 renumbered=sum(a[1]!=a[2] for a in mapping),max_children=max(d['peak_children_threads'] for d in (stats,fetch,ali)))
 

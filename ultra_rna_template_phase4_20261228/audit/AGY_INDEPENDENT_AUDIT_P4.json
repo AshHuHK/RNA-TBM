@@ -1,0 +1,153 @@
+{
+  "audit_utc": "2026-12-28T17:52:38.923713+00:00",
+  "total_sha256_entries_verified": 22721,
+  "sha256_manifests": {
+    "phase1_frozen": {
+      "manifest": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase1_exec/audit/FROZEN_INPUTS.sha256",
+      "n_entries": 8,
+      "ok": true,
+      "stderr": ""
+    },
+    "phase2_frozen": {
+      "manifest": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase2_exec/audit/PHASE2_FROZEN_INPUTS.sha256",
+      "n_entries": 4,
+      "ok": true,
+      "stderr": ""
+    },
+    "phase3_master": {
+      "manifest": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase3_exec/audit/MASTER_PHASE3.sha256",
+      "n_entries": 28,
+      "ok": true,
+      "stderr": ""
+    },
+    "phase4_convergence": {
+      "manifest": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase4_discussion/CONVERGENCE_SIGN_OFF.sha256",
+      "n_entries": 4,
+      "ok": true,
+      "stderr": ""
+    },
+    "phase4_frozen": {
+      "manifest": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase4_exec/audit/PHASE4_FROZEN_INPUTS.sha256",
+      "n_entries": 25,
+      "ok": true,
+      "stderr": ""
+    },
+    "track4a": {
+      "manifest": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase4_exec/track4a_gpu_classify/SHA256SUMS",
+      "n_entries": 10239,
+      "ok": true,
+      "stderr": ""
+    },
+    "track4b": {
+      "manifest": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase4_exec/track4b_rfam_and_pack/SHA256SUMS",
+      "n_entries": 12413,
+      "ok": true,
+      "stderr": ""
+    }
+  },
+  "timing_locks": {
+    "n_track4a": 15,
+    "n_track4b": 37,
+    "total_windows": 52,
+    "overlaps": [],
+    "ok": true
+  },
+  "track4a_audit": {
+    "decision": "EXPLICIT_EXPERIMENTAL_ONLY",
+    "audit_differences": 0,
+    "waves": [
+      70773,
+      69152,
+      54017
+    ],
+    "total_matrices": 193942,
+    "total_cells": 1689777235,
+    "max_warm_paired_speedup": 1.1763,
+    "max_warm_wins": 5,
+    "max_cold_paired_speedup": 1.1119,
+    "max_cold_wins": 3,
+    "cpu_key_p95_ms": 1087.07,
+    "gpu_key_p95_ms": 457.38,
+    "gpu_compute_ms": 126.21,
+    "gpu_h2d_ms": 22.76,
+    "gpu_d2h_ms": 1.82,
+    "pairs_tsv_rows": 16,
+    "ok": true
+  },
+  "track4b_audit": {
+    "rfam_runs_checked": 16,
+    "rfam_hashes_match_phase2": true,
+    "rfam_overhead_slope_ms": 94.84,
+    "rfam_w4_recomputed": {
+      "dev240": {
+        "static_median_s": 17.177,
+        "dynamic_median_s": 13.896,
+        "paired_median_speedup": 1.2291,
+        "wins": 3
+      },
+      "dev60": {
+        "static_median_s": 12.68,
+        "dynamic_median_s": 11.946,
+        "paired_median_speedup": 1.0612,
+        "wins": 3
+      }
+    },
+    "pack_factorial_speedup": 1.3571,
+    "pack_factorial_reduction_pct": 26.31,
+    "pack_w1_warm_delta_pct": -4.92,
+    "pack_w1_p95_delta_pct": -6.87,
+    "pack_w4_warm_delta_pct": -1.7,
+    "pack_w4_p95_delta_pct": 1.38,
+    "pack_bad_files": 0,
+    "adversarial_passed": true,
+    "ok": true
+  },
+  "integrated_v04_offline_tests": {
+    "offline_install_v04_ok": true,
+    "cpu_only_zero_cuda_import": true,
+    "unittest_summary": [
+      "Ran 31 tests in 8.781s",
+      "OK"
+    ],
+    "cli_cpu_full_default": {
+      "backend": "cpu-exact",
+      "pack_options": [
+        "uid",
+        "nominate",
+        "medoid",
+        "features",
+        "fill"
+      ],
+      "cache_source": "accepted_default",
+      "files_checked": 6,
+      "diffs": 0
+    },
+    "cli_cpu_std_default": {
+      "files_checked": 2,
+      "diffs": 0
+    },
+    "cli_rfam_4w_default": {
+      "schedule": "dynamic",
+      "hashes_match_phase2": true
+    },
+    "cli_gpu_cuda_exact_explicit": {
+      "backend": "cuda-exact",
+      "files_checked": 6,
+      "diffs": 0
+    },
+    "std_only_cuda_exact_rejected": true,
+    "cuda_exact_without_gpu_rejected": true,
+    "cli_search3d_gpu0_auto": {
+      "backend": "cuda",
+      "arrays_byte_equal_vs_p2": {
+        "result": true,
+        "paths": true,
+        "cuts": true,
+        "best_tm": true,
+        "order": true
+      }
+    },
+    "ok": true
+  },
+  "overall_pass": true
+}

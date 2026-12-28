@@ -1,0 +1,4 @@
+2026-12-28T17:46:17.527044+00:00 wait report-and-summary
+2026-12-28T17:46:17.527774+00:00 begin report-and-summary
+report written {'cpu_ref': 'off', 'pack_cpu_exact': 'all', 'rfam_1w': 'static', 'rfam_4w': 'dynamic', 'std_only': 'off'} ['1_all_A', '1_default_S', '1_off_A', '4_all_A', '4_default_S', '4_off_A']
+2026-12-28T17:46:17.619211+00:00 end report-and-summary True

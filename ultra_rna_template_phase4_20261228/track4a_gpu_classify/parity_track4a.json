@@ -1,0 +1,354 @@
+{
+  "adapter_sha256": "d76a48fa003b4a585298e0572c3cff5a20aa96a32acf0961e4754471ca67f42b",
+  "backend": "cuda-exact",
+  "cold": "pre-execve until search_full returned, includes validation and manifest publication",
+  "comparison": {
+    "maximum": {
+      "cache_payload": "b3d1f9bfc3af2e74a68f79bcbd0ad50c5c2633a09ca82ac444f8334a140b9497",
+      "cpu_workers": 4,
+      "gates": {
+        "cold": true,
+        "four_workers": false,
+        "hot_wins": true,
+        "key_p95": true,
+        "paired_speed": false
+      },
+      "gpu_workers": 3,
+      "high": {
+        "assets": 585183452,
+        "dev": 3806408924,
+        "gpu_threads": 6,
+        "hi": 6793134080,
+        "slot_used": 525513488,
+        "sum_peak_rss_kib": 6470320,
+        "threads": 6
+      },
+      "output_digest": "299c3c625d93844765d6ad09755c2d18841b944d0be07853018cb3a121059537",
+      "proof_files": 4680,
+      "proof_runs": 26,
+      "timing": {
+        "cold": {
+          "cpu_key_p95_s": 1.1675277572125182,
+          "cpu_s": 8.397141132503748,
+          "gpu_key_p95_s": 0.5890549812465904,
+          "gpu_s": 7.976745519787073,
+          "key_ratio": 0.5045318859510148,
+          "keys_per_arm": 180,
+          "paired_speedup": 1.1119002974191308,
+          "ratio_of_medians": 1.0527026481757307,
+          "ratios": [
+            1.1183686586440575,
+            1.018257144861589,
+            1.1119002974191308
+          ],
+          "wins": 3
+        },
+        "warm": {
+          "cpu_key_p95_s": 1.0870735010132195,
+          "cpu_s": 5.351572625339031,
+          "gpu_key_p95_s": 0.45738017354160554,
+          "gpu_s": 4.419777017086744,
+          "gpu_sums_median": {
+            "compute": 126.21078529953957,
+            "d2h": 1.8240319918841124,
+            "finish_audit_s": 0.08463580906391144,
+            "h2d": 22.761120054870844,
+            "meta": 27504672,
+            "pre_u_s": 4.901886094361544,
+            "prep_s": 0.3106432892382145,
+            "returned": 11871902,
+            "service_s": 0.27580593153834343,
+            "sp": 520771024,
+            "wait_service_s": 1.7097872830927372
+          },
+          "key_ratio": 0.42074447874527254,
+          "keys_per_arm": 300,
+          "paired_speedup": 1.1763102654152335,
+          "ratio_of_medians": 1.2108241218165507,
+          "ratios": [
+            1.0737492066855612,
+            1.1763102654152335,
+            1.2727438586060187,
+            1.156995222907298,
+            1.277227850128855
+          ],
+          "wins": 5
+        }
+      }
+    },
+    "one": {
+      "cache_payload": "b3d1f9bfc3af2e74a68f79bcbd0ad50c5c2633a09ca82ac444f8334a140b9497",
+      "cpu_workers": 4,
+      "gates": {
+        "cold": false,
+        "four_workers": false,
+        "hot_wins": false,
+        "key_p95": true,
+        "paired_speed": false
+      },
+      "gpu_workers": 1,
+      "high": {
+        "assets": 585183452,
+        "dev": 3806408924,
+        "gpu_threads": 4,
+        "hi": 6793134080,
+        "slot_used": 525513488,
+        "sum_peak_rss_kib": 6394284,
+        "threads": 5
+      },
+      "output_digest": "299c3c625d93844765d6ad09755c2d18841b944d0be07853018cb3a121059537",
+      "proof_files": 4680,
+      "proof_runs": 26,
+      "timing": {
+        "cold": {
+          "cpu_key_p95_s": 1.2231906156986947,
+          "cpu_s": 8.185663435608149,
+          "gpu_key_p95_s": 0.5463213039562104,
+          "gpu_s": 14.223578557372093,
+          "key_ratio": 0.4466362780621465,
+          "keys_per_arm": 180,
+          "paired_speedup": 0.5677833363968807,
+          "ratio_of_medians": 0.575499576466677,
+          "ratios": [
+            0.6233968848415341,
+            0.4953872838368618,
+            0.5677833363968807
+          ],
+          "wins": 0
+        },
+        "warm": {
+          "cpu_key_p95_s": 1.0499549277126792,
+          "cpu_s": 5.221559539437294,
+          "gpu_key_p95_s": 0.4899015272036196,
+          "gpu_s": 10.966249972581863,
+          "gpu_sums_median": {
+            "compute": 128.5068790614605,
+            "d2h": 1.8298880038782954,
+            "finish_audit_s": 0.06976513937115669,
+            "h2d": 22.850752044469118,
+            "meta": 27504672,
+            "pre_u_s": 4.8786263801157475,
+            "prep_s": 0.2802262529730797,
+            "returned": 11871902,
+            "service_s": 0.39370809122920036,
+            "sp": 520771024,
+            "wait_service_s": 0.393997635692358
+          },
+          "key_ratio": 0.4665929120127731,
+          "keys_per_arm": 300,
+          "paired_speedup": 0.4646871020839629,
+          "ratio_of_medians": 0.47614814111408993,
+          "ratios": [
+            0.5087386622954632,
+            0.37808621449114493,
+            0.5075797605789715,
+            0.4646871020839629,
+            0.46173801542576914
+          ],
+          "wins": 0
+        }
+      }
+    }
+  },
+  "contract": "FullEvidenceV1",
+  "decision": "EXPLICIT_EXPERIMENTAL_ONLY",
+  "frozen_manifest_sha256": "4e338c9526fa1f787a5691652c994d8000a32639f2f907785bd2ddeed94579b1",
+  "hashes_verified_during_trials": 9360,
+  "lib4_sha256": "895a81f09ebdb59ce434a72574d1e655320f191cffdd57e2daea406cfe427175",
+  "limits": "GPU parent plus 3 CUDA helper threads and <=2 single-thread CPU producers",
+  "locks": {
+    "conflicts": [],
+    "failed": [
+      "build_gpu",
+      "paired_one"
+    ],
+    "last_peer_end": "2026-12-28T17:44:07.516771+00:00",
+    "own": 13,
+    "peer": 27
+  },
+  "mode": "exact",
+  "p95": "linear across 300 per arm, timed at reference.full",
+  "proofs": {
+    "audit": {
+      "audit_differences": 0,
+      "files": {
+        "deep": true,
+        "elements": 9754681,
+        "fields": 37,
+        "files": 180,
+        "keys": 60,
+        "paths": 5935951
+      },
+      "high": {
+        "assets": 585183452,
+        "dev": 3806408924,
+        "hi": 6793134080,
+        "rss_kib": 2069460,
+        "slot_used": 525513488,
+        "threads": 4
+      },
+      "measures": {
+        "compute": 33329.73552799225,
+        "d2h": 2.4201279655098915,
+        "h2d": 22.866047970950603,
+        "meta": 27504672,
+        "returned": 11871902,
+        "sp": 520771024,
+        "uid_pairs": 19728
+      },
+      "positions": [
+        5935951,
+        5750838,
+        4771010
+      ],
+      "scope": "cor + every active scoring matrix, affine FP32 score, int32 traceback, stop tags, final int16 map",
+      "steps": [
+        70773,
+        69152,
+        54017
+      ],
+      "stops": [
+        1380,
+        241,
+        11,
+        15124,
+        54017
+      ],
+      "wave_cells": [
+        603032992,
+        584487916,
+        502256327
+      ]
+    },
+    "contracts": "PASS",
+    "facade": {
+      "changed_library_rejected": true,
+      "cleanup": true,
+      "lookup": true,
+      "missing_rejected": true,
+      "probe": "GPU 0 sm_89",
+      "reference_matches": [
+        {
+          "fields": 10,
+          "form": "index",
+          "index": 0,
+          "map_elements": 8165
+        },
+        {
+          "fields": 10,
+          "form": "key",
+          "index": 22,
+          "map_elements": 29412
+        },
+        {
+          "fields": 10,
+          "form": "record",
+          "index": 58,
+          "map_elements": 134552
+        }
+      ],
+      "relative_import": true,
+      "threads": {
+        "rss_kib": 1981664,
+        "threads": 4
+      },
+      "wrong_identity_rejected": true
+    },
+    "inputs": 25,
+    "probes": {
+      "cleanup": true,
+      "half_even": true,
+      "import_clean": true,
+      "probes": [
+        {
+          "counts": [
+            20,
+            0,
+            0,
+            26327,
+            0,
+            0,
+            140,
+            0,
+            0,
+            20,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edges": 0
+        },
+        {
+          "counts": [
+            20,
+            19,
+            0,
+            26327,
+            26278,
+            0,
+            140,
+            133,
+            0,
+            0,
+            1,
+            0,
+            19,
+            0
+          ],
+          "edges": 6
+        }
+      ],
+      "rejected": [
+        "std_cuda",
+        "approx",
+        "nan_sp",
+        "nan_weight",
+        "nan_gauss",
+        "nan_stem",
+        "negative_offset",
+        "overrun_offset",
+        "blocked_row",
+        "bad_edge",
+        "bad_stem",
+        "too_small_slot",
+        "closed"
+      ],
+      "repeated_edges": true,
+      "rss_kib": 364012,
+      "split_parts": 4,
+      "threads": 4,
+      "widths": [
+        1,
+        2,
+        7,
+        31,
+        32,
+        33,
+        63,
+        64,
+        65,
+        127,
+        128,
+        129,
+        255,
+        256,
+        257,
+        511,
+        512,
+        513,
+        768,
+        7
+      ],
+      "zero_differences": true
+    }
+  },
+  "raw_hashes": {
+    "audit_all.jsonl": "1fd0a49ba57bc8f359494367479addf3a6545eec03193110a494e27eac3b1525",
+    "paired_max.jsonl": "7f845a1e0cfac9ccb9cea03801ac0b5774f53bad848f8eda58029d3889372e50",
+    "paired_one_ok.jsonl": "f41916ee6bac3b4562b23d66f5ffbb0c3754dd807fbdb27f88249d0984ccbe6e"
+  },
+  "reference": "frozen P3 integrated package, cpu-exact, default mmap, P3 pack, dynamic 4 workers",
+  "track": "4A",
+  "warmup": "one full preheat per independent hot-arm interpreter before its measured batch"
+}

@@ -1,0 +1,2 @@
+0 13.99167238548398 {'files': 180, 'keys': 60, 'fields': 37, 'elements': 9754681, 'paths': 5935951, 'deep': True} {'threads': 4, 'rss_kib': 2000936}
+1 1.7501586340367794 {'files': 18, 'keys': 6, 'fields': 37, 'elements': 1394720, 'paths': 917356, 'deep': True} {'threads': 4, 'rss_kib': 2024520}

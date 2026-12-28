@@ -1,0 +1,6 @@
+prepared {'key': '9d3a87d5cc891add989b41c3db88072c1ebafd3fd1fa01e53c5f7611276679fb', 'payload_digest': 'b3d1f9bfc3af2e74a68f79bcbd0ad50c5c2633a09ca82ac444f8334a140b9497', 'rows': 7695, 'bytes': 1319482826, 'table_bytes': {'geom': 580821616, 'adj': 72602702, 'unit': 661601280}, 'verify_s': 1.06358852237463, 'mmap_s': 0.005313057452440262, 'first_touch_s': 0.2910878323018551, 'touch': 26042897, 'total_s': 1.5301436968147755, 'init_s': 0.8386893607676029, 'ready_s': 2.368851777166128}
+device 0.23069461807608604 {'threads': 4, 'rss_kib': 1708464}
+0 1S34_A [355, 354, 235] [0, 1, 0, 119, 235] 2.482
+1 4JRC_B [516, 512, 436] [0, 4, 0, 76, 436] 12.618
+2 6Z1P_Aa [484, 484, 449] [0, 0, 0, 35, 449] 1864.474
+{'steps': [1355, 1350, 1120], 'wave_cells': [29363648, 29355513, 26758523], 'positions': [172129, 171878, 155079], 'stops': [0, 5, 0, 230, 1120], 'files': {'files': 9, 'keys': 3, 'fields': 37, 'elements': 368735, 'paths': 172129, 'deep': True}, 'measures': {'sp': 42459808, 'meta': 1270640, 'returned': 344258, 'uid_pairs': 626, 'h2d': 1.7950079888105392, 'compute': 1879.5740187168121, 'd2h': 0.22316799685359}, 'high': {'slot_used': 306050880, 'assets': 585183452, 'dev': 3806408924, 'hi': 6793134080, 'threads': 4, 'rss_kib': 1975236}, 'audit_differences': 0, 'scope': 'cor + every active scoring matrix, affine FP32 score, int32 traceback, stop tags, final int16 map'}

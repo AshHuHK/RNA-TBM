@@ -1,0 +1,9 @@
+2026-12-28T17:44:03.282460+00:00 wait promote-candidate
+2026-12-28T17:44:07.371934+00:00 begin promote-candidate
+patching file ultra_rtbm/api.py
+patching file ultra_rtbm/assets.py
+patching file ultra_rtbm/cli.py
+patching file ultra_rtbm/rfam.py
+patching file ultra_rtbm/search.py
+Verified hook patch and independent modules {'cpu_ref': 'off', 'pack_cpu_exact': 'all', 'rfam_1w': 'static', 'rfam_4w': 'dynamic', 'std_only': 'off'}
+2026-12-28T17:44:07.517202+00:00 end promote-candidate True

@@ -1,0 +1,4 @@
+2026-12-28T17:25:58.385891+00:00 wait adversarial
+2026-12-28T17:27:23.013922+00:00 begin adversarial
+{'phase1': {'passed': True, 'checks': ['N_mismatch', 'repeated_scatter', 'missing_C1', 'empty_edges', 'fixed_point', 'stable_tie', 'duplicate_PDB', 'duplicate_UID', '19_of_20', 'one_usable', 'no_alignment', 'all_high', 'empty_pool', 'lazy_20_of_25'], 'counters': {'calls': 4, 'no_edges': 1, 'first': 2, 'fixed': 2, 'no_first': 1}}, 'native': ['mode0_empty_1_15_16_17_31_32_33', 'empty', 'both_empty', 'score_one', 'just_above_one', 'half_even_down', 'half_even_up', 'overlap', 'equal_block_ties', 'tie_horizontal', 'scatter_repeat_18A', 'fixed', 'no_valid_edges', 'missing_C1', 'zero_edge', 'N', 'duplicate_PDB', 'duplicate_UID', 'retrieval_tie', '19/20', 'one_usable', 'all_high', 'all_empty', 'gap_only', '20_of_25'], 'passed': True, 'count': 39}
+2026-12-28T17:27:24.587413+00:00 end adversarial True

@@ -1,0 +1,27 @@
+2026-12-28T17:44:21.314218+00:00 wait release-controls
+2026-12-28T17:44:21.314861+00:00 begin release-controls
+{"backend": "cpu-exact", "contract": "FullEvidenceV1", "manifest": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase4_exec/track4b_rfam_and_pack/release_checks/flag-off/94d9a947af344ffe9a66e5dd4e81065a/run_manifest.json", "run_id": "94d9a947af344ffe9a66e5dd4e81065a"}
+{"backend": "cpu-exact", "contract": "FullEvidenceV1", "manifest": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase4_exec/track4b_rfam_and_pack/release_checks/flag-all/5f04ce315d4e43ad9df7a02aa62996ef/run_manifest.json", "run_id": "5f04ce315d4e43ad9df7a02aa62996ef"}
+{"backend": "cpu-exact", "contract": "FullEvidenceV1", "manifest": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase4_exec/track4b_rfam_and_pack/release_checks/flag-uid,features/f8e43004854749d38b6463d44e962d00/run_manifest.json", "run_id": "f8e43004854749d38b6463d44e962d00"}
+2026-12-28T17:44:32.790700+00:00 end release-controls True
+2026-12-28T17:44:32.791148+00:00 wait release-full-std-4
+2026-12-28T17:44:43.638480+00:00 begin release-full-std-4
+{"backend": "cpu-exact", "contract": "FullEvidenceV1", "manifest": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase4_exec/track4b_rfam_and_pack/release_checks/full-default-4/b3a27bfbea1d45c0b24cdc0cd0c95450/run_manifest.json", "run_id": "b3a27bfbea1d45c0b24cdc0cd0c95450"}
+2026-12-28T17:44:56.740972+00:00 end release-full-std-4 True
+2026-12-28T17:44:56.741516+00:00 wait release-full-std-1
+2026-12-28T17:44:56.741735+00:00 begin release-full-std-1
+{"backend": "cpu-exact", "contract": "FullEvidenceV1", "manifest": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase4_exec/track4b_rfam_and_pack/release_checks/full-default-1/06a8753aa467453c835acc89064bc61a/run_manifest.json", "run_id": "06a8753aa467453c835acc89064bc61a"}
+2026-12-28T17:45:27.956849+00:00 end release-full-std-1 True
+2026-12-28T17:45:27.957358+00:00 wait release-rfam-dev60-4
+2026-12-28T17:45:27.957588+00:00 begin release-rfam-dev60-4
+{"backend": "infernal-cpu", "contract": "RfamEvidenceV1", "manifest": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase4_exec/track4b_rfam_and_pack/release_checks/dev60-default-4/34cd7420ded940cfa88792ea9b0c3fe8/run_manifest.json", "run_id": "34cd7420ded940cfa88792ea9b0c3fe8"}
+2026-12-28T17:45:40.305614+00:00 end release-rfam-dev60-4 True
+2026-12-28T17:45:40.305947+00:00 wait release-rfam-dev240-4
+2026-12-28T17:45:40.306102+00:00 begin release-rfam-dev240-4
+{"backend": "infernal-cpu", "contract": "RfamEvidenceV1", "manifest": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase4_exec/track4b_rfam_and_pack/release_checks/dev240-default-4/593c1d2af4e9481f946d7a588edd3179/run_manifest.json", "run_id": "593c1d2af4e9481f946d7a588edd3179"}
+2026-12-28T17:45:54.522682+00:00 end release-rfam-dev240-4 True
+2026-12-28T17:45:54.523219+00:00 wait release-rfam-dev60-1
+2026-12-28T17:45:54.523434+00:00 begin release-rfam-dev60-1
+{"backend": "infernal-cpu", "contract": "RfamEvidenceV1", "manifest": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase4_exec/track4b_rfam_and_pack/release_checks/dev60-default-1/4f8a9f7087a94ed0acebbc9345f66d30/run_manifest.json", "run_id": "4f8a9f7087a94ed0acebbc9345f66d30"}
+2026-12-28T17:46:16.640145+00:00 end release-rfam-dev60-1 True
+{'cpu': [{'n': 4, 'full': 'b3a27bfbea1d45c0b24cdc0cd0c95450', 'std': '6138bb56fbe7431d8478ce38d71849f1', 'pack': ['uid', 'nominate', 'medoid', 'features', 'fill'], 'files_equal': 240}, {'n': 1, 'full': '06a8753aa467453c835acc89064bc61a', 'std': '4615954715714678a42670ca7e649c84', 'pack': ['uid', 'nominate', 'medoid', 'features', 'fill'], 'files_equal': 240}], 'rfam': [{'panel': 'dev60', 'n': 4, 'run': '34cd7420ded940cfa88792ea9b0c3fe8', 'schedule': 'dynamic', 'outputs_equal': 4, 'empty': 35}, {'panel': 'dev240', 'n': 4, 'run': '593c1d2af4e9481f946d7a588edd3179', 'schedule': 'dynamic', 'outputs_equal': 4, 'empty': 172}, {'panel': 'dev60', 'n': 1, 'run': '4f8a9f7087a94ed0acebbc9345f66d30', 'schedule': 'static', 'outputs_equal': 4, 'empty': 35}], 'controls': {'flags': ['off', 'all with no-reuse-q', 'uid,features'], 'duplicate_rejected': True, 'cpu_only': True, 'source_files_exact': 18, 'smoke_files': 6}}
