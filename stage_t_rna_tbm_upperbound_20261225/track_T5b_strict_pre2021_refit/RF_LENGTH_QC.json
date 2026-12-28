@@ -1,0 +1,58 @@
+{
+ "RF02541": {
+  "all_db": 2163,
+  "kept": 667,
+  "size_Mb": 0.964317,
+  "n_hits": 11,
+  "lengths": [
+   80
+  ],
+  "all_valid_included": true
+ },
+ "RF02546": {
+  "all_db": 2163,
+  "kept": 62,
+  "size_Mb": 0.964317,
+  "n_hits": 2,
+  "lengths": [
+   758
+  ],
+  "all_valid_included": true
+ },
+ "RF03013": {
+  "all_db": 2163,
+  "kept": 2163,
+  "size_Mb": 0.964317,
+  "n_hits": 2,
+  "lengths": [
+   52
+  ],
+  "all_valid_included": true
+ },
+ "RF03054": {
+  "all_db": 2163,
+  "kept": 2163,
+  "size_Mb": 0.964317,
+  "n_hits": 0,
+  "lengths": [
+   45
+  ],
+  "all_valid_included": true
+ },
+ "RF00005": {
+  "all_db": 2163,
+  "kept": 722,
+  "size_Mb": 0.964317,
+  "n_hits": 149,
+  "lengths": [
+   76,
+   75,
+   75,
+   74,
+   75,
+   97,
+   90
+  ],
+  "all_valid_included": true
+ }
+}

@@ -1,0 +1,226 @@
+{
+  "elapsed_sec": 87.9,
+  "v961_ref_rank1_mapped_mean": 15.9397,
+  "v961_ref_rank1_mapped_median": 11.89,
+  "v961_ref_best4_mean": 13.37,
+  "parity_v961_nw": {
+    "full_rmsd_3b": {
+      "mean": 18.2039,
+      "median": 15.4144
+    },
+    "mapped_rmsd_3b": {
+      "mean": 17.291,
+      "median": 13.9354
+    },
+    "tm_c1": {
+      "mean": 0.2553,
+      "median": 0.1756
+    },
+    "lddt_c1": {
+      "mean": 0.4051,
+      "median": 0.3439
+    },
+    "cov": {
+      "mean": 0.8762,
+      "median": 0.9048
+    }
+  },
+  "B0_1d_r1": {
+    "full_rmsd_3b": {
+      "mean": 23.1438,
+      "median": 20.9944
+    },
+    "mapped_rmsd_3b": {
+      "mean": 21.8622,
+      "median": 19.2823
+    },
+    "tm_c1": {
+      "mean": 0.2605,
+      "median": 0.1566
+    },
+    "lddt_c1": {
+      "mean": 0.374,
+      "median": 0.283
+    },
+    "cov": {
+      "mean": 0.9131,
+      "median": 0.95
+    }
+  },
+  "B0_1d_best4": {
+    "full_rmsd_3b": {
+      "mean": 17.4743,
+      "median": 16.9467
+    },
+    "mapped_rmsd_3b": {
+      "mean": 15.8757,
+      "median": 16.0983
+    },
+    "tm_c1": {
+      "mean": 0.2642,
+      "median": 0.1566
+    },
+    "lddt_c1": {
+      "mean": 0.3778,
+      "median": 0.3113
+    },
+    "cov": {
+      "mean": 0.8827,
+      "median": 0.913
+    }
+  },
+  "B0_1d_ora96": {
+    "full_rmsd_3b": {
+      "mean": 13.568,
+      "median": 10.978
+    },
+    "mapped_rmsd_3b": {
+      "mean": 12.2839,
+      "median": 8.3612
+    },
+    "tm_c1": {
+      "mean": 0.2812,
+      "median": 0.1914
+    },
+    "lddt_c1": {
+      "mean": 0.4434,
+      "median": 0.4075
+    },
+    "cov": {
+      "mean": 0.8407,
+      "median": 0.8718
+    }
+  },
+  "B1_2d_skel_r1": {
+    "full_rmsd_3b": {
+      "mean": 19.5926,
+      "median": 17.4087
+    },
+    "mapped_rmsd_3b": {
+      "mean": 17.3051,
+      "median": 15.3519
+    },
+    "tm_c1": {
+      "mean": 0.271,
+      "median": 0.1823
+    },
+    "lddt_c1": {
+      "mean": 0.4295,
+      "median": 0.3875
+    },
+    "cov": {
+      "mean": 0.8306,
+      "median": 0.8534
+    }
+  },
+  "B1_2d_skel_best4": {
+    "full_rmsd_3b": {
+      "mean": 16.3123,
+      "median": 13.1779
+    },
+    "mapped_rmsd_3b": {
+      "mean": 14.0716,
+      "median": 12.2203
+    },
+    "tm_c1": {
+      "mean": 0.2838,
+      "median": 0.1876
+    },
+    "lddt_c1": {
+      "mean": 0.4343,
+      "median": 0.4075
+    },
+    "cov": {
+      "mean": 0.8057,
+      "median": 0.8083
+    }
+  },
+  "B2_cons_r1": {
+    "full_rmsd_3b": {
+      "mean": 19.5226,
+      "median": 16.9467
+    },
+    "mapped_rmsd_3b": {
+      "mean": 17.3697,
+      "median": 14.2561
+    },
+    "tm_c1": {
+      "mean": 0.2752,
+      "median": 0.1914
+    },
+    "lddt_c1": {
+      "mean": 0.431,
+      "median": 0.3636
+    },
+    "cov": {
+      "mean": 0.8361,
+      "median": 0.8718
+    }
+  },
+  "B2_cons_best4": {
+    "full_rmsd_3b": {
+      "mean": 16.9224,
+      "median": 13.1779
+    },
+    "mapped_rmsd_3b": {
+      "mean": 14.8459,
+      "median": 12.2203
+    },
+    "tm_c1": {
+      "mean": 0.2825,
+      "median": 0.1876
+    },
+    "lddt_c1": {
+      "mean": 0.4337,
+      "median": 0.4158
+    },
+    "cov": {
+      "mean": 0.8076,
+      "median": 0.8083
+    }
+  },
+  "B3_c2f_r1": {
+    "full_rmsd_3b": {
+      "mean": 18.6233,
+      "median": 16.9467
+    },
+    "mapped_rmsd_3b": {
+      "mean": 16.4481,
+      "median": 13.9445
+    },
+    "tm_c1": {
+      "mean": 0.2778,
+      "median": 0.1914
+    },
+    "lddt_c1": {
+      "mean": 0.441,
+      "median": 0.3917
+    },
+    "cov": {
+      "mean": 0.8343,
+      "median": 0.8718
+    }
+  },
+  "B3_c2f_best4": {
+    "full_rmsd_3b": {
+      "mean": 15.7982,
+      "median": 12.5638
+    },
+    "mapped_rmsd_3b": {
+      "mean": 13.6747,
+      "median": 11.1003
+    },
+    "tm_c1": {
+      "mean": 0.2942,
+      "median": 0.2363
+    },
+    "lddt_c1": {
+      "mean": 0.4531,
+      "median": 0.4387
+    },
+    "cov": {
+      "mean": 0.8099,
+      "median": 0.8125
+    }
+  }
+}

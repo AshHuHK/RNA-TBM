@@ -1,0 +1,438 @@
+{
+  "all": {
+    "n": 39,
+    "means": {
+      "v961_rmsd": 15.939743589743586,
+      "native_rmsd": 17.205487179487175,
+      "native_tm": 0.31713589743589743,
+      "native_lddt": 0.594671794871795,
+      "plddt_rmsd": 17.105861538461536,
+      "plddt_tm": 0.3186358974358974,
+      "plddt_lddt": 0.5911717948717949,
+      "best_rmsd": 16.278284615384617,
+      "best_tm": 0.32608461538461553,
+      "best_lddt": 0.6033307692307692,
+      "max_tm": 0.34206410256410263,
+      "max_lddt": 0.6200923076923076,
+      "union1": 11.345423076923076,
+      "union5": 10.857746153846154
+    },
+    "medians": {
+      "v961_rmsd": 11.89,
+      "native_rmsd": 11.521,
+      "native_tm": 0.3003,
+      "native_lddt": 0.6341,
+      "plddt_rmsd": 11.521,
+      "plddt_tm": 0.3003,
+      "plddt_lddt": 0.6202,
+      "best_rmsd": 9.3908,
+      "best_tm": 0.2669,
+      "best_lddt": 0.6319,
+      "max_tm": 0.3204,
+      "max_lddt": 0.6525,
+      "union1": 6.9583,
+      "union5": 6.6
+    },
+    "native_wins": 26,
+    "native_ties": 0,
+    "best5_wins": 27,
+    "ranking_differs_plddt": 11,
+    "native_minus_hist": {
+      "delta": 1.2657435897435905,
+      "ci95": [
+        -3.182626644736842,
+        6.002048288288281
+      ],
+      "pdb_clusters": 35,
+      "bootstrap": 10000
+    },
+    "union1_minus_hist": {
+      "delta": -4.594320512820512,
+      "ci95": [
+        -6.661631932926829,
+        -2.7759548076923077
+      ],
+      "pdb_clusters": 35,
+      "bootstrap": 10000
+    },
+    "union5_minus_hist": {
+      "delta": -5.081997435897437,
+      "ci95": [
+        -7.227917439024392,
+        -3.1866959638157897
+      ],
+      "pdb_clusters": 35,
+      "bootstrap": 10000
+    },
+    "native_win_5A": [
+      "21cb_2",
+      "21cq_1",
+      "9obm_1",
+      "9g4q_1",
+      "9g4r_1",
+      "9rvp_2",
+      "21kl_2",
+      "9ebp_1",
+      "9nln_3",
+      "9t56_3",
+      "9cfn_1",
+      "9t74_1",
+      "9t56_2",
+      "9k2z_2",
+      "9xcf_2"
+    ],
+    "history_win_5A": [
+      "9ljn_1",
+      "9lel_1",
+      "9rwz_4",
+      "9vtp_1",
+      "9kgg_1",
+      "9e75_1",
+      "9vhe_4",
+      "9e74_1",
+      "9mme_1",
+      "9s1f_1",
+      "9zcc_1"
+    ]
+  },
+  "low": {
+    "n": 7,
+    "means": {
+      "v961_rmsd": 19.642857142857142,
+      "native_rmsd": 16.00507142857143,
+      "native_tm": 0.3616857142857143,
+      "native_lddt": 0.6087714285714286,
+      "plddt_rmsd": 15.353657142857143,
+      "plddt_tm": 0.35998571428571424,
+      "plddt_lddt": 0.6050428571428572,
+      "best_rmsd": 14.970385714285714,
+      "best_tm": 0.356,
+      "best_lddt": 0.6152857142857143,
+      "max_tm": 0.38669999999999993,
+      "max_lddt": 0.6306571428571429,
+      "union1": 11.153242857142857,
+      "union5": 10.622257142857142
+    },
+    "medians": {
+      "v961_rmsd": 17.73,
+      "native_rmsd": 6.5086,
+      "native_tm": 0.353,
+      "native_lddt": 0.5456,
+      "plddt_rmsd": 6.5086,
+      "plddt_tm": 0.353,
+      "plddt_lddt": 0.5456,
+      "best_rmsd": 5.9713,
+      "best_tm": 0.3488,
+      "best_lddt": 0.5748,
+      "max_tm": 0.3621,
+      "max_lddt": 0.5748,
+      "union1": 6.5086,
+      "union5": 5.9713
+    },
+    "native_wins": 6,
+    "native_ties": 0,
+    "best5_wins": 6,
+    "ranking_differs_plddt": 2,
+    "native_minus_hist": {
+      "delta": -3.6377857142857146,
+      "ci95": [
+        -13.4128,
+        9.984714285714286
+      ],
+      "pdb_clusters": 7,
+      "bootstrap": 10000
+    },
+    "union1_minus_hist": {
+      "delta": -8.489614285714286,
+      "ci95": [
+        -13.725357142857145,
+        -3.4009857142857145
+      ],
+      "pdb_clusters": 7,
+      "bootstrap": 10000
+    },
+    "union5_minus_hist": {
+      "delta": -9.0206,
+      "ci95": [
+        -14.507257142857144,
+        -3.7021285714285717
+      ],
+      "pdb_clusters": 7,
+      "bootstrap": 10000
+    },
+    "native_win_5A": [
+      "9obm_1",
+      "9cfn_1",
+      "9t74_1",
+      "9k2z_2"
+    ],
+    "history_win_5A": [
+      "9mme_1"
+    ]
+  },
+  "high": {
+    "n": 32,
+    "means": {
+      "v961_rmsd": 15.1296875,
+      "native_rmsd": 17.468078124999998,
+      "native_tm": 0.30739062500000003,
+      "native_lddt": 0.5915874999999999,
+      "plddt_rmsd": 17.48915625,
+      "plddt_tm": 0.309590625,
+      "plddt_lddt": 0.5881375,
+      "best_rmsd": 16.5643875,
+      "best_tm": 0.319540625,
+      "best_lddt": 0.6007156250000001,
+      "max_tm": 0.3323,
+      "max_lddt": 0.6177812500000001,
+      "union1": 11.3874625,
+      "union5": 10.909259375
+    },
+    "medians": {
+      "v961_rmsd": 11.3,
+      "native_rmsd": 12.2597,
+      "native_tm": 0.2481,
+      "native_lddt": 0.6391,
+      "plddt_rmsd": 12.30035,
+      "plddt_tm": 0.24955,
+      "plddt_lddt": 0.62715,
+      "best_rmsd": 10.9358,
+      "best_tm": 0.25075000000000003,
+      "best_lddt": 0.6332500000000001,
+      "max_tm": 0.2602,
+      "max_lddt": 0.6538999999999999,
+      "union1": 7.11915,
+      "union5": 6.9399999999999995
+    },
+    "native_wins": 20,
+    "native_ties": 0,
+    "best5_wins": 21,
+    "ranking_differs_plddt": 9,
+    "native_minus_hist": {
+      "delta": 2.3383906250000006,
+      "ci95": [
+        -2.360338515624999,
+        7.6173249999999975
+      ],
+      "pdb_clusters": 28,
+      "bootstrap": 10000
+    },
+    "union1_minus_hist": {
+      "delta": -3.7422249999999995,
+      "ci95": [
+        -5.894040285714285,
+        -1.954384400201613
+      ],
+      "pdb_clusters": 28,
+      "bootstrap": 10000
+    },
+    "union5_minus_hist": {
+      "delta": -4.220428125,
+      "ci95": [
+        -6.466337128543498,
+        -2.3317376516544126
+      ],
+      "pdb_clusters": 28,
+      "bootstrap": 10000
+    },
+    "native_win_5A": [
+      "21cb_2",
+      "21cq_1",
+      "9g4q_1",
+      "9g4r_1",
+      "9rvp_2",
+      "21kl_2",
+      "9ebp_1",
+      "9nln_3",
+      "9t56_3",
+      "9t56_2",
+      "9xcf_2"
+    ],
+    "history_win_5A": [
+      "9ljn_1",
+      "9lel_1",
+      "9rwz_4",
+      "9vtp_1",
+      "9kgg_1",
+      "9e75_1",
+      "9vhe_4",
+      "9e74_1",
+      "9s1f_1",
+      "9zcc_1"
+    ]
+  },
+  "long": {
+    "n": 6,
+    "means": {
+      "v961_rmsd": 17.596666666666668,
+      "native_rmsd": 38.5565,
+      "native_tm": 0.2511666666666667,
+      "native_lddt": 0.45665,
+      "plddt_rmsd": 37.79651666666666,
+      "plddt_tm": 0.2491833333333334,
+      "plddt_lddt": 0.4523,
+      "best_rmsd": 36.167633333333335,
+      "best_tm": 0.2472,
+      "best_lddt": 0.4476166666666666,
+      "max_tm": 0.25883333333333336,
+      "max_lddt": 0.46225,
+      "union1": 15.62345,
+      "union5": 15.338983333333331
+    },
+    "medians": {
+      "v961_rmsd": 15.035,
+      "native_rmsd": 39.63315,
+      "native_tm": 0.21675,
+      "native_lddt": 0.4234,
+      "plddt_rmsd": 38.77975,
+      "plddt_tm": 0.21675,
+      "plddt_lddt": 0.4279,
+      "best_rmsd": 34.36755,
+      "best_tm": 0.22,
+      "best_lddt": 0.42325,
+      "max_tm": 0.22,
+      "max_lddt": 0.4279,
+      "union1": 15.035,
+      "union5": 15.035
+    },
+    "native_wins": 1,
+    "native_ties": 0,
+    "best5_wins": 1,
+    "ranking_differs_plddt": 2,
+    "native_minus_hist": {
+      "delta": 20.959833333333332,
+      "ci95": [
+        6.19425,
+        33.0228
+      ],
+      "pdb_clusters": 6,
+      "bootstrap": 10000
+    },
+    "union1_minus_hist": {
+      "delta": -1.9732166666666668,
+      "ci95": [
+        -5.919650000000001,
+        0.0
+      ],
+      "pdb_clusters": 6,
+      "bootstrap": 10000
+    },
+    "union5_minus_hist": {
+      "delta": -2.257683333333334,
+      "ci95": [
+        -6.773050000000001,
+        0.0
+      ],
+      "pdb_clusters": 6,
+      "bootstrap": 10000
+    },
+    "native_win_5A": [
+      "9k2z_2"
+    ],
+    "history_win_5A": [
+      "9lel_1",
+      "9kgg_1",
+      "9e74_1",
+      "9mme_1",
+      "9zcc_1"
+    ]
+  },
+  "short": {
+    "n": 17,
+    "means": {
+      "v961_rmsd": 12.141764705882352,
+      "native_rmsd": 10.494635294117646,
+      "native_tm": 0.28082941176470594,
+      "native_lddt": 0.5949294117647059,
+      "plddt_rmsd": 10.469741176470588,
+      "plddt_tm": 0.2861352941176471,
+      "plddt_lddt": 0.5904882352941176,
+      "best_rmsd": 10.079641176470588,
+      "best_tm": 0.2908823529411765,
+      "best_lddt": 0.6186176470588236,
+      "max_tm": 0.30736470588235293,
+      "max_lddt": 0.6350058823529412,
+      "union1": 7.448258823529411,
+      "union5": 7.099870588235294
+    },
+    "medians": {
+      "v961_rmsd": 7.28,
+      "native_rmsd": 6.5086,
+      "native_tm": 0.2449,
+      "native_lddt": 0.6582,
+      "plddt_rmsd": 6.5086,
+      "plddt_tm": 0.2449,
+      "plddt_lddt": 0.6115,
+      "best_rmsd": 6.2717,
+      "best_tm": 0.2504,
+      "best_lddt": 0.6346,
+      "max_tm": 0.2676,
+      "max_lddt": 0.6731,
+      "union1": 6.4998,
+      "union5": 6.1513
+    },
+    "native_wins": 13,
+    "native_ties": 0,
+    "best5_wins": 14,
+    "ranking_differs_plddt": 4,
+    "native_minus_hist": {
+      "delta": -1.6471294117647057,
+      "ci95": [
+        -6.739146911764705,
+        4.087799485294116
+      ],
+      "pdb_clusters": 15,
+      "bootstrap": 10000
+    },
+    "union1_minus_hist": {
+      "delta": -4.693505882352941,
+      "ci95": [
+        -7.8141479999999985,
+        -2.210023553921569
+      ],
+      "pdb_clusters": 15,
+      "bootstrap": 10000
+    },
+    "union5_minus_hist": {
+      "delta": -5.041894117647058,
+      "ci95": [
+        -8.222612610294119,
+        -2.4762508363970595
+      ],
+      "pdb_clusters": 15,
+      "bootstrap": 10000
+    },
+    "native_win_5A": [
+      "9g4q_1",
+      "9g4r_1",
+      "9rvp_2",
+      "21kl_2",
+      "9cfn_1",
+      "9t74_1"
+    ],
+    "history_win_5A": [
+      "9rwz_4",
+      "9vtp_1"
+    ]
+  },
+  "utc": "2026-12-24T23:45:13.191843+00:00",
+  "ranking": "ranking_score primary, plddt sensitivity. best=lowest RMSD with associated TM/lDDT. max_tm/lddt are separate oracles.",
+  "reference": "historical reported rank 1 only. No per-query historical TM or lDDT available.",
+  "history_not_prior": [],
+  "biggest_native_gains": [
+    "9t74_1",
+    "9t56_2",
+    "9cfn_1",
+    "9nln_3",
+    "9t56_3",
+    "9k2z_2"
+  ],
+  "biggest_reference_gains": [
+    "9lel_1",
+    "9mme_1",
+    "9vtp_1",
+    "9zcc_1",
+    "9e75_1",
+    "9e74_1"
+  ]
+}

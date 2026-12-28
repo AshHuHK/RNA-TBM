@@ -1,0 +1,64 @@
+{
+  "utc": "2026-12-25T00:07:40.767484+00:00",
+  "sources": [
+    "nw",
+    "geom"
+  ],
+  "template_policy": "T2 prior distinct-sequence rank 1 for each source. Released before query. One shared source chosen without labels by source_scores. T3 input supported prospectively via tid and mapping.",
+  "grid": {
+    "B1_100_18": {
+      "method": "B1",
+      "fork": 100,
+      "alpha": 0.18,
+      "dstart": 200,
+      "w_dist": 0.0
+    },
+    "B2_70_45": {
+      "method": "B2",
+      "fork": 200,
+      "alpha": 0.0,
+      "dstart": 70,
+      "w_dist": 0.45
+    }
+  },
+  "pilot_preference": [
+    "B2_70_45",
+    "B1_100_18",
+    "B12_115_85"
+  ],
+  "preferred": "B2_70_45",
+  "router": {
+    "tag": "protect",
+    "protect": 55.0,
+    "strong": 0.8,
+    "support": 0.63
+  },
+  "val_N_sample": 5,
+  "seed": 20261225,
+  "n_cycle": 4,
+  "n_step": 200,
+  "dtype": "bf16",
+  "weight": "/inspire/ssd/project/sais-bio/public/xiangwenkai/Protenix_v1/checkpoint/protenix_base_default_v0.5.0.pt",
+  "weight_sha": "9ea20b0aba42f2256711da1d0cd081510a4b291e64375bff6b70ced70b87a5f1",
+  "b1": "Weighted proper Kabsch on observed mapped beads per step. Aligned CCD rigid completion plus independent sigma_next noise. alpha times a_i, linear final 18-step fade. Off at step 165.",
+  "b2": "C1 distances, separation>=3, cutoff 80 A, pair weights a_i*a_j for d<25 A, 0.12 for d>=25 and separation>=12. Huber delta 3 A. Per-site degree-normalized translation capped at 1.65 A. Linear fade 18 steps to zero at step 155.",
+  "step_indexing": "0..199",
+  "anchors": "a_i = direct_C1*(.30+.45*local_matched_fraction+.25*match)*(.55 near seam else 1)*(.75 if incomplete beads else 1)",
+  "route": "routing.py source and fixed three-preset grid. Use only blind confidence, hit coverage, mapped identity, RNAfold, agreement, physical flags. No learned SS input.",
+  "top4": "native rank1, compact TBM, preferred guided rank1, remaining highest-pilot deployed guide rank1. Same source for all.",
+  "hard_ids": [
+    "9lel_1",
+    "9mme_1",
+    "9zcc_1",
+    "9e74_1",
+    "9e75_1",
+    "9kgg_1",
+    "9vtp_1",
+    "9rwz_4"
+  ],
+  "reliable_native": "pLDDT > 60",
+  "weak_tbm": "raw RMSD >=20 A, strictly post-hoc subgroup only",
+  "ci": "PDB cluster bootstrap, 10000 resamples, seed 20261225, query-macro, primary full 3-bead RMSD. No imputation for empty holes.",
+  "pilot_sha256": "fab404ddf6659a90ad58d69a18929d6b693770b83ce2f5aee30edebf3ee6efd1",
+  "gate_plan_sha256": "8e6f5cc5936562f769de0ff66387c8869040f6f1c66f59fc1de0571656046c65"
+}

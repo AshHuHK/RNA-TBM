@@ -1,0 +1,8 @@
+{
+  "huber_gradient_abs": 7.105427357601002e-15,
+  "rigid_recovery_abs": 2.1316282072803006e-14,
+  "hole_update": 0.0,
+  "release_checked": true,
+  "step_cap": 1.65,
+  "utc": "2026-12-25T00:01:28.290693+00:00"
+}

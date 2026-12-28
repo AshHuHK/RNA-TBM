@@ -1,0 +1,6 @@
+{
+  "utc": "2026-12-24T23:45:07.795021+00:00",
+  "lock": "b10ba8ebc7c1fa991b48d03237a4563835cc92afa19a9e7a9553b7ff87c9d46c",
+  "val_after_lock_sha256": "399dcdd487ede9a844198bcb12757cd373daf60247f42cc32a5340f68a917a91",
+  "authorization": "§152 scoring only. Unpickled validation input earlier solely to project sequence, ID, length and release. No validation coordinates in any retrieval, register, ranking, or feature inputs."
+}

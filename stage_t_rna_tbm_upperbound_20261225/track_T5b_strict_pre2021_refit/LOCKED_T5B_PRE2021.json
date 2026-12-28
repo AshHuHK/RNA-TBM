@@ -1,0 +1,362 @@
+{
+ "utc": "2026-12-25T00:38:42.178075+00:00",
+ "cutoff": "2021-09-30",
+ "grid_branch": {
+  "align": {
+   "pool": 1.2,
+   "family": 0.6,
+   "ri": 1.5,
+   "pp": 5.0,
+   "alpha": 0.9,
+   "stem": 1.5,
+   "pair": 2.4
+  },
+  "ridge": {
+   "keys": [
+    "nw_norm",
+    "seq_id",
+    "coverage",
+    "rinalmo_aligned_mean_cos",
+    "rfam_soft_pp_support",
+    "pair_geom_sat",
+    "pair_bp_exact",
+    "pair_severe_viol",
+    "stem_skeleton_cov",
+    "pair_support_frac",
+    "length_ratio",
+    "max_unmapped",
+    "step_viol",
+    "template_cov",
+    "medoid_tm"
+   ],
+   "std": [
+    0.09212650647630467,
+    0.07707682940350459,
+    0.13038219679677163,
+    0.07903201151524916,
+    0.0961608879070849,
+    0.21379805045488876,
+    0.18897947005845128,
+    0.23699069609373138,
+    0.21864398016077896,
+    0.18769495571109146,
+    0.11350382184175813,
+    0.09166386998875428,
+    0.12214207077957304,
+    0.09538168349609631,
+    0.06761045487285779
+   ],
+   "coef": [
+    0.07068752506939945,
+    -0.032784958526556635,
+    -0.011092843266289345,
+    0.033265143817986155,
+    0.06748901821779023,
+    0.016538938252691357,
+    0.042885642507375726,
+    -0.05681319433084758,
+    -0.021134418479268297,
+    -0.01703981256536329,
+    0.006851959850218422,
+    -0.04074997417919019,
+    -0.0025636038717486735,
+    0.017477930147525054,
+    0.017299163263026888
+   ],
+   "rho": 0.003,
+   "target": "within-query centered -log1p(compact RMSD), within-query centered features, loss equal to pairwise full quadratic with ridge"
+  }
+ },
+ "swap_only": {
+  "align": {
+   "pool": 0.2,
+   "family": 0.2,
+   "ri": 8.0,
+   "pp": 5.0,
+   "alpha": 0.9,
+   "stem": 1.5,
+   "pair": 2.4
+  },
+  "ridge": {
+   "keys": [
+    "nw_norm",
+    "seq_id",
+    "coverage",
+    "rinalmo_aligned_mean_cos",
+    "rfam_soft_pp_support",
+    "pair_geom_sat",
+    "pair_bp_exact",
+    "pair_severe_viol",
+    "stem_skeleton_cov",
+    "pair_support_frac",
+    "length_ratio",
+    "max_unmapped",
+    "step_viol",
+    "template_cov",
+    "medoid_tm"
+   ],
+   "std": [
+    0.0836936539555959,
+    0.07250247455598166,
+    0.12742574508455076,
+    0.10200380845430812,
+    0.09621669215792579,
+    0.21061404362030875,
+    0.18438601805202764,
+    0.231063486385714,
+    0.21216584660279553,
+    0.18247469534921873,
+    0.10773061650146956,
+    0.09005924326698224,
+    0.11833423635843773,
+    0.09745353799398786,
+    0.06733266703946297
+   ],
+   "coef": [
+    0.04855256885649225,
+    -0.016690321945164607,
+    0.010816771313523108,
+    0.02942527297882934,
+    0.04922141268055047,
+    0.045862273029898475,
+    0.03720982717998208,
+    -0.04023219082248365,
+    -0.013978884584530196,
+    -0.011886014833463672,
+    0.0030351783932376177,
+    -0.02574742050534586,
+    -0.00039748985796886,
+    0.004896230031578488,
+    0.02494957554539938
+   ],
+   "rho": 0.3,
+   "target": "within-query centered -log1p(compact RMSD), within-query centered features, loss equal to pairwise full quadratic with ridge"
+  }
+ },
+ "baseline": {
+  "align": {
+   "pool": 0.2,
+   "family": 0.2,
+   "ri": 8.0,
+   "pp": 5.0,
+   "alpha": 0.9,
+   "stem": 1.5,
+   "pair": 2.4
+  },
+  "ridge": {
+   "keys": [
+    "nw_norm",
+    "seq_id",
+    "coverage",
+    "rinalmo_aligned_mean_cos",
+    "rfam_soft_pp_support",
+    "pair_geom_sat",
+    "pair_bp_exact",
+    "pair_severe_viol",
+    "stem_skeleton_cov",
+    "pair_support_frac",
+    "length_ratio",
+    "max_unmapped",
+    "step_viol",
+    "template_cov",
+    "medoid_tm"
+   ],
+   "std": [
+    0.08171297332115844,
+    0.07518667678111655,
+    0.1288067097295788,
+    0.0904722283506704,
+    0.1022543216192199,
+    0.21206239234227675,
+    0.18029497075387224,
+    0.24237566458359106,
+    0.22441566455440598,
+    0.17849209124578447,
+    0.10349370845287739,
+    0.09967254542854116,
+    0.11288014781027794,
+    0.09855968706353775,
+    0.06217826144979565
+   ],
+   "coef": [
+    0.02857851798205803,
+    0.0025202893035867523,
+    0.009117681569333284,
+    0.011858010863073299,
+    0.026984649839481428,
+    0.03140619770211439,
+    0.029150142513910727,
+    -0.02861369530441145,
+    -0.001369362094876573,
+    0.0066647858158102435,
+    0.003492953763397154,
+    -0.005226249207253579,
+    -0.009069242846538726,
+    0.003832626839104564,
+    0.030488640077051106
+   ],
+   "rho": 3.0,
+   "target": "within-query centered -log1p(compact RMSD), within-query centered features, loss equal to pairwise full quadratic with ridge"
+  }
+ },
+ "primary": "Swap only, cached T3/T5 cut2021 features, pre-mosaic Reranker at 20. Independently rerun grid to audit historical alignment hyperparameter exposure, report strict branch regardless of direction.",
+ "budgets": [
+  20,
+  40
+ ],
+ "gate": [
+  50.0,
+  0.33
+ ],
+ "geometry": "No development Protenix. Fixed task cutoffs. Use geometric map only at or above both gates and if pLDDT-weighted mean of predicted TM, lDDT and rescaled distance correlation improves. Blend z-ridge and z-agreement with weight sqrt(pTM*pLDDT/100), zero below gate.",
+ "rules": {
+  "nw": [
+   2.0,
+   -1.5,
+   -8.0,
+   -0.4
+  ],
+  "pool_length_penalty": 0.06,
+  "relative_length": [
+   0.5,
+   2.0
+  ],
+  "pp_min": 0.7,
+  "pp_power": 2,
+  "ts_cww_weight": 0.9,
+  "bpp_weight": 0.09999999999999998,
+  "pair_rounds": 2,
+  "min_edge": 0.15,
+  "anchor_style": "CM shared consensus column",
+  "cos": "cos - 0.5*(rowmean+colmean)"
+ },
+ "split": {
+  "n_pairs": 8328,
+  "max_lcs": 0.8333333333333334,
+  "components": 858,
+  "excluded": 425,
+  "kept": 4541,
+  "dev": {
+   "n": 60,
+   "pdb": 60,
+   "n_seq": 60,
+   "latest": "2021-09-01",
+   "POST22": {
+    "pdb_hits": [],
+    "seq_hits": [
+     "8thv_1"
+    ]
+   },
+   "VAL39": {
+    "pdb_hits": [],
+    "seq_hits": []
+   }
+  },
+  "kept_audit": {
+   "n": 4541,
+   "pdb": 3100,
+   "n_seq": 2163,
+   "latest": "2021-09-29",
+   "POST22": {
+    "pdb_hits": [],
+    "seq_hits": [
+     "7edl_1",
+     "7edu_1",
+     "7eqj_1",
+     "8upy_1"
+    ]
+   },
+   "VAL39": {
+    "pdb_hits": [],
+    "seq_hits": []
+   }
+  },
+  "inference": {
+   "n": 4966,
+   "pdb": 3473,
+   "n_seq": 2362,
+   "latest": "2021-09-29",
+   "POST22": {
+    "pdb_hits": [],
+    "seq_hits": [
+     "7edl_1",
+     "7edu_1",
+     "7eqj_1",
+     "8thv_1",
+     "8upy_1"
+    ]
+   },
+   "VAL39": {
+    "pdb_hits": [],
+    "seq_hits": []
+   }
+  },
+  "grid": {
+   "n": 556,
+   "pdb": 536,
+   "n_seq": 556,
+   "latest": "2021-09-29",
+   "POST22": {
+    "pdb_hits": [],
+    "seq_hits": []
+   },
+   "VAL39": {
+    "pdb_hits": [],
+    "seq_hits": []
+   }
+  },
+  "grid_fit": {
+   "n": 778,
+   "pdb": 744,
+   "n_seq": 776,
+   "latest": "2021-09-29",
+   "POST22": {
+    "pdb_hits": [],
+    "seq_hits": [
+     "7eqj_1"
+    ]
+   },
+   "VAL39": {
+    "pdb_hits": [],
+    "seq_hits": []
+   }
+  },
+  "fixed_fit": {
+   "n": 816,
+   "pdb": 774,
+   "n_seq": 816,
+   "latest": "2021-09-29",
+   "POST22": {
+    "pdb_hits": [],
+    "seq_hits": [
+     "7eqj_1",
+     "8upy_1"
+    ]
+   },
+   "VAL39": {
+    "pdb_hits": [],
+    "seq_hits": []
+   }
+  }
+ },
+ "n_dev_pairs": 1920,
+ "n_folds": 5,
+ "bootstrap": {
+  "unit": "PDB, resample complete clusters, mean weighted by query, paired, positive improvement",
+  "n": 10000,
+  "seed": 163
+ },
+ "cohorts": [
+  "ALL47",
+  "SINGLE_CHAIN_29",
+  "SC_HOMOLOG_12",
+  "SC_STRICTLY_NOVEL_17",
+  "MULTICHAIN_18",
+  "EXACT_NOVEL_SEQ_42",
+  "SC_EXACT_NOVEL_SEQ",
+  "VAL39_CUT2021"
+ ],
+ "prior_benchmark_results_known": true,
+ "no_target_read_in_fit": true,
+ "development_sha256": "d688cde57b5f2ccec48fcc4b1b6822d1935e30c28e8c10d4b7bdeaf740c55ccd"
+}

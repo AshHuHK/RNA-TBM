@@ -1,0 +1,378 @@
+[
+  {
+    "id": "6ymc_1",
+    "pdb": "6ymc",
+    "L": 26,
+    "release": "2022-04-20",
+    "seq": "UCUCUGGUUAGGAAACUAACUAGGGA",
+    "sequence_sha256": "60030c2af68ccc5a0424039fab16b25509dbf92390d884f8f608d3cf62a47609"
+  },
+  {
+    "id": "7ecm_1",
+    "pdb": "7ecm",
+    "L": 12,
+    "release": "2022-03-16",
+    "seq": "GGGCCCGGACCC",
+    "sequence_sha256": "4cdff007c04096b5da3c3bde5dfc9b6ed25210c3f0374b6e3d3a98dbfbfb72e2"
+  },
+  {
+    "id": "7ecn_1",
+    "pdb": "7ecn",
+    "L": 12,
+    "release": "2022-03-16",
+    "seq": "GGGCCCGGACCC",
+    "sequence_sha256": "4cdff007c04096b5da3c3bde5dfc9b6ed25210c3f0374b6e3d3a98dbfbfb72e2"
+  },
+  {
+    "id": "7ecp_1",
+    "pdb": "7ecp",
+    "L": 12,
+    "release": "2022-03-16",
+    "seq": "GGGCCCGGUCCC",
+    "sequence_sha256": "8ce020cb13ed1fa703b20641a7d4acca818fb43cd9d6d4e2e5ddf475f2dd29f4"
+  },
+  {
+    "id": "7edl_1",
+    "pdb": "7edl",
+    "L": 22,
+    "release": "2022-03-16",
+    "seq": "UGCGUCACGCCGGCGAAGUCGC",
+    "sequence_sha256": "fe2ea4491ca8e36c4cb3e2f1b83f64e8e92a55403e601cf1db76e5ea3f9198e2"
+  },
+  {
+    "id": "7edm_1",
+    "pdb": "7edm",
+    "L": 22,
+    "release": "2022-03-16",
+    "seq": "UGCGUCGCGUCGACGAAGUCGC",
+    "sequence_sha256": "25c244419385491b9be09792f425f02ba45ea099008610c28fe6683a02ba092a"
+  },
+  {
+    "id": "7edu_1",
+    "pdb": "7edu",
+    "L": 12,
+    "release": "2022-03-23",
+    "seq": "GGACUCGACUCC",
+    "sequence_sha256": "3aa6f97f785e72329962d151225d40844dcfffef040ae6500ca5046959072c56"
+  },
+  {
+    "id": "7ei9_1",
+    "pdb": "7ei9",
+    "L": 18,
+    "release": "2022-03-30",
+    "seq": "GGCGAGAACCGGGGAGCC",
+    "sequence_sha256": "08e976cb14224d4151dde42145e0d8f244a04e8c79bd64a57095d23aa79bbb1a"
+  },
+  {
+    "id": "7eqj_1",
+    "pdb": "7eqj",
+    "L": 76,
+    "release": "2022-01-19",
+    "seq": "GGGUGAUUAGCUCAGCUGGGAGAGCACCUCCCUUACAAGGAGGGGGUCGGCGGUUCGAUCCCGUCAUCACCCACCA",
+    "sequence_sha256": "305b03a9cec4400a09c73a28c0d73097761974fe0fab1aa16eac7e2b7b7f1f3d"
+  },
+  {
+    "id": "7kub_1",
+    "pdb": "7kub",
+    "L": 60,
+    "release": "2022-06-01",
+    "seq": "CUGCUCUACCUUCACCAUGCCAAGUGGUCCCAGGCUGCACCCAUGGCAGAAGGAGGGCAG",
+    "sequence_sha256": "942a444a14cd907ee3173f3e2d047c5e5a8c94ecd38b4fb8ab74e32ee0c755f3"
+  },
+  {
+    "id": "7mlw_1",
+    "pdb": "7mlw",
+    "L": 125,
+    "release": "2022-01-12",
+    "seq": "GGAUCGCUAGGGUUCCGGUCGUGCGGCGUCGCCGCACGAUGCUGGUCCGAGAGCAAUCCGGUCUUGCCUUCGCCUCGUUCGCGAGGAAACGGCGAGGCUCCACGGAGGGAUAAAAGCCCGGGAGG",
+    "sequence_sha256": "239d26248a227cc327162bdee25945e74d15d0530e4ca2b324f89ac54d98b43a"
+  },
+  {
+    "id": "7rex_1",
+    "pdb": "7rex",
+    "L": 34,
+    "release": "2021-12-29",
+    "seq": "UGUGGUUCGCAACCAUCCCACAUAAAAAAACUAG",
+    "sequence_sha256": "ece479b524f9463b6ee1e753cf3ec8aa50c27ce239fff6dc8bafcd8099a0c440"
+  },
+  {
+    "id": "7shx_1",
+    "pdb": "7shx",
+    "L": 94,
+    "release": "2022-10-19",
+    "seq": "GGACCCAUAACCCACCUAGACCCUAGCUUCGGCUAGAGGGUCAACGCGAAAGCGAGGCCGGGUGGGCGGGUACGUCCGCCCUGGGGAGGGGUCC",
+    "sequence_sha256": "9f168f22a751ce228b1d3defb0f0364c468b460c25a8591b4ea7b542fcf44235"
+  },
+  {
+    "id": "7u4a_1",
+    "pdb": "7u4a",
+    "L": 70,
+    "release": "2023-09-06",
+    "seq": "GUCAGGCCGGCGAAAGUCGCCACAGUUUGGGGAAAGCUGUGCAGCCUGUAACUCUCCCACGAAAGUGGGU",
+    "sequence_sha256": "44c0c52a9885b54278ebd6df0387e82306bc89d75dacbb241a12eb8bff11b9ca"
+  },
+  {
+    "id": "7uga_1",
+    "pdb": "7uga",
+    "L": 43,
+    "release": "2022-04-13",
+    "seq": "GGGUGUAGAAAAGUAAGGGAAACUCAAACCCCUUUCUACACCC",
+    "sequence_sha256": "e683113e7d6a7cdefe317d45efc021498f5119f75d9b9f2c0a109bc4cd80afda"
+  },
+  {
+    "id": "7umc_1",
+    "pdb": "7umc",
+    "L": 70,
+    "release": "2022-07-06",
+    "seq": "GGAGUGGUUAGUCUACGUGGACCGACAAGACUUCGGUCGAAUCGGAAGGAAACUUAACGUAGUUCUAACC",
+    "sequence_sha256": "b8c2058a61024b26cfd19e103e7d4da414aa6839654ec7a5e103bc5f1072a15a"
+  },
+  {
+    "id": "7ume_1",
+    "pdb": "7ume",
+    "L": 28,
+    "release": "2022-07-06",
+    "seq": "GGCCGACAAGAACAGUUUCGAAUCGGCC",
+    "sequence_sha256": "8e487e86688e51412137e08347794e3bf8290556559282272cadfd707149366f"
+  },
+  {
+    "id": "7uri_1",
+    "pdb": "7uri",
+    "L": 90,
+    "release": "2022-08-10",
+    "seq": "GGAGGGGAAAUUCUAUCUGGUGAUAGACGGGAACUCUAAAUUCCUUGAAAUGCCUCGCCGCAUUGGGUUCGAUUCCCUUCCCCUCCGCCA",
+    "sequence_sha256": "a108a76c80b7961e671bc451131ef3eb3f60240562182cd2c4027d963fc5a4b6"
+  },
+  {
+    "id": "7v06_1",
+    "pdb": "7v06",
+    "L": 43,
+    "release": "2022-06-29",
+    "seq": "GGUGCUGUUUAUCCAUUUCAGAAUUGGGUGUCGACAUAGCACC",
+    "sequence_sha256": "698702b27cff094811be90c08c694beb6dd88430690da02fb7b13a2e01a129e5"
+  },
+  {
+    "id": "7y2p_1",
+    "pdb": "7y2p",
+    "L": 13,
+    "release": "2023-05-31",
+    "seq": "UUCUGCUGCUGAA",
+    "sequence_sha256": "6d13d8cbfe94d0380b6234b755ba85e47268a6bd879eea5dd2fffd013d0dcfa5"
+  },
+  {
+    "id": "8bwt_1",
+    "pdb": "8bwt",
+    "L": 26,
+    "release": "2023-08-30",
+    "seq": "GGCGUUUUCGCUUCGGCGUUUACGCC",
+    "sequence_sha256": "d15d5f26d1ba7ab848808a6bc49428212a2b485e529f545360de2d5a133420de"
+  },
+  {
+    "id": "8cq1_1",
+    "pdb": "8cq1",
+    "L": 44,
+    "release": "2023-09-20",
+    "seq": "GGGUGUGGCUGUCACUCGGCUGCAUGCUUAGUGCACUCACGCCC",
+    "sequence_sha256": "f73cf127f6e354a78ca4aebafa1980301829163d766dc1930a4323d6bff35dca"
+  },
+  {
+    "id": "8d28_1",
+    "pdb": "8d28",
+    "L": 33,
+    "release": "2022-11-30",
+    "seq": "GGCGAUACCAGCCGAAAGGCCCUUGGCAGCGCC",
+    "sequence_sha256": "cce6037d72c1a636fbaf380994331f10bd891279a175bb459f511b088cafd889"
+  },
+  {
+    "id": "8eyu_1",
+    "pdb": "8eyu",
+    "L": 45,
+    "release": "2023-05-31",
+    "seq": "GCGCCGGGCAGAGGUGGGUGGUGUGGAGGAGUAUCUGUCCGGCGC",
+    "sequence_sha256": "c746f1b02f8cce430e5756db62f61c6ad13ac93085dadd1b43a81b14200fbd9e"
+  },
+  {
+    "id": "8fcs_1",
+    "pdb": "8fcs",
+    "L": 71,
+    "release": "2023-02-22",
+    "seq": "GGAGAGGAGGCAAGAUGCUGGCAUAGCUGUUGAACUGGGAACCUGCUAUGCCAACAUAUUGCCAUCUUUCC",
+    "sequence_sha256": "028ddf57aa8e21ab9db096bb02474d096990a4a6dbe6ea9c3fa6a155ab0b2d53"
+  },
+  {
+    "id": "8hze_1",
+    "pdb": "8hze",
+    "L": 35,
+    "release": "2024-06-19",
+    "seq": "GAAGAUUGUAAACAUGCCGAAAGGCAGACACUUCC",
+    "sequence_sha256": "dae8b248b98373a49aee2054f35495e5d201cb1dbea8c6c91c3bfc196389654a"
+  },
+  {
+    "id": "8hzl_1",
+    "pdb": "8hzl",
+    "L": 84,
+    "release": "2024-06-19",
+    "seq": "GGAAGAUUGUAAACAGCGAGAUUGUAAACAGCGAGAUUGUAAACAUGCCGAAAGGCAGACACUCGCGACACUCGCGACACUUUC",
+    "sequence_sha256": "217ce689883834b65bb4dea2b39ef12a4f2c01a3b7d8ed32325be6fd4084a15d"
+  },
+  {
+    "id": "8its_1",
+    "pdb": "8its",
+    "L": 46,
+    "release": "2024-03-27",
+    "seq": "GGGAGUUAGACUCGCGAAAGCGAGGAACUGCGAAAGCAGUACUUCC",
+    "sequence_sha256": "48cd52dbd438a168776de99b7119de9617aeceba81b57f1ad4ef70dfd7ff9f5b"
+  },
+  {
+    "id": "8jhp_1",
+    "pdb": "8jhp",
+    "L": 27,
+    "release": "2024-05-29",
+    "seq": "ACUCGAAAGAACAUGUUUUCCAAGAGU",
+    "sequence_sha256": "e6aabe084feff1704e589a3f8152d82dd4b4369bcd8840be7031d73e41604516"
+  },
+  {
+    "id": "8q6n_1",
+    "pdb": "8q6n",
+    "L": 46,
+    "release": "2024-08-28",
+    "seq": "GGAGUAGAAGCGUUCAGCGGCCGAAAGGCCGCCCGGAAAUUGCUCC",
+    "sequence_sha256": "a3c3b833524a2c9ab737d3fb0383f36e7cec99ae38d82664ae7c46058a1bab37"
+  },
+  {
+    "id": "8s95_1",
+    "pdb": "8s95",
+    "L": 146,
+    "release": "2023-08-09",
+    "seq": "GCCCGGAUAGCUCAGUCGGUAGAGCAGCGGCUAAAACAGCUCUGGGACCCCAGAGGCCCACGUGGCGGCUAGUACUCCGGUAUUGCGGUACCCUUGUACGCCUGUUUUAGCCGCGGGUCCAGGGUUCAAGUCCCUGUUCGGGCGCC",
+    "sequence_sha256": "4366405608a4807ff13713185a2c13a3c15574db541c9fcb41c86c54902e0740"
+  },
+  {
+    "id": "8scf_1",
+    "pdb": "8scf",
+    "L": 30,
+    "release": "2023-07-12",
+    "seq": "GCGUUUAUAUAACAUGAAAUAUAUAUACGC",
+    "sequence_sha256": "5136634f9b402cf6afd191c4b8919c8e1304264ed5cd8155ca919bb62113b9c1"
+  },
+  {
+    "id": "8sch_1",
+    "pdb": "8sch",
+    "L": 68,
+    "release": "2023-07-12",
+    "seq": "GAGAAUCCAGCUCUGGAAGCGUUUAUAUAACAUGAAAUAUAUAUACGCAUUCCGAUCAAAGCUGGGUU",
+    "sequence_sha256": "1a7c1337e32e20e5960f53f1131dee9bf4e3d23ca3ed42a09ad1ad43091890ac"
+  },
+  {
+    "id": "8thv_1",
+    "pdb": "8thv",
+    "L": 29,
+    "release": "2023-08-02",
+    "seq": "GGCAGAUCUGAGCCUGGGAGCUCUCUGCC",
+    "sequence_sha256": "009a3155c2070b7e2bc7fe4b01041587c3baab2a9836a546f93403572b2f4f52"
+  },
+  {
+    "id": "8tqx_1",
+    "pdb": "8tqx",
+    "L": 19,
+    "release": "2024-03-06",
+    "seq": "UGAUCUGGGCCCAGUAUCA",
+    "sequence_sha256": "3f8c305329e6e5957ee938f9a71d6d468d5357d74c7d6bbecb271b3920ac4d9a"
+  },
+  {
+    "id": "8tsv_1",
+    "pdb": "8tsv",
+    "L": 25,
+    "release": "2024-03-06",
+    "seq": "CAGACUGCGAGGGCCCUCGAGUUUG",
+    "sequence_sha256": "33fa98b146bbc584d24ea026ed75bbee30302b902227bd02fe76419fe4b73117"
+  },
+  {
+    "id": "8u5t_1",
+    "pdb": "8u5t",
+    "L": 36,
+    "release": "2024-03-27",
+    "seq": "GCGUACGAAGGUGAGGAGAGGCGAGGAAGAGUACGC",
+    "sequence_sha256": "e3351fd63bae44d5bf0c4cfdbab298c4cdbba2e5e90ef917ec43c80e1fcf62a1"
+  },
+  {
+    "id": "8u60_1",
+    "pdb": "8u60",
+    "L": 36,
+    "release": "2024-03-27",
+    "seq": "GCGUACGAAGGAGAGGAGAGGAUGAGGAGAGUACGC",
+    "sequence_sha256": "42dfab4478418623b48bc70aa0d2c8705547271eb102e24d6e06166722b0c3f6"
+  },
+  {
+    "id": "8upt_1",
+    "pdb": "8upt",
+    "L": 71,
+    "release": "2024-01-10",
+    "seq": "GGGGGACGGUCCGGCGACCAGCGGGUCUCUAAAACCUAGCCAGCGGGGUUCGACGCCCCGGUCUCUCGCCA",
+    "sequence_sha256": "353d60f7a9c83d2b7538eb55343fc3edc45715e24360df12aab8385ccc070c7f"
+  },
+  {
+    "id": "8upy_1",
+    "pdb": "8upy",
+    "L": 72,
+    "release": "2024-09-04",
+    "seq": "GGAAACCUGAUCAUGUAGAUCGAAUGGACUCUAAAUCCGUUCAGCCGGGUUAGAUUCCCGGGGUUUCCGCCA",
+    "sequence_sha256": "06baa57c0720aa5af629e4d3ffd1c8157857c1bb94a3674c5032ed00e7336c55"
+  },
+  {
+    "id": "8ydc_1",
+    "pdb": "8ydc",
+    "L": 57,
+    "release": "2024-08-21",
+    "seq": "CGAGACAACCAGGAGUCUAUAAAAUUCCCACUGAUGAGACUGGACGAAAGACAUGUA",
+    "sequence_sha256": "4e2e5363a234002fb6c71fac9103164c50cc65881fad983ccb6fae0d6890a269"
+  },
+  {
+    "id": "9bun_1",
+    "pdb": "9bun",
+    "L": 48,
+    "release": "2024-06-05",
+    "seq": "GGACUCGGAAACGUGAAGGAGAGGCGCAAGGUUAACCGCCUCAGUCCA",
+    "sequence_sha256": "1658e749d2ea067b6918b6eaeed6444ad4c2aaa1ea688f6de45e90e2eecab298"
+  },
+  {
+    "id": "9cpd_1",
+    "pdb": "9cpd",
+    "L": 13,
+    "release": "2024-08-07",
+    "seq": "GACAGCUGCUGUC",
+    "sequence_sha256": "e12f1e9e60ee630e0b98f00c99596b01c349da1acecba51594c107d8c408a577"
+  },
+  {
+    "id": "9cpg_1",
+    "pdb": "9cpg",
+    "L": 13,
+    "release": "2024-08-07",
+    "seq": "GACAGCUGCUGUC",
+    "sequence_sha256": "e12f1e9e60ee630e0b98f00c99596b01c349da1acecba51594c107d8c408a577"
+  },
+  {
+    "id": "9cpi_1",
+    "pdb": "9cpi",
+    "L": 13,
+    "release": "2024-08-07",
+    "seq": "GACAGCUGCUGUC",
+    "sequence_sha256": "e12f1e9e60ee630e0b98f00c99596b01c349da1acecba51594c107d8c408a577"
+  },
+  {
+    "id": "9cpj_1",
+    "pdb": "9cpj",
+    "L": 13,
+    "release": "2024-08-07",
+    "seq": "GACAGCUGCUGUC",
+    "sequence_sha256": "e12f1e9e60ee630e0b98f00c99596b01c349da1acecba51594c107d8c408a577"
+  },
+  {
+    "id": "9eow_1",
+    "pdb": "9eow",
+    "L": 29,
+    "release": "2024-06-19",
+    "seq": "GGGUUUAUACCUUCCCAGGUAACAAACCC",
+    "sequence_sha256": "068b76ba6ac9cea9a703ffd90984bbd639cdb2f6d94daa58f900552064cb0219"
+  }
+]

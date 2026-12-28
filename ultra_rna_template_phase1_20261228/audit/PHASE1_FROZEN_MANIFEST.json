@@ -1,0 +1,94 @@
+{
+  "created_utc": "2026-12-28T12:09:52.182191+00:00",
+  "dev60_totals": {
+    "bucket_uid_counts": {
+      "129_256": 1669,
+      "33_128": 13704,
+      "gt256": 256,
+      "le32": 4099
+    },
+    "chain_cells": 603032992,
+    "mode0_cells": 130192756,
+    "n_auth_uids": 2171,
+    "n_pool_rows": 7695,
+    "n_queries": 60,
+    "query_chain_pairs": 70773,
+    "query_uid_pairs": 19728,
+    "rfam_pp_hits": 648
+  },
+  "locked_grid_choice": {
+    "alpha": 0.9,
+    "family": 0.2,
+    "pair": 2.4,
+    "pool": 0.65,
+    "pp": 5.0,
+    "ri": 1.5,
+    "stem": 1.5
+  },
+  "mode2_panel_totals": {
+    "n_cells": 959594440,
+    "n_pairs": 98388,
+    "n_queries": 12,
+    "n_templates": 8199,
+    "q_compact_lens": [
+      21,
+      10,
+      41,
+      55,
+      75,
+      5,
+      156,
+      157,
+      298,
+      412,
+      496,
+      54
+    ],
+    "q_rows": [
+      2,
+      4,
+      11,
+      66,
+      33,
+      886,
+      228,
+      9035,
+      1151,
+      237,
+      195,
+      7519
+    ],
+    "tpl_total_compact_pts": 539098
+  },
+  "projected_hashes": {
+    "frozen_inputs/dev2171_rfam_pp.json": "3f49163895ce6cf139a12cb9b647919c4d29701b186f28cccd31f2d7593888db",
+    "frozen_inputs/dev2171_ri.npy": "807a9e80c247a2498f4841ef30d5548b81b3fb1929b5d43d5c4f103c5b5ae32d",
+    "frozen_inputs/dev2171_ri_pool.npz": "655274a501fbe5d4f92e5f278d732d4cf6be92c78a0dda23db196dac43860caa",
+    "frozen_inputs/dev2171_uid_map.json": "324f65f6527c6a9bffa59068b443e23cbe91ad48411908941136a6758ca0343e",
+    "frozen_inputs/dev60_manifest.json": "70578842eabf251f9e1aa8d8eaf8d49b9c223f650263bffef2757fc094266080",
+    "frozen_inputs/mode2_panel_12x8199.npz": "ee4eed2e730c657896b49e9d03e5ffdad19a1a7fb6b3f5f487917fba9305c7fd"
+  },
+  "source_hashes": {
+    "M2/affine.cpp": "f89477c7d8f643c7a44cca2b9aeaf60d81a0f68cf2c5188b397fbf02692d3ebf",
+    "M2/classify.py": "2bb280db1efcef401b0b3fc39cd89517d9590280d144375a46ba552f4508c481",
+    "M2/compact.py": "bd6863a14063d81ee84a250325143b698572a48546db57423f17638058fcf312",
+    "M2/engine.py": "9b826d0f12d9d1497afa0b1e02931798704ac27e2c423ae9476da434cbda2986",
+    "M2/meta/deny.json": "e5df74355c14abf7275c4dcec8f923de8f33cac6bf851135e6049cea49eb6568",
+    "M2/meta/input_pool.json": "f79860afbd9ae7550d8ba1f7d4796ee9ecec3d00e920411a5922e8d2e0eb6bf7",
+    "M2/pack.py": "24800e313018d2ecbd77a9aaec2216c8665cd438f06a1f1b76962785ea1ceed6",
+    "M2/pool/observed.npy": "095794a09d824fd4e4fd1b3cc6cd75d9e943be8bdcfc358e90935cd6056e358e",
+    "M2/pool/registry.json": "2709e448bd70be1169fa1833bc208df6f82974a59a59d6787628b0e341df2c0c",
+    "M2/prior/rfam_pp.json": "f29f0d1f92f034fced5c1708b0eeed8206332856f5659c3d9f741b9e1a4749a2",
+    "M2/prior/ri.npy": "077dd919434cf0be19d4bc8dae0cdd3b7adc566a20bc65bdbfedfd1e6a9cbc32",
+    "M2/prior/ri_pool.npz": "4a7b15699d1ccd17fcfef49ef1370867c28f4d9e1cceb9f167c270067f22357c",
+    "M2/reranker_refit/LOCKED.json": "591d7361fbc06eb741858d206adf94937aa9f7647910de48c4a288433603911f",
+    "M2/reranker_refit/dev_queries.json": "d030aa3fd402362961d7b6864e3a87066cd35b20c6c62b80c5b42b8537e32044",
+    "M2/reranker_refit/pairridge.json": "b4678e11387988b6b6a47d2f83c701ae0d0fea29d5a7984a4dc625b138861b6e",
+    "M2/reranker_refit/split.json": "9692957dee2547ff2e46a54db3f1bfa902466c32cfad2f5375541058fc212e59",
+    "TBM/tbm_geometry_ext.py": "00822cc79b67b1894ed061bd37f0e2c6da3057ef6f29b9fbf23fa396a8fd1d2d",
+    "TBM/tbm_metrics.py": "3f3608780b4cd9f2535f7e516a1c71de327c7fb038c6924f7cf858898cc76d58",
+    "audit/affine_ref.so": "d13eda7236f58842e2a8725b36be0b207186fb64873eaa4e89ff2039d987c0a3"
+  },
+  "spec_version": "ultra_rna_template_phase1_v1",
+  "timing_lockfile": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase1_exec/audit/TIMING_LOCK"
+}

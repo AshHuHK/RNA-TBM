@@ -1,0 +1,10 @@
+{
+  "elapsed_sec": 0.84,
+  "n_extracted": 47,
+  "n_single_chain": 29,
+  "n_single_chain_strictly_novel": 17,
+  "n_le2021_train_pdbs": 3473,
+  "overlap_with_le2021_train": 0,
+  "min_release_date": "2021-12-29",
+  "max_release_date": "2024-09-04"
+}

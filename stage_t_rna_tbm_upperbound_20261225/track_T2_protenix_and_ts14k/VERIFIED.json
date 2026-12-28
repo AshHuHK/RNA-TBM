@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-24T23:50:42.089581+00:00",
+  "counts": {
+    "protenix_v05_val39_eval.tsv": 39,
+    "protenix_v05_val39_samples.tsv": 195,
+    "CIF_roundtrip.tsv": 195,
+    "protenix3d_fold_search_eval.tsv": 39,
+    "protenix3d_fold_search_eval_cut2021.tsv": 39,
+    "protenix3d_fold_search_hits.tsv": 4680,
+    "ts14k_val39_2d/per_query_2d.tsv": 390,
+    "CHECK_GEOMETRY.tsv": 312,
+    "posthoc_budget.tsv": 78
+  },
+  "checks": "six manifests, output counts, CIF count, primary selection, pooled metrics, hit thresholds, table coverage, linked files, cleanup",
+  "native": {
+    "v961_rmsd": 15.939743589743586,
+    "native_rmsd": 17.205487179487175,
+    "native_tm": 0.31713589743589743,
+    "native_lddt": 0.594671794871795,
+    "plddt_rmsd": 17.105861538461536,
+    "plddt_tm": 0.3186358974358974,
+    "plddt_lddt": 0.5911717948717949,
+    "best_rmsd": 16.278284615384617,
+    "best_tm": 0.32608461538461553,
+    "best_lddt": 0.6033307692307692,
+    "max_tm": 0.34206410256410263,
+    "max_lddt": 0.6200923076923076,
+    "union1": 11.345423076923076,
+    "union5": 10.857746153846154
+  },
+  "lock": "b10ba8ebc7c1fa991b48d03237a4563835cc92afa19a9e7a9553b7ff87c9d46c"
+}

@@ -1,0 +1,9 @@
+{
+  "utc": "2026-12-24T23:45:01.413135+00:00",
+  "primary": "ranking_score rank-1, unweighted query means. Best by minimum full three-bead RMSD. Cluster bootstrap by PDB, seed 20261225.",
+  "homology": "v961_ident < 0.55 for query strata. Novel geometric hit also requires NW identity <0.55, NW score strictly below top20 distinct-sequence floor and PDB not in NW top20.",
+  "geometric_hit": "Coverage >= 0.70 directly mapped C1, full TM >=0.45 and raw observed correspondence TM >=0.45 normalized by resolved target. Operational proxy only.",
+  "register": "compare same template 3-bead RMSD, TM, lDDT, and shared direct C1 residual at matched positions under same target chain. Macro by query.",
+  "pair_eval": "i<j separation >=3, resolved C1 primary. cWW reference implementation MW at 0.45, coarse nc_any threshold 0.5. Nonempty per-query AP and pooled AP, full mask secondary. BPfold is auxiliary only.",
+  "hybrid": "0.44*same-base fraction + 0.24*TS14k contact soft Dice + 0.24*five-sample C1 distance support + 0.08*direct C1 coverage. Pick highest. Diverse 4 templates: hybrid, NW1, geom1, then hybrid order (unique sequences). Gate uses hybrid when NW1 has >=60% matching full-query bases and >=80% direct coverage, else native ranking_score."
+}

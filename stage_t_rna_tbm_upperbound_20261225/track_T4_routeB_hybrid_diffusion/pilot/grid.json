@@ -1,0 +1,65 @@
+{
+  "B1_100_18": {
+    "method": "B1",
+    "fork": 100,
+    "alpha": 0.18,
+    "dstart": 200,
+    "w_dist": 0.0
+  },
+  "B1_100_50": {
+    "method": "B1",
+    "fork": 100,
+    "alpha": 0.5,
+    "dstart": 200,
+    "w_dist": 0.0
+  },
+  "B1_130_18": {
+    "method": "B1",
+    "fork": 130,
+    "alpha": 0.18,
+    "dstart": 200,
+    "w_dist": 0.0
+  },
+  "B1_130_50": {
+    "method": "B1",
+    "fork": 130,
+    "alpha": 0.5,
+    "dstart": 200,
+    "w_dist": 0.0
+  },
+  "B2_70_45": {
+    "method": "B2",
+    "fork": 200,
+    "alpha": 0.0,
+    "dstart": 70,
+    "w_dist": 0.45
+  },
+  "B2_70_120": {
+    "method": "B2",
+    "fork": 200,
+    "alpha": 0.0,
+    "dstart": 70,
+    "w_dist": 1.2
+  },
+  "B2_105_45": {
+    "method": "B2",
+    "fork": 200,
+    "alpha": 0.0,
+    "dstart": 105,
+    "w_dist": 0.45
+  },
+  "B2_105_120": {
+    "method": "B2",
+    "fork": 200,
+    "alpha": 0.0,
+    "dstart": 105,
+    "w_dist": 1.2
+  },
+  "B12_115_85": {
+    "method": "B12",
+    "fork": 115,
+    "alpha": 0.3,
+    "dstart": 85,
+    "w_dist": 0.65
+  }
+}

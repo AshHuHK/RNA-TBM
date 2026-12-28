@@ -1,0 +1,22 @@
+{
+ "utc": "2026-12-25T00:25:56.514013+00:00",
+ "counts": {
+  "queries": 47,
+  "gate_pass": 33,
+  "screened": 6016,
+  "rescued": 0,
+  "backfill": 82,
+  "templates": 2760,
+  "overrides_20": 558,
+  "top_coordinates": 376,
+  "overrides_40": 1133
+ },
+ "cif": 235,
+ "max_bead_error": 3.5522460990478066e-06,
+ "max_plddt_error": 1.113533039642789e-05,
+ "max_allocated_mib": 2671.58154296875,
+ "gpu_seconds": 505.1461978703737,
+ "config_sha256": "1d4dc6490bcca293a3873d44d9c89fbd12a9c8372cae3e35e7996b1c7c566b4c",
+ "ridge_sha256": "052bdfab95c3394f3a904c8146ec3766421139cf48cfd2f1d9a277507cd7ccff",
+ "frozen_inputs": 26
+}

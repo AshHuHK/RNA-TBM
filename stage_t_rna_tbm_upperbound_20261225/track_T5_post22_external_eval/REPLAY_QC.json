@@ -1,0 +1,7 @@
+{
+  "rows": 2444,
+  "metric_mean_median_pairs": 1820,
+  "rmsd_intervals": 532,
+  "CI_check": "10,000 direct paired PDB resamples per stratum in flat-table order sorted by qid. Absolute error under 1e-9.",
+  "all_pass": true
+}

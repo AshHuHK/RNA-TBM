@@ -1,0 +1,28 @@
+{
+ "train577": {
+  "index_pdb": 577,
+  "index_pdb_seqs": 577,
+  "cww_finite": 577,
+  "single": 260,
+  "multi": 317
+ },
+ "dev36": {
+  "index_pdb": 36,
+  "index_pdb_seqs": 36,
+  "cww_finite": 36,
+  "single": 22,
+  "multi": 14
+ },
+ "rnp76": {
+  "index_pdb": 59,
+  "identical_ordered_full_chains": 26,
+  "keys_hit": 37
+ },
+ "rnp30": {},
+ "sealed71": {
+  "sealed_tag_ok": 71,
+  "cww_finite": 71,
+  "single": 47,
+  "multi": 24
+ }
+}

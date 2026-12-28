@@ -1,0 +1,96 @@
+{
+  "utc": "2026-12-24T23:41:07.809177+00:00",
+  "rows": [
+    {
+      "filename": "omni_temporal_aux_train.jsonl",
+      "entries": 674,
+      "unique_chains": 1069,
+      "dated": 0,
+      "max_date": "NA",
+      "post_cutoff": 0,
+      "pdb_cross": null,
+      "identical_query_ids": [],
+      "sha256": "e68aaf31625b32a7b9c2e963e1b89806e05a5042aa28167dd9fd99a35debe8e5"
+    },
+    {
+      "filename": "omni_temporal_cb_train.jsonl",
+      "entries": 2031,
+      "unique_chains": 3284,
+      "dated": 0,
+      "max_date": "NA",
+      "post_cutoff": 0,
+      "pdb_cross": null,
+      "identical_query_ids": [],
+      "sha256": "d3752e3c6992bea40c6e76d83e11fe80e056a2fc4f9b049fb7fbe496bfc27645"
+    },
+    {
+      "filename": "omni_temporal_dev.jsonl",
+      "entries": 50,
+      "unique_chains": 71,
+      "dated": 50,
+      "max_date": "2021-03-03",
+      "post_cutoff": 0,
+      "pdb_cross": [],
+      "identical_query_ids": [],
+      "sha256": "094aabe2cdab9fdfe404b7eab32875c3d8e3a25fd15f64e0b57eb13daa2d6a98"
+    },
+    {
+      "filename": "omni_temporal_k23_train.jsonl",
+      "entries": 214,
+      "unique_chains": 178,
+      "dated": 0,
+      "max_date": "NA",
+      "post_cutoff": 0,
+      "pdb_cross": null,
+      "identical_query_ids": [],
+      "sha256": "bf38cf9d0487c6fb673ee12032196268a7868a56fd50a3dd29d7e4b44c66f6df"
+    },
+    {
+      "filename": "omni_temporal_mc_dev.jsonl",
+      "entries": 24,
+      "unique_chains": 24,
+      "dated": 0,
+      "max_date": "NA",
+      "post_cutoff": 0,
+      "pdb_cross": null,
+      "identical_query_ids": [],
+      "sha256": "32969f10d1399e7c69568e6f22328b8c7604221ddfdfe3c412ee7e5eb98b468d"
+    },
+    {
+      "filename": "omni_temporal_mc_train.jsonl",
+      "entries": 1003,
+      "unique_chains": 994,
+      "dated": 0,
+      "max_date": "NA",
+      "post_cutoff": 0,
+      "pdb_cross": null,
+      "identical_query_ids": [],
+      "sha256": "866819da8b51d3a1010b2e7daee22bb606882165fb38d6867cf03585be2b8c42"
+    },
+    {
+      "filename": "omni_temporal_strictneg_dev.jsonl",
+      "entries": 40,
+      "unique_chains": 61,
+      "dated": 0,
+      "max_date": "NA",
+      "post_cutoff": 0,
+      "pdb_cross": null,
+      "identical_query_ids": [],
+      "sha256": "97ffe8af7f7da53adaec4b8e01ecf36c1c86869e03ca61f95a65c155fe5eb186"
+    },
+    {
+      "filename": "omni_temporal_train.jsonl",
+      "entries": 1902,
+      "unique_chains": 1752,
+      "dated": 1902,
+      "max_date": "2021-09-29",
+      "post_cutoff": 0,
+      "pdb_cross": [],
+      "identical_query_ids": [],
+      "sha256": "78d51fe73d7d96e7f7bf7d0e1aa6246fb998aa8eae33487e8c1ecb99e5a0be20"
+    }
+  ],
+  "training_manifest": "temporal",
+  "run_sha256": "3a2cf29c9e318df72aba7478b9ede7653152512dd385fd4d906dcdde1dcd4075",
+  "warning": "Checks recorded manifest PDB dates and exact normalized chain equality only. Undated streams, external pretraining, and historical reports cannot be independently certified from these manifests."
+}

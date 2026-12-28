@@ -1,0 +1,8 @@
+{
+  "mode": "T2 NW adapter dry run only. No T3 data accessed.",
+  "utc": "2026-12-25T00:12:59.653214+00:00",
+  "input_sha256": "2cb16284fae7ef3fba0e42d61585ce844ae4e1753b22643b9cd2a62f2f071a05",
+  "count": 39,
+  "mapping_axis": "zero-based query_index,template_index",
+  "transfer": "coords_from_alignment_compact"
+}

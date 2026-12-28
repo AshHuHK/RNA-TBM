@@ -1,0 +1,20 @@
+{
+  "utc": "2026-12-24T23:27:26.718420+00:00",
+  "hashes": {
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai/Protenix_v1/checkpoint/protenix_base_default_v0.5.0.pt": "9ea20b0aba42f2256711da1d0cd081510a4b291e64375bff6b70ced70b87a5f1",
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_rfm_lw_ssadapter_20261221/wave15_overnight_omni_20261222/runs/sweetspot_B_temporal_14k/best_scratch.pt": "16da9b559f25122794d687605f11d9274ab95ef7b425d2999a906f4e30666b18",
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_rfm_lw_ssadapter_20261221/wave15_overnight_omni_20261222/data/unified_feature_index.json": "7111d6515d72c4ff9f41f39f01e9cf4deb694d373d3463823813d0773b9daaa0",
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_rfm_lw_ssadapter_20261221/wave15_overnight_omni_20261222/eval_wave15_scratch.py": "71e2f901db4addbe5ce11393e3a5a2b6638f09d40a390252d109aa67fe1fd4b0",
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_rfm_lw_ssadapter_20261221/wave15_overnight_omni_20261222/train_rfmcofold_omni_scratch.py": "2f19f6abb8acc93c5358fe1d8582c67d5a35ca878f4316d00fbd1443bdb454de",
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_upperbound_20261225/scripts/tbm_metrics.py": "3f3608780b4cd9f2535f7e516a1c71de327c7fb038c6924f7cf858898cc76d58",
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_upperbound_20261225/scripts/build_tbm_corpus.py": "242110e8dd452a1c26a13f0987b53d0e0befaa4fbf515228cd661e7984f4aba2",
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_upperbound_20261225/shared_corpus/train_templates.pkl": "95e3f3d0dfd243ecd30be82a2de057bf7749adcf875858f931996161c16c0ae2",
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_upperbound_20261225/shared_corpus/corpus_stats.json": "14f8ec15eec95cfe984fafd459725f8cc2187a3fb2be2b5201e65d3e1a921bbf"
+  },
+  "pdb_overlap": 0,
+  "n_pre2021": 4966,
+  "all_queries": 39,
+  "all_train": 7925,
+  "release_max_train": "2025-12-17",
+  "release_min_val": "2025-06-04"
+}

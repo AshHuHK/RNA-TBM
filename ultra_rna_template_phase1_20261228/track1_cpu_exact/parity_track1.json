@@ -1,0 +1,3222 @@
+{
+  "adversarial": {
+    "checks": [
+      "N_mismatch",
+      "repeated_scatter",
+      "missing_C1",
+      "empty_edges",
+      "fixed_point",
+      "stable_tie",
+      "duplicate_PDB",
+      "duplicate_UID",
+      "19_of_20",
+      "one_usable",
+      "no_alignment",
+      "all_high",
+      "empty_pool",
+      "lazy_20_of_25"
+    ],
+    "counters": {
+      "calls": 4,
+      "first": 2,
+      "fixed": 2,
+      "no_edges": 1,
+      "no_first": 1
+    },
+    "passed": true
+  },
+  "operators": {
+    "nan_18A_duplicate_empty": true,
+    "panels": [
+      {
+        "chains": 8205,
+        "chains_different": 0,
+        "elements": 72486449,
+        "empty": 0,
+        "finite_mask_diff": 0,
+        "indices": 539110,
+        "max_abs": 0.0,
+        "op": "Op-A",
+        "sha256": "9a4b2464de1ba41bace3145203c91c5566fa9fc00589978711d7be04e20ea778",
+        "uint64_diff": 0
+      },
+      {
+        "chains": 5772,
+        "chains_different": 0,
+        "elements": 36761694,
+        "empty": 2433,
+        "finite_mask_diff": 0,
+        "indices": 266690,
+        "max_abs": 0.0,
+        "op": "Op-B",
+        "sha256": "8b5d76ccdb4e84e8e562c6564daa3990edb10499e651c8e5501957c5624808b4",
+        "uint64_diff": 0
+      }
+    ],
+    "passed": true,
+    "table_bytes": 685287088
+  },
+  "passed": true,
+  "repeat_files": {
+    "AB": {
+      "different": 0,
+      "files": 180,
+      "snapshots": 36
+    },
+    "SC": {
+      "different": 0,
+      "files": 60,
+      "snapshots": 36
+    }
+  },
+  "workers": [
+    {
+      "counts": {
+        "std8_empty": 0,
+        "std8_ordered": 60,
+        "std8_rank1": 60,
+        "std8_set": 60,
+        "std8_slots": 480,
+        "top4_empty": 51,
+        "top4_ordered": 60,
+        "top4_rank1": 60,
+        "top4_set": 60,
+        "top4_slots": 17,
+        "top8_empty": 0,
+        "top8_ordered": 60,
+        "top8_rank1": 60,
+        "top8_set": 60,
+        "top8_slots": 480
+      },
+      "fields": {
+        "A_B_compact/align_conf": {
+          "bad": 0,
+          "elements": 43399,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/align_coverage": {
+          "bad": 0,
+          "elements": 497,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/atom_mask": {
+          "bad": 0,
+          "elements": 173596,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/coords": {
+          "bad": 0,
+          "elements": 520788,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/cos_conf": {
+          "bad": 0,
+          "elements": 43399,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/coverage": {
+          "bad": 0,
+          "elements": 497,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/frame_axes": {
+          "bad": 0,
+          "elements": 390591,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/frame_mask": {
+          "bad": 0,
+          "elements": 43399,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/frame_origin": {
+          "bad": 0,
+          "elements": 130197,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/frame_source": {
+          "bad": 0,
+          "elements": 43399,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/map_support": {
+          "bad": 0,
+          "elements": 43399,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/mapped_mask": {
+          "bad": 0,
+          "elements": 43399,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/seq_id": {
+          "bad": 0,
+          "elements": 497,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/t3_score": {
+          "bad": 0,
+          "elements": 497,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/template_aatype": {
+          "bad": 0,
+          "elements": 43399,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/template_index": {
+          "bad": 0,
+          "elements": 43399,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/components": {
+          "bad": 0,
+          "elements": 212319,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/decision": {
+          "bad": 0,
+          "elements": 70773,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/eligible_rows": {
+          "bad": 0,
+          "elements": 83903,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/feature_values": {
+          "bad": 0,
+          "elements": 18270,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/four_maps": {
+          "bad": 0,
+          "elements": 421728,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/n_aligned": {
+          "bad": 0,
+          "elements": 70773,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/n_direct": {
+          "bad": 0,
+          "elements": 70773,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/n_match": {
+          "bad": 0,
+          "elements": 70773,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/n_usable": {
+          "bad": 0,
+          "elements": 70773,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/nominated_rank": {
+          "bad": 0,
+          "elements": 1218,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/nominated_rows": {
+          "bad": 0,
+          "elements": 1218,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/nominated_tier": {
+          "bad": 0,
+          "elements": 1218,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/pair_map": {
+          "bad": 0,
+          "elements": 5935951,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/raw_cos": {
+          "bad": 0,
+          "elements": 105432,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/reasons": {
+          "bad": 0,
+          "elements": 770400,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/retrieval": {
+          "bad": 0,
+          "elements": 70773,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/retrieval_rank": {
+          "bad": 0,
+          "elements": 70773,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/retrieval_rows": {
+          "bad": 0,
+          "elements": 70773,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/scores": {
+          "bad": 0,
+          "elements": 1218,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/selected_rows": {
+          "bad": 0,
+          "elements": 497,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/tier": {
+          "bad": 0,
+          "elements": 70773,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_S_standard/feature_values": {
+          "bad": 0,
+          "elements": 18000,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_S_standard/four_maps": {
+          "bad": 0,
+          "elements": 412720,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_S_standard/nominated_rank": {
+          "bad": 0,
+          "elements": 1200,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_S_standard/nominated_rows": {
+          "bad": 0,
+          "elements": 1200,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_S_standard/nominated_tier": {
+          "bad": 0,
+          "elements": 1200,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_S_standard/raw_cos": {
+          "bad": 0,
+          "elements": 103180,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_S_standard/retrieval_rank": {
+          "bad": 0,
+          "elements": 1200,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_S_standard/scores": {
+          "bad": 0,
+          "elements": 1200,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_S_standard/selected_rows": {
+          "bad": 0,
+          "elements": 480,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "S_C_standard/feature_values": {
+          "bad": 0,
+          "elements": 18000,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "S_C_standard/four_maps": {
+          "bad": 0,
+          "elements": 412720,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "S_C_standard/nominated_rank": {
+          "bad": 0,
+          "elements": 1200,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "S_C_standard/nominated_rows": {
+          "bad": 0,
+          "elements": 1200,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "S_C_standard/nominated_tier": {
+          "bad": 0,
+          "elements": 1200,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "S_C_standard/raw_cos": {
+          "bad": 0,
+          "elements": 103180,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "S_C_standard/retrieval_rank": {
+          "bad": 0,
+          "elements": 1200,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "S_C_standard/scores": {
+          "bad": 0,
+          "elements": 1200,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "S_C_standard/selected_rows": {
+          "bad": 0,
+          "elements": 480,
+          "keys": 60,
+          "max_abs": 0.0
+        }
+      },
+      "keys": 60,
+      "passed": true,
+      "problems": [],
+      "rows": [
+        {
+          "chains": 355,
+          "key": "1S34_A",
+          "low_usable": 2,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 131,
+          "tied_scores": 0,
+          "top": [
+            460,
+            49,
+            2,
+            765,
+            54,
+            47,
+            309,
+            610
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 431,
+          "key": "2ESE_B",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 170,
+          "tied_scores": 0,
+          "top": [
+            3,
+            460,
+            732,
+            518,
+            664,
+            670,
+            54,
+            647
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1729,
+          "key": "2N82_A",
+          "low_usable": 5,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 994,
+          "tied_scores": 0,
+          "top": [
+            1636,
+            1627,
+            1917,
+            732,
+            685,
+            1620,
+            610,
+            1529
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 287,
+          "key": "1NZ1_A",
+          "low_usable": 1,
+          "n_high": 1,
+          "n_std": 20,
+          "tied_retrieval": 108,
+          "tied_scores": 0,
+          "top": [
+            358,
+            357,
+            143,
+            359,
+            361,
+            778,
+            3073,
+            121,
+            164
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 933,
+          "key": "2LJJ_A",
+          "low_usable": 3,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 454,
+          "tied_scores": 0,
+          "top": [
+            588,
+            762,
+            1458,
+            1582,
+            518,
+            1402,
+            55,
+            1343
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1015,
+          "key": "2LUN_A",
+          "low_usable": 2,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 494,
+          "tied_scores": 0,
+          "top": [
+            1402,
+            1427,
+            1401,
+            512,
+            670,
+            47,
+            121,
+            1611
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1641,
+          "key": "2NC0_A",
+          "low_usable": 2,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 938,
+          "tied_scores": 0,
+          "top": [
+            1582,
+            1521,
+            1458,
+            518,
+            607,
+            1393,
+            610,
+            1163
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 2420,
+          "key": "6SNJ_B",
+          "low_usable": 11,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1423,
+          "tied_scores": 0,
+          "top": [
+            1681,
+            1627,
+            47,
+            588,
+            292,
+            1611,
+            3339,
+            4028
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 2104,
+          "key": "6VUI_A",
+          "low_usable": 4,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1215,
+          "tied_scores": 0,
+          "top": [
+            1546,
+            975,
+            343,
+            1171,
+            375,
+            14,
+            3341,
+            6984
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 639,
+          "key": "3FU2_C",
+          "low_usable": 1,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 316,
+          "tied_scores": 0,
+          "top": [
+            1171,
+            975,
+            375,
+            406,
+            1512,
+            2192,
+            684,
+            460
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1294,
+          "key": "4X4O_D",
+          "low_usable": 4,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 722,
+          "tied_scores": 0,
+          "top": [
+            120,
+            460,
+            3317,
+            121,
+            582,
+            197,
+            273,
+            49
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 2079,
+          "key": "5NZ3_A",
+          "low_usable": 43,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1415,
+          "tied_scores": 0,
+          "top": [
+            1176,
+            1841,
+            440,
+            2944,
+            2945,
+            86,
+            156,
+            423
+          ],
+          "unmapped": 31
+        },
+        {
+          "chains": 501,
+          "key": "2JYH_B",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 245,
+          "tied_scores": 0,
+          "top": [
+            423,
+            780,
+            1343,
+            513,
+            25,
+            47,
+            336,
+            747
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 710,
+          "key": "3ZD4_A",
+          "low_usable": 3,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 351,
+          "tied_scores": 0,
+          "top": [
+            254,
+            1544,
+            786,
+            139,
+            102,
+            1842,
+            1834,
+            1836
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 232,
+          "key": "1QZW_B",
+          "low_usable": 1,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 117,
+          "tied_scores": 0,
+          "top": [
+            67,
+            102,
+            1141,
+            150,
+            495,
+            61,
+            254,
+            680
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 436,
+          "key": "2K96_A",
+          "low_usable": 0,
+          "n_high": 1,
+          "n_std": 20,
+          "tied_retrieval": 213,
+          "tied_scores": 0,
+          "top": [
+            1838,
+            684,
+            1833,
+            119,
+            407,
+            1880,
+            774,
+            12,
+            512
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 629,
+          "key": "2M8K_A",
+          "low_usable": 4,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 307,
+          "tied_scores": 0,
+          "top": [
+            1557,
+            1531,
+            336,
+            1554,
+            1555,
+            1374,
+            512,
+            1563
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1493,
+          "key": "5EAQ_A",
+          "low_usable": 7,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1003,
+          "tied_scores": 0,
+          "top": [
+            2654,
+            482,
+            254,
+            156,
+            3362,
+            4045,
+            607,
+            1343
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 559,
+          "key": "4ENC_A",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 275,
+          "tied_scores": 0,
+          "top": [
+            1562,
+            2476,
+            513,
+            1428,
+            578,
+            780,
+            582,
+            2945
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1330,
+          "key": "2N4L_A",
+          "low_usable": 7,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 890,
+          "tied_scores": 0,
+          "top": [
+            1580,
+            1066,
+            1531,
+            413,
+            205,
+            1050,
+            1612,
+            1579
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 367,
+          "key": "3F4H_Y",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 175,
+          "tied_scores": 0,
+          "top": [
+            680,
+            606,
+            2340,
+            1276,
+            85,
+            1373,
+            482,
+            1834
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 2266,
+          "key": "6NOA_A",
+          "low_usable": 7,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1621,
+          "tied_scores": 0,
+          "top": [
+            1555,
+            1554,
+            1531,
+            1556,
+            1573,
+            8713,
+            578,
+            9527
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 516,
+          "key": "4JRC_B",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 255,
+          "tied_scores": 0,
+          "top": [
+            606,
+            2474,
+            1833,
+            511,
+            1838,
+            1839,
+            1832,
+            1834
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1668,
+          "key": "5XWP_C",
+          "low_usable": 11,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1197,
+          "tied_scores": 0,
+          "top": [
+            1692,
+            6633,
+            2828,
+            336,
+            5208,
+            3342,
+            7714,
+            7473
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 1514,
+          "key": "2N3R_A",
+          "low_usable": 4,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1132,
+          "tied_scores": 0,
+          "top": [
+            205,
+            780,
+            1589,
+            578,
+            1956,
+            1612,
+            2474,
+            1575
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 3128,
+          "key": "6UC9_B",
+          "low_usable": 7,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 2508,
+          "tied_scores": 0,
+          "top": [
+            10254,
+            9312,
+            1562,
+            1652,
+            8713,
+            8070,
+            8166,
+            9960
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 1914,
+          "key": "2N6W_A",
+          "low_usable": 7,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1513,
+          "tied_scores": 0,
+          "top": [
+            1531,
+            1557,
+            1573,
+            1612,
+            1555,
+            1554,
+            1535,
+            336
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 608,
+          "key": "4WZJ_Y",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 349,
+          "tied_scores": 0,
+          "top": [
+            2063,
+            3842,
+            1635,
+            1574,
+            1656,
+            3730,
+            1880,
+            3847
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 345,
+          "key": "3EPK_F",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 212,
+          "tied_scores": 0,
+          "top": [
+            136,
+            199,
+            235,
+            155,
+            3298,
+            1182,
+            559,
+            1109
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 425,
+          "key": "2L3J_B",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 266,
+          "tied_scores": 0,
+          "top": [
+            1555,
+            802,
+            1557,
+            1556,
+            1443,
+            1554,
+            2340,
+            1956
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 574,
+          "key": "2MF0_G",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 347,
+          "tied_scores": 0,
+          "top": [
+            680,
+            2945,
+            1454,
+            2540,
+            219,
+            1575,
+            2944,
+            1952
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 574,
+          "key": "4N0T_B",
+          "low_usable": 0,
+          "n_high": 1,
+          "n_std": 20,
+          "tied_retrieval": 347,
+          "tied_scores": 0,
+          "top": [
+            1428,
+            1373,
+            802,
+            1612,
+            3298,
+            3230,
+            194,
+            2578,
+            1606
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 262,
+          "key": "2OIH_B",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 171,
+          "tied_scores": 0,
+          "top": [
+            25,
+            440,
+            680,
+            578,
+            219,
+            412,
+            1428,
+            774
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 2224,
+          "key": "5X6B_P",
+          "low_usable": 5,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1798,
+          "tied_scores": 0,
+          "top": [
+            306,
+            850,
+            860,
+            5539,
+            2877,
+            3190,
+            7188,
+            4562
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 1842,
+          "key": "5D5L_A",
+          "low_usable": 2,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1497,
+          "tied_scores": 0,
+          "top": [
+            1656,
+            582,
+            1880,
+            1692,
+            1612,
+            2476,
+            1652,
+            2474
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 2899,
+          "key": "6SVS_B",
+          "low_usable": 1,
+          "n_high": 2,
+          "n_std": 20,
+          "tied_retrieval": 2382,
+          "tied_scores": 0,
+          "top": [
+            7404,
+            3056,
+            2828,
+            7473,
+            6544,
+            1556,
+            6152,
+            7714,
+            6488,
+            6492
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1805,
+          "key": "5FW3_A",
+          "low_usable": 4,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1466,
+          "tied_scores": 0,
+          "top": [
+            2828,
+            6520,
+            1531,
+            1455,
+            6988,
+            1557,
+            1555,
+            4523
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 529,
+          "key": "4Q9Q_R",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 330,
+          "tied_scores": 0,
+          "top": [
+            1652,
+            1956,
+            2133,
+            3174,
+            580,
+            2944,
+            2945,
+            2340
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1670,
+          "key": "5AH5_C",
+          "low_usable": 4,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1345,
+          "tied_scores": 0,
+          "top": [
+            850,
+            1231,
+            1950,
+            199,
+            860,
+            5324,
+            2748,
+            5148
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 337,
+          "key": "3K0J_E",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 222,
+          "tied_scores": 0,
+          "top": [
+            2340,
+            780,
+            3298,
+            1053,
+            1952,
+            2476,
+            2489,
+            2528
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1607,
+          "key": "5AOX_C",
+          "low_usable": 4,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1296,
+          "tied_scores": 0,
+          "top": [
+            117,
+            3240,
+            3241,
+            1256,
+            2867,
+            1258,
+            5060,
+            3698
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 2254,
+          "key": "5OMW_B",
+          "low_usable": 4,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1861,
+          "tied_scores": 0,
+          "top": [
+            850,
+            1231,
+            5324,
+            1950,
+            860,
+            2877,
+            5539,
+            2809
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 398,
+          "key": "3OXJ_B",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 262,
+          "tied_scores": 0,
+          "top": [
+            102,
+            1834,
+            1841,
+            1832,
+            1839,
+            1838,
+            1840,
+            1833
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 371,
+          "key": "3MUT_R",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 248,
+          "tied_scores": 0,
+          "top": [
+            2263,
+            2402,
+            2875,
+            2478,
+            438,
+            339,
+            2340,
+            710
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 370,
+          "key": "2KRL_A",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 258,
+          "tied_scores": 0,
+          "top": [
+            710,
+            1395,
+            1952,
+            1053,
+            2133,
+            2263,
+            1737,
+            2423
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 2560,
+          "key": "6MJ0_B",
+          "low_usable": 2,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 2156,
+          "tied_scores": 0,
+          "top": [
+            3240,
+            2867,
+            5498,
+            1231,
+            5324,
+            2489,
+            438,
+            3241
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 3458,
+          "key": "7JIL_3",
+          "low_usable": 4,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 2966,
+          "tied_scores": 0,
+          "top": [
+            9984,
+            10747,
+            4919,
+            8182,
+            11611,
+            7750,
+            10739,
+            5346
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 356,
+          "key": "4V8P_G3",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 252,
+          "tied_scores": 0,
+          "top": [
+            1473,
+            2049,
+            2047,
+            528,
+            339,
+            978,
+            2402,
+            65
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1380,
+          "key": "5A2T_Z",
+          "low_usable": 33,
+          "n_high": 5,
+          "n_std": 20,
+          "tied_retrieval": 1140,
+          "tied_scores": 0,
+          "top": [
+            6282,
+            2655,
+            2649,
+            4868,
+            5546,
+            2643,
+            1703,
+            3412,
+            6284,
+            978,
+            339,
+            2047
+          ],
+          "unmapped": 21
+        },
+        {
+          "chains": 398,
+          "key": "4V6U_B3",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 280,
+          "tied_scores": 0,
+          "top": [
+            339,
+            978,
+            2049,
+            2047,
+            528,
+            2402,
+            1473,
+            65
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1093,
+          "key": "4UYK_R",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 884,
+          "tied_scores": 0,
+          "top": [
+            339,
+            4480,
+            5531,
+            5498,
+            1053,
+            978,
+            2875,
+            1952
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 341,
+          "key": "3NDB_M",
+          "low_usable": 0,
+          "n_high": 3,
+          "n_std": 20,
+          "tied_retrieval": 245,
+          "tied_scores": 0,
+          "top": [
+            1994,
+            1472,
+            2875,
+            1789,
+            2551,
+            2402,
+            2049,
+            339,
+            1053,
+            1952,
+            425
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 2660,
+          "key": "6ND4_2",
+          "low_usable": 0,
+          "n_high": 1,
+          "n_std": 20,
+          "tied_retrieval": 2294,
+          "tied_scores": 0,
+          "top": [
+            7345,
+            7939,
+            2835,
+            2423,
+            7471,
+            7967,
+            8251,
+            6983,
+            8039
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1176,
+          "key": "5XXB_4",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 985,
+          "tied_scores": 0,
+          "top": [
+            7191,
+            2666,
+            2695,
+            5169,
+            3406,
+            4416,
+            2690,
+            7980
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1305,
+          "key": "6D8L_B",
+          "low_usable": 0,
+          "n_high": 2,
+          "n_std": 20,
+          "tied_retrieval": 1095,
+          "tied_scores": 0,
+          "top": [
+            2835,
+            782,
+            1910,
+            949,
+            6296,
+            4093,
+            2846,
+            4091,
+            909,
+            230
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1173,
+          "key": "5XY3_4",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 982,
+          "tied_scores": 0,
+          "top": [
+            7191,
+            5169,
+            2666,
+            3406,
+            7980,
+            2849,
+            2695,
+            2690
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1363,
+          "key": "6RXV_C2",
+          "low_usable": 0,
+          "n_high": 2,
+          "n_std": 20,
+          "tied_retrieval": 1168,
+          "tied_scores": 0,
+          "top": [
+            8039,
+            7967,
+            9517,
+            7471,
+            8568,
+            6983,
+            2835,
+            8625,
+            7345,
+            7939
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1513,
+          "key": "6WLU_A",
+          "low_usable": 2,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1302,
+          "tied_scores": 0,
+          "top": [
+            3060,
+            7345,
+            2835,
+            10308,
+            4103,
+            4104,
+            8178,
+            949
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 484,
+          "key": "6Z1P_Aa",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 343,
+          "tied_scores": 0,
+          "top": [
+            9788,
+            6282,
+            2835,
+            949,
+            5546,
+            1910,
+            6983,
+            7471
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 229,
+          "key": "6WLO_A",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 114,
+          "tied_scores": 0,
+          "top": [
+            230,
+            909,
+            3430,
+            3493,
+            3496,
+            3446,
+            3494,
+            3492
+          ],
+          "unmapped": 0
+        }
+      ],
+      "workers": 1
+    },
+    {
+      "counts": {
+        "std8_empty": 0,
+        "std8_ordered": 60,
+        "std8_rank1": 60,
+        "std8_set": 60,
+        "std8_slots": 480,
+        "top4_empty": 51,
+        "top4_ordered": 60,
+        "top4_rank1": 60,
+        "top4_set": 60,
+        "top4_slots": 17,
+        "top8_empty": 0,
+        "top8_ordered": 60,
+        "top8_rank1": 60,
+        "top8_set": 60,
+        "top8_slots": 480
+      },
+      "fields": {
+        "A_B_compact/align_conf": {
+          "bad": 0,
+          "elements": 43399,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/align_coverage": {
+          "bad": 0,
+          "elements": 497,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/atom_mask": {
+          "bad": 0,
+          "elements": 173596,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/coords": {
+          "bad": 0,
+          "elements": 520788,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/cos_conf": {
+          "bad": 0,
+          "elements": 43399,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/coverage": {
+          "bad": 0,
+          "elements": 497,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/frame_axes": {
+          "bad": 0,
+          "elements": 390591,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/frame_mask": {
+          "bad": 0,
+          "elements": 43399,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/frame_origin": {
+          "bad": 0,
+          "elements": 130197,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/frame_source": {
+          "bad": 0,
+          "elements": 43399,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/map_support": {
+          "bad": 0,
+          "elements": 43399,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/mapped_mask": {
+          "bad": 0,
+          "elements": 43399,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/seq_id": {
+          "bad": 0,
+          "elements": 497,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/t3_score": {
+          "bad": 0,
+          "elements": 497,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/template_aatype": {
+          "bad": 0,
+          "elements": 43399,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_compact/template_index": {
+          "bad": 0,
+          "elements": 43399,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/components": {
+          "bad": 0,
+          "elements": 212319,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/decision": {
+          "bad": 0,
+          "elements": 70773,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/eligible_rows": {
+          "bad": 0,
+          "elements": 83903,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/feature_values": {
+          "bad": 0,
+          "elements": 18270,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/four_maps": {
+          "bad": 0,
+          "elements": 421728,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/n_aligned": {
+          "bad": 0,
+          "elements": 70773,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/n_direct": {
+          "bad": 0,
+          "elements": 70773,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/n_match": {
+          "bad": 0,
+          "elements": 70773,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/n_usable": {
+          "bad": 0,
+          "elements": 70773,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/nominated_rank": {
+          "bad": 0,
+          "elements": 1218,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/nominated_rows": {
+          "bad": 0,
+          "elements": 1218,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/nominated_tier": {
+          "bad": 0,
+          "elements": 1218,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/pair_map": {
+          "bad": 0,
+          "elements": 5935951,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/raw_cos": {
+          "bad": 0,
+          "elements": 105432,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/reasons": {
+          "bad": 0,
+          "elements": 770400,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/retrieval": {
+          "bad": 0,
+          "elements": 70773,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/retrieval_rank": {
+          "bad": 0,
+          "elements": 70773,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/retrieval_rows": {
+          "bad": 0,
+          "elements": 70773,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/scores": {
+          "bad": 0,
+          "elements": 1218,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/selected_rows": {
+          "bad": 0,
+          "elements": 497,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_B_evidence/tier": {
+          "bad": 0,
+          "elements": 70773,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_S_standard/feature_values": {
+          "bad": 0,
+          "elements": 18000,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_S_standard/four_maps": {
+          "bad": 0,
+          "elements": 412720,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_S_standard/nominated_rank": {
+          "bad": 0,
+          "elements": 1200,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_S_standard/nominated_rows": {
+          "bad": 0,
+          "elements": 1200,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_S_standard/nominated_tier": {
+          "bad": 0,
+          "elements": 1200,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_S_standard/raw_cos": {
+          "bad": 0,
+          "elements": 103180,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_S_standard/retrieval_rank": {
+          "bad": 0,
+          "elements": 1200,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_S_standard/scores": {
+          "bad": 0,
+          "elements": 1200,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "A_S_standard/selected_rows": {
+          "bad": 0,
+          "elements": 480,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "S_C_standard/feature_values": {
+          "bad": 0,
+          "elements": 18000,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "S_C_standard/four_maps": {
+          "bad": 0,
+          "elements": 412720,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "S_C_standard/nominated_rank": {
+          "bad": 0,
+          "elements": 1200,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "S_C_standard/nominated_rows": {
+          "bad": 0,
+          "elements": 1200,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "S_C_standard/nominated_tier": {
+          "bad": 0,
+          "elements": 1200,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "S_C_standard/raw_cos": {
+          "bad": 0,
+          "elements": 103180,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "S_C_standard/retrieval_rank": {
+          "bad": 0,
+          "elements": 1200,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "S_C_standard/scores": {
+          "bad": 0,
+          "elements": 1200,
+          "keys": 60,
+          "max_abs": 0.0
+        },
+        "S_C_standard/selected_rows": {
+          "bad": 0,
+          "elements": 480,
+          "keys": 60,
+          "max_abs": 0.0
+        }
+      },
+      "keys": 60,
+      "passed": true,
+      "problems": [],
+      "rows": [
+        {
+          "chains": 355,
+          "key": "1S34_A",
+          "low_usable": 2,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 131,
+          "tied_scores": 0,
+          "top": [
+            460,
+            49,
+            2,
+            765,
+            54,
+            47,
+            309,
+            610
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 431,
+          "key": "2ESE_B",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 170,
+          "tied_scores": 0,
+          "top": [
+            3,
+            460,
+            732,
+            518,
+            664,
+            670,
+            54,
+            647
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1729,
+          "key": "2N82_A",
+          "low_usable": 5,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 994,
+          "tied_scores": 0,
+          "top": [
+            1636,
+            1627,
+            1917,
+            732,
+            685,
+            1620,
+            610,
+            1529
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 287,
+          "key": "1NZ1_A",
+          "low_usable": 1,
+          "n_high": 1,
+          "n_std": 20,
+          "tied_retrieval": 108,
+          "tied_scores": 0,
+          "top": [
+            358,
+            357,
+            143,
+            359,
+            361,
+            778,
+            3073,
+            121,
+            164
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 933,
+          "key": "2LJJ_A",
+          "low_usable": 3,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 454,
+          "tied_scores": 0,
+          "top": [
+            588,
+            762,
+            1458,
+            1582,
+            518,
+            1402,
+            55,
+            1343
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1015,
+          "key": "2LUN_A",
+          "low_usable": 2,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 494,
+          "tied_scores": 0,
+          "top": [
+            1402,
+            1427,
+            1401,
+            512,
+            670,
+            47,
+            121,
+            1611
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1641,
+          "key": "2NC0_A",
+          "low_usable": 2,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 938,
+          "tied_scores": 0,
+          "top": [
+            1582,
+            1521,
+            1458,
+            518,
+            607,
+            1393,
+            610,
+            1163
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 2420,
+          "key": "6SNJ_B",
+          "low_usable": 11,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1423,
+          "tied_scores": 0,
+          "top": [
+            1681,
+            1627,
+            47,
+            588,
+            292,
+            1611,
+            3339,
+            4028
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 2104,
+          "key": "6VUI_A",
+          "low_usable": 4,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1215,
+          "tied_scores": 0,
+          "top": [
+            1546,
+            975,
+            343,
+            1171,
+            375,
+            14,
+            3341,
+            6984
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 639,
+          "key": "3FU2_C",
+          "low_usable": 1,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 316,
+          "tied_scores": 0,
+          "top": [
+            1171,
+            975,
+            375,
+            406,
+            1512,
+            2192,
+            684,
+            460
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1294,
+          "key": "4X4O_D",
+          "low_usable": 4,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 722,
+          "tied_scores": 0,
+          "top": [
+            120,
+            460,
+            3317,
+            121,
+            582,
+            197,
+            273,
+            49
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 2079,
+          "key": "5NZ3_A",
+          "low_usable": 43,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1415,
+          "tied_scores": 0,
+          "top": [
+            1176,
+            1841,
+            440,
+            2944,
+            2945,
+            86,
+            156,
+            423
+          ],
+          "unmapped": 31
+        },
+        {
+          "chains": 501,
+          "key": "2JYH_B",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 245,
+          "tied_scores": 0,
+          "top": [
+            423,
+            780,
+            1343,
+            513,
+            25,
+            47,
+            336,
+            747
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 710,
+          "key": "3ZD4_A",
+          "low_usable": 3,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 351,
+          "tied_scores": 0,
+          "top": [
+            254,
+            1544,
+            786,
+            139,
+            102,
+            1842,
+            1834,
+            1836
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 232,
+          "key": "1QZW_B",
+          "low_usable": 1,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 117,
+          "tied_scores": 0,
+          "top": [
+            67,
+            102,
+            1141,
+            150,
+            495,
+            61,
+            254,
+            680
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 436,
+          "key": "2K96_A",
+          "low_usable": 0,
+          "n_high": 1,
+          "n_std": 20,
+          "tied_retrieval": 213,
+          "tied_scores": 0,
+          "top": [
+            1838,
+            684,
+            1833,
+            119,
+            407,
+            1880,
+            774,
+            12,
+            512
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 629,
+          "key": "2M8K_A",
+          "low_usable": 4,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 307,
+          "tied_scores": 0,
+          "top": [
+            1557,
+            1531,
+            336,
+            1554,
+            1555,
+            1374,
+            512,
+            1563
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1493,
+          "key": "5EAQ_A",
+          "low_usable": 7,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1003,
+          "tied_scores": 0,
+          "top": [
+            2654,
+            482,
+            254,
+            156,
+            3362,
+            4045,
+            607,
+            1343
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 559,
+          "key": "4ENC_A",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 275,
+          "tied_scores": 0,
+          "top": [
+            1562,
+            2476,
+            513,
+            1428,
+            578,
+            780,
+            582,
+            2945
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1330,
+          "key": "2N4L_A",
+          "low_usable": 7,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 890,
+          "tied_scores": 0,
+          "top": [
+            1580,
+            1066,
+            1531,
+            413,
+            205,
+            1050,
+            1612,
+            1579
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 367,
+          "key": "3F4H_Y",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 175,
+          "tied_scores": 0,
+          "top": [
+            680,
+            606,
+            2340,
+            1276,
+            85,
+            1373,
+            482,
+            1834
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 2266,
+          "key": "6NOA_A",
+          "low_usable": 7,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1621,
+          "tied_scores": 0,
+          "top": [
+            1555,
+            1554,
+            1531,
+            1556,
+            1573,
+            8713,
+            578,
+            9527
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 516,
+          "key": "4JRC_B",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 255,
+          "tied_scores": 0,
+          "top": [
+            606,
+            2474,
+            1833,
+            511,
+            1838,
+            1839,
+            1832,
+            1834
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1668,
+          "key": "5XWP_C",
+          "low_usable": 11,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1197,
+          "tied_scores": 0,
+          "top": [
+            1692,
+            6633,
+            2828,
+            336,
+            5208,
+            3342,
+            7714,
+            7473
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 1514,
+          "key": "2N3R_A",
+          "low_usable": 4,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1132,
+          "tied_scores": 0,
+          "top": [
+            205,
+            780,
+            1589,
+            578,
+            1956,
+            1612,
+            2474,
+            1575
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 3128,
+          "key": "6UC9_B",
+          "low_usable": 7,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 2508,
+          "tied_scores": 0,
+          "top": [
+            10254,
+            9312,
+            1562,
+            1652,
+            8713,
+            8070,
+            8166,
+            9960
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 1914,
+          "key": "2N6W_A",
+          "low_usable": 7,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1513,
+          "tied_scores": 0,
+          "top": [
+            1531,
+            1557,
+            1573,
+            1612,
+            1555,
+            1554,
+            1535,
+            336
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 608,
+          "key": "4WZJ_Y",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 349,
+          "tied_scores": 0,
+          "top": [
+            2063,
+            3842,
+            1635,
+            1574,
+            1656,
+            3730,
+            1880,
+            3847
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 345,
+          "key": "3EPK_F",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 212,
+          "tied_scores": 0,
+          "top": [
+            136,
+            199,
+            235,
+            155,
+            3298,
+            1182,
+            559,
+            1109
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 425,
+          "key": "2L3J_B",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 266,
+          "tied_scores": 0,
+          "top": [
+            1555,
+            802,
+            1557,
+            1556,
+            1443,
+            1554,
+            2340,
+            1956
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 574,
+          "key": "2MF0_G",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 347,
+          "tied_scores": 0,
+          "top": [
+            680,
+            2945,
+            1454,
+            2540,
+            219,
+            1575,
+            2944,
+            1952
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 574,
+          "key": "4N0T_B",
+          "low_usable": 0,
+          "n_high": 1,
+          "n_std": 20,
+          "tied_retrieval": 347,
+          "tied_scores": 0,
+          "top": [
+            1428,
+            1373,
+            802,
+            1612,
+            3298,
+            3230,
+            194,
+            2578,
+            1606
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 262,
+          "key": "2OIH_B",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 171,
+          "tied_scores": 0,
+          "top": [
+            25,
+            440,
+            680,
+            578,
+            219,
+            412,
+            1428,
+            774
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 2224,
+          "key": "5X6B_P",
+          "low_usable": 5,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1798,
+          "tied_scores": 0,
+          "top": [
+            306,
+            850,
+            860,
+            5539,
+            2877,
+            3190,
+            7188,
+            4562
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 1842,
+          "key": "5D5L_A",
+          "low_usable": 2,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1497,
+          "tied_scores": 0,
+          "top": [
+            1656,
+            582,
+            1880,
+            1692,
+            1612,
+            2476,
+            1652,
+            2474
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 2899,
+          "key": "6SVS_B",
+          "low_usable": 1,
+          "n_high": 2,
+          "n_std": 20,
+          "tied_retrieval": 2382,
+          "tied_scores": 0,
+          "top": [
+            7404,
+            3056,
+            2828,
+            7473,
+            6544,
+            1556,
+            6152,
+            7714,
+            6488,
+            6492
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1805,
+          "key": "5FW3_A",
+          "low_usable": 4,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1466,
+          "tied_scores": 0,
+          "top": [
+            2828,
+            6520,
+            1531,
+            1455,
+            6988,
+            1557,
+            1555,
+            4523
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 529,
+          "key": "4Q9Q_R",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 330,
+          "tied_scores": 0,
+          "top": [
+            1652,
+            1956,
+            2133,
+            3174,
+            580,
+            2944,
+            2945,
+            2340
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1670,
+          "key": "5AH5_C",
+          "low_usable": 4,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1345,
+          "tied_scores": 0,
+          "top": [
+            850,
+            1231,
+            1950,
+            199,
+            860,
+            5324,
+            2748,
+            5148
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 337,
+          "key": "3K0J_E",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 222,
+          "tied_scores": 0,
+          "top": [
+            2340,
+            780,
+            3298,
+            1053,
+            1952,
+            2476,
+            2489,
+            2528
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1607,
+          "key": "5AOX_C",
+          "low_usable": 4,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1296,
+          "tied_scores": 0,
+          "top": [
+            117,
+            3240,
+            3241,
+            1256,
+            2867,
+            1258,
+            5060,
+            3698
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 2254,
+          "key": "5OMW_B",
+          "low_usable": 4,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1861,
+          "tied_scores": 0,
+          "top": [
+            850,
+            1231,
+            5324,
+            1950,
+            860,
+            2877,
+            5539,
+            2809
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 398,
+          "key": "3OXJ_B",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 262,
+          "tied_scores": 0,
+          "top": [
+            102,
+            1834,
+            1841,
+            1832,
+            1839,
+            1838,
+            1840,
+            1833
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 371,
+          "key": "3MUT_R",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 248,
+          "tied_scores": 0,
+          "top": [
+            2263,
+            2402,
+            2875,
+            2478,
+            438,
+            339,
+            2340,
+            710
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 370,
+          "key": "2KRL_A",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 258,
+          "tied_scores": 0,
+          "top": [
+            710,
+            1395,
+            1952,
+            1053,
+            2133,
+            2263,
+            1737,
+            2423
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 2560,
+          "key": "6MJ0_B",
+          "low_usable": 2,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 2156,
+          "tied_scores": 0,
+          "top": [
+            3240,
+            2867,
+            5498,
+            1231,
+            5324,
+            2489,
+            438,
+            3241
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 3458,
+          "key": "7JIL_3",
+          "low_usable": 4,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 2966,
+          "tied_scores": 0,
+          "top": [
+            9984,
+            10747,
+            4919,
+            8182,
+            11611,
+            7750,
+            10739,
+            5346
+          ],
+          "unmapped": 2
+        },
+        {
+          "chains": 356,
+          "key": "4V8P_G3",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 252,
+          "tied_scores": 0,
+          "top": [
+            1473,
+            2049,
+            2047,
+            528,
+            339,
+            978,
+            2402,
+            65
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1380,
+          "key": "5A2T_Z",
+          "low_usable": 33,
+          "n_high": 5,
+          "n_std": 20,
+          "tied_retrieval": 1140,
+          "tied_scores": 0,
+          "top": [
+            6282,
+            2655,
+            2649,
+            4868,
+            5546,
+            2643,
+            1703,
+            3412,
+            6284,
+            978,
+            339,
+            2047
+          ],
+          "unmapped": 21
+        },
+        {
+          "chains": 398,
+          "key": "4V6U_B3",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 280,
+          "tied_scores": 0,
+          "top": [
+            339,
+            978,
+            2049,
+            2047,
+            528,
+            2402,
+            1473,
+            65
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1093,
+          "key": "4UYK_R",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 884,
+          "tied_scores": 0,
+          "top": [
+            339,
+            4480,
+            5531,
+            5498,
+            1053,
+            978,
+            2875,
+            1952
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 341,
+          "key": "3NDB_M",
+          "low_usable": 0,
+          "n_high": 3,
+          "n_std": 20,
+          "tied_retrieval": 245,
+          "tied_scores": 0,
+          "top": [
+            1994,
+            1472,
+            2875,
+            1789,
+            2551,
+            2402,
+            2049,
+            339,
+            1053,
+            1952,
+            425
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 2660,
+          "key": "6ND4_2",
+          "low_usable": 0,
+          "n_high": 1,
+          "n_std": 20,
+          "tied_retrieval": 2294,
+          "tied_scores": 0,
+          "top": [
+            7345,
+            7939,
+            2835,
+            2423,
+            7471,
+            7967,
+            8251,
+            6983,
+            8039
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1176,
+          "key": "5XXB_4",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 985,
+          "tied_scores": 0,
+          "top": [
+            7191,
+            2666,
+            2695,
+            5169,
+            3406,
+            4416,
+            2690,
+            7980
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1305,
+          "key": "6D8L_B",
+          "low_usable": 0,
+          "n_high": 2,
+          "n_std": 20,
+          "tied_retrieval": 1095,
+          "tied_scores": 0,
+          "top": [
+            2835,
+            782,
+            1910,
+            949,
+            6296,
+            4093,
+            2846,
+            4091,
+            909,
+            230
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1173,
+          "key": "5XY3_4",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 982,
+          "tied_scores": 0,
+          "top": [
+            7191,
+            5169,
+            2666,
+            3406,
+            7980,
+            2849,
+            2695,
+            2690
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1363,
+          "key": "6RXV_C2",
+          "low_usable": 0,
+          "n_high": 2,
+          "n_std": 20,
+          "tied_retrieval": 1168,
+          "tied_scores": 0,
+          "top": [
+            8039,
+            7967,
+            9517,
+            7471,
+            8568,
+            6983,
+            2835,
+            8625,
+            7345,
+            7939
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 1513,
+          "key": "6WLU_A",
+          "low_usable": 2,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 1302,
+          "tied_scores": 0,
+          "top": [
+            3060,
+            7345,
+            2835,
+            10308,
+            4103,
+            4104,
+            8178,
+            949
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 484,
+          "key": "6Z1P_Aa",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 343,
+          "tied_scores": 0,
+          "top": [
+            9788,
+            6282,
+            2835,
+            949,
+            5546,
+            1910,
+            6983,
+            7471
+          ],
+          "unmapped": 0
+        },
+        {
+          "chains": 229,
+          "key": "6WLO_A",
+          "low_usable": 0,
+          "n_high": 0,
+          "n_std": 20,
+          "tied_retrieval": 114,
+          "tied_scores": 0,
+          "top": [
+            230,
+            909,
+            3430,
+            3493,
+            3496,
+            3446,
+            3494,
+            3492
+          ],
+          "unmapped": 0
+        }
+      ],
+      "workers": 4
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+ "time": "2026-12-25T00:08:45.301219+00:00",
+ "full_evaluator_archive_replays": 936,
+ "max_abs_delta": 0,
+ "index_rows": 5148,
+ "archives": 234,
+ "dev_independent_lcs_checks": 13607,
+ "dev_max_lcs_over_shorter": 0.8450704225352113,
+ "dev_violations": 0,
+ "full_dev_template_record_pairs": 447300,
+ "guarded_blind_sha": "051218892d88abcae6e50b12ce4c996947c7a9fc8a7d49327e5ca3c7efac5430",
+ "config_sha": "1d4dc6490bcca293a3873d44d9c89fbd12a9c8372cae3e35e7996b1c7c566b4c"
+}

@@ -1,0 +1,354 @@
+{
+ "date_records": 34052,
+ "meta_vs_verified": {
+  "matches": 2171,
+  "missing": 2467,
+  "equal": 2171,
+  "later": 0,
+  "earlier": 0,
+  "cross_after": []
+ },
+ "meta_vs_common": {
+  "matches": 4624,
+  "missing": 14,
+  "equal": 4356,
+  "later": 2,
+  "earlier": 266,
+  "cross_after": []
+ },
+ "n_chains_verified": 7383,
+ "changed_chains": 0,
+ "pdb_pool": 4638,
+ "n_chains": 12840,
+ "raw_seq": 3504,
+ "canonical_seq": 3500,
+ "noncanonical": 249,
+ "noncanonical_chains": 745,
+ "max_l": 19000,
+ "min_l": 10,
+ "obs": [],
+ "intersections": {
+  "train577": 564,
+  "dev36": 34,
+  "rnp76": 76,
+  "rnp30": 30,
+  "sealed71": 0,
+  "template_deny_both": 759,
+  "template_deny_train_extra": 8
+ },
+ "queries": {
+  "train577": {
+   "n": 577,
+   "pdb": 577,
+   "copies": 940,
+   "keys": 770,
+   "seq": 516,
+   "alphabet": [
+    "A",
+    "C",
+    "G",
+    "U"
+   ],
+   "length": [
+    6,
+    369
+   ],
+   "n_dates": 577,
+   "dates": [
+    "1991-04-15",
+    "2021-09-08"
+   ],
+   "v_hits": 244,
+   "aux_hits": 577,
+   "aux_after": 0,
+   "earliest_aux": "1991-04-15",
+   "meta_hits": 564,
+   "vs_verified": {
+    "matches": 244,
+    "missing": 333,
+    "equal": 244,
+    "later": 0,
+    "earlier": 0,
+    "cross_after": []
+   },
+   "vs_aux": {
+    "matches": 577,
+    "missing": 0,
+    "equal": 563,
+    "later": 0,
+    "earlier": 14,
+    "cross_after": []
+   },
+   "vs_meta": {
+    "matches": 564,
+    "missing": 13,
+    "equal": 564,
+    "later": 0,
+    "earlier": 0,
+    "cross_after": []
+   },
+   "missing_all": []
+  },
+  "dev36": {
+   "n": 36,
+   "pdb": 36,
+   "copies": 50,
+   "keys": 44,
+   "seq": 44,
+   "alphabet": [
+    "A",
+    "C",
+    "G",
+    "U"
+   ],
+   "length": [
+    10,
+    266
+   ],
+   "n_dates": 36,
+   "dates": [
+    "1995-09-15",
+    "2021-09-08"
+   ],
+   "v_hits": 0,
+   "aux_hits": 36,
+   "aux_after": 0,
+   "earliest_aux": "1995-09-15",
+   "meta_hits": 34,
+   "vs_verified": {
+    "matches": 0,
+    "missing": 36,
+    "equal": 0,
+    "later": 0,
+    "earlier": 0,
+    "cross_after": []
+   },
+   "vs_aux": {
+    "matches": 36,
+    "missing": 0,
+    "equal": 36,
+    "later": 0,
+    "earlier": 0,
+    "cross_after": []
+   },
+   "vs_meta": {
+    "matches": 34,
+    "missing": 2,
+    "equal": 34,
+    "later": 0,
+    "earlier": 0,
+    "cross_after": []
+   },
+   "missing_all": []
+  },
+  "rnp76": {
+   "n": 76,
+   "pdb": 76,
+   "copies": 108,
+   "keys": 89,
+   "seq": 68,
+   "alphabet": [],
+   "length": [
+    8,
+    88
+   ],
+   "n_dates": 76,
+   "dates": [
+    "2000-02-21",
+    "2021-03-17"
+   ],
+   "v_hits": 76,
+   "aux_hits": 76,
+   "aux_after": 0,
+   "earliest_aux": "2000-02-21",
+   "meta_hits": 76,
+   "vs_verified": {
+    "matches": 76,
+    "missing": 0,
+    "equal": 76,
+    "later": 0,
+    "earlier": 0,
+    "cross_after": []
+   },
+   "vs_aux": {
+    "matches": 76,
+    "missing": 0,
+    "equal": 76,
+    "later": 0,
+    "earlier": 0,
+    "cross_after": []
+   },
+   "vs_meta": {
+    "matches": 76,
+    "missing": 0,
+    "equal": 76,
+    "later": 0,
+    "earlier": 0,
+    "cross_after": []
+   },
+   "missing_all": []
+  },
+  "rnp30": {
+   "n": 30,
+   "pdb": 30,
+   "copies": 44,
+   "keys": 31,
+   "seq": 27,
+   "alphabet": [],
+   "length": [
+    5,
+    76
+   ],
+   "n_dates": 30,
+   "dates": [
+    "1999-05-03",
+    "2020-12-23"
+   ],
+   "v_hits": 30,
+   "aux_hits": 30,
+   "aux_after": 0,
+   "earliest_aux": "1999-05-03",
+   "meta_hits": 30,
+   "vs_verified": {
+    "matches": 30,
+    "missing": 0,
+    "equal": 30,
+    "later": 0,
+    "earlier": 0,
+    "cross_after": []
+   },
+   "vs_aux": {
+    "matches": 30,
+    "missing": 0,
+    "equal": 30,
+    "later": 0,
+    "earlier": 0,
+    "cross_after": []
+   },
+   "vs_meta": {
+    "matches": 30,
+    "missing": 0,
+    "equal": 30,
+    "later": 0,
+    "earlier": 0,
+    "cross_after": []
+   },
+   "missing_all": []
+  },
+  "sealed71": {
+   "n": 71,
+   "pdb": 61,
+   "copies": 95,
+   "keys": 67,
+   "seq": 60,
+   "alphabet": [
+    "A",
+    "C",
+    "G",
+    "U"
+   ],
+   "length": [
+    12,
+    169
+   ],
+   "n_dates": 0,
+   "dates": [],
+   "v_hits": 0,
+   "aux_hits": 45,
+   "aux_after": 45,
+   "earliest_aux": "2021-12-01",
+   "meta_hits": 0,
+   "vs_verified": {
+    "matches": 0,
+    "missing": 0,
+    "equal": 0,
+    "later": 0,
+    "earlier": 0,
+    "cross_after": []
+   },
+   "vs_aux": {
+    "matches": 0,
+    "missing": 0,
+    "equal": 0,
+    "later": 0,
+    "earlier": 0,
+    "cross_after": []
+   },
+   "vs_meta": {
+    "matches": 0,
+    "missing": 0,
+    "equal": 0,
+    "later": 0,
+    "earlier": 0,
+    "cross_after": []
+   },
+   "missing_all": [
+    "36mq",
+    "8hze",
+    "8hzl",
+    "8jhp",
+    "8q6n",
+    "8t5o",
+    "8upy",
+    "8ydc",
+    "9bun",
+    "9cpd",
+    "9cpg",
+    "9cpi",
+    "9cpj",
+    "9eow",
+    "9eww",
+    "9h82"
+   ]
+  }
+ },
+ "duplicates": {
+  "train577+dev36": 0,
+  "train577+rnp76": 59,
+  "train577+rnp30": 0,
+  "train577+sealed71": 0,
+  "dev36+rnp76": 0,
+  "dev36+rnp30": 0,
+  "dev36+sealed71": 0,
+  "rnp76+rnp30": 0,
+  "rnp76+sealed71": 0,
+  "rnp30+sealed71": 0
+ },
+ "admissible_counts": {
+  "date2": [
+   4638,
+   12840,
+   3504
+  ],
+  "date3": [
+   4638,
+   12840,
+   3504
+  ]
+ },
+ "keys": 964,
+ "pdb": 721,
+ "queries_unique_seq_hashes": 686,
+ "key_overlap": {
+  "train577+dev36": 0,
+  "train577+rnp76": 37,
+  "train577+rnp30": 0,
+  "train577+sealed71": 0,
+  "dev36+rnp76": 0,
+  "dev36+rnp30": 0,
+  "dev36+sealed71": 0,
+  "rnp76+rnp30": 0,
+  "rnp76+sealed71": 0,
+  "rnp30+sealed71": 0
+ },
+ "pdb_key_length": 42108,
+ "sealed_pdb_pool": [],
+ "sealed_repeat_different_seq": {},
+ "train_blocked": {
+  "train577": 0,
+  "dev36": 0,
+  "rnp76": 0,
+  "rnp30": 0,
+  "sealed71": 0
+ }
+}

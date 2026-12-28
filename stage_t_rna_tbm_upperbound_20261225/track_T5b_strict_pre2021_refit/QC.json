@@ -1,0 +1,8 @@
+{
+ "rows": 8600,
+ "replayed_intervals": 992,
+ "max_error": 3.552713678800501e-15,
+ "baseline_tid_rmsd_replays": 344,
+ "top4_npz": 172,
+ "pass_all": true
+}

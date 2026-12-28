@@ -1,0 +1,10 @@
+id	tid	scope	open	extend	optimistic_rank	pessimistic_rank	unique_sequences
+9yck_3	9d9o_2	prior	4.0	0.5	440	441	1491
+9yck_3	9d9o_2	prior	2.0	2.0	170	179	1491
+9yck_3	9d9o_2	prior	6.0	1.0	230	234	1491
+9obm_1	5zal_3	prior	4.0	0.5	106	106	1190
+9obm_1	5zal_3	prior	2.0	2.0	168	170	1190
+9obm_1	5zal_3	prior	6.0	1.0	27	27	1190
+9obm_1	5zal_3	cut2021	4.0	0.5	72	72	780
+9obm_1	5zal_3	cut2021	2.0	2.0	104	106	780
+9obm_1	5zal_3	cut2021	6.0	1.0	22	22	780

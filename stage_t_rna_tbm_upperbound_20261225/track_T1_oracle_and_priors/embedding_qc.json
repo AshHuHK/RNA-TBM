@@ -1,0 +1,17 @@
+{
+ "device": "NVIDIA GeForce RTX 4090",
+ "torch": "2.4.0",
+ "parameters": 650901793,
+ "autocast": "bf16",
+ "store": "float16",
+ "window": 1022,
+ "min_overlap": 254,
+ "edge_taper": 128,
+ "x_to_n": true,
+ "train_x": 248,
+ "val_x": 13,
+ "pad_single_cos_min": 0.9999174475669861,
+ "pad_single_cos_mean": 0.9999574422836304,
+ "seconds": 171.09397840499878,
+ "peak_allocated_MiB": 5064.3720703125
+}

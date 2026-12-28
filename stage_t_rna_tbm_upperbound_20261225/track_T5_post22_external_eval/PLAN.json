@@ -1,0 +1,162 @@
+{
+ "utc": "2026-12-25T00:22:02.877623+00:00",
+ "primary": "ALL47, 20 templates, A_NW to Reranker, Rank-1 compact 3-bead RMSD. No mosaic, no tuning, no retraining.",
+ "secondary": "Budget 40 and all other contrasts are descriptive. No multiple comparison correction. Reuse of T3 development candidates precludes a clean out-of-time claim.",
+ "cohorts": {
+  "ALL47": 47,
+  "SINGLE_CHAIN_29": 29,
+  "SC_HOMOLOG_12": 12,
+  "SC_STRICTLY_NOVEL_17": 17,
+  "MULTICHAIN_18": 18,
+  "NO_DEV_PDB_27": 27,
+  "NO_DEV_PDB_OR_EXACT_SEQ_22": 22
+ },
+ "stages": {
+  "A_NW": [
+   "dual",
+   0
+  ],
+  "A_RiNALMo": [
+   "dual",
+   1
+  ],
+  "A_RfamSoftPP": [
+   "dual",
+   2
+  ],
+  "A_PairC2F": [
+   "dual",
+   3
+  ],
+  "A_DualGeom": [
+   "dual",
+   4
+  ],
+  "Pair_Ridge": [
+   "pair",
+   3
+  ],
+  "Dual_Ridge": [
+   "ridge",
+   4
+  ],
+  "Reranker": [
+   "combo",
+   4
+  ],
+  "SeqOnly_NW": [
+   "seq",
+   0
+  ],
+  "SeqOnly_PairRidge": [
+   "pure",
+   3
+  ]
+ },
+ "pipeline": [
+  "A_NW",
+  "A_RiNALMo",
+  "A_RfamSoftPP",
+  "A_PairC2F",
+  "A_DualGeom",
+  "Dual_Ridge",
+  "Reranker"
+ ],
+ "paired_ref_to_new": [
+  [
+   "A_NW",
+   "A_RiNALMo"
+  ],
+  [
+   "A_RiNALMo",
+   "A_RfamSoftPP"
+  ],
+  [
+   "A_RfamSoftPP",
+   "A_PairC2F"
+  ],
+  [
+   "A_PairC2F",
+   "A_DualGeom"
+  ],
+  [
+   "A_DualGeom",
+   "Dual_Ridge"
+  ],
+  [
+   "Dual_Ridge",
+   "Reranker"
+  ],
+  [
+   "A_NW",
+   "Reranker"
+  ],
+  [
+   "SeqOnly_NW",
+   "SeqOnly_PairRidge"
+  ],
+  [
+   "A_NW",
+   "SeqOnly_PairRidge"
+  ],
+  [
+   "A_PairC2F",
+   "Pair_Ridge"
+  ],
+  [
+   "Pair_Ridge",
+   "Dual_Ridge"
+  ],
+  [
+   "SeqOnly_PairRidge",
+   "Reranker"
+  ],
+  [
+   "SeqOnly_PairRidge",
+   "Pair_Ridge"
+  ],
+  [
+   "Reranker",
+   "Protenix"
+  ],
+  [
+   "Reranker",
+   "Gate"
+  ],
+  [
+   "Protenix",
+   "Gate"
+  ],
+  [
+   "Protenix",
+   "Oracle"
+  ],
+  [
+   "Reranker",
+   "Oracle"
+  ],
+  [
+   "Gate",
+   "Oracle"
+  ]
+ ],
+ "matched": "All nested dual-list candidates. Equal query weight, no winner selection for candidate-level comparison. W/T/L by candidate and by query separately.",
+ "rank1": "Fixed order. Protenix selects maximum ranking_score.",
+ "best": "Min compact RMSD among first four templates or five Protenix samples. Same candidate and same homomer for all its metrics. Gate chooses source by rank-1 confidence before outcome scoring. Oracle picks lower RMSD between sources, ties TBM.",
+ "router": "Protenix if pLDDT >= 50 and pTM >= 0.33 else Reranker",
+ "metrics": "scripts/tbm_metrics.py, min finite 3-bead RMSD over deposited copies. Protenix mask all true. TBM mask and coverage as produced by compact interpolation.",
+ "metric_sha256": "3f3608780b4cd9f2535f7e516a1c71de327c7fb038c6924f7cf858898cc76d58",
+ "geometry_sha256": "00822cc79b67b1894ed061bd37f0e2c6da3057ef6f29b9fbf23fa396a8fd1d2d",
+ "bootstrap": {
+  "n": 10000,
+  "seed": 161,
+  "unit": "whole PDB, one observation per PDB in this panel, paired percentile 95% CI, positive = improvement",
+  "direction": {
+   "rmsd_3bead": -1,
+   "rmsd_mapped_3bead": -1,
+   "tm_c1": 1,
+   "lddt_c1": 1,
+   "coverage": 1
+  }
+ }
+}

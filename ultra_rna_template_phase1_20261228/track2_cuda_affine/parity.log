@@ -1,0 +1,8 @@
+0 tie_N_gap_width PASS 1643 32977
+2 ties_fractional_sparse_width PASS 108 27204
+0 full PASS 19728 1364355
+0 one_pair PASS 1 23
+0 L512 PASS 4 2048
+2 full PASS 98388 14594220
+2 one_pair PASS 1 21
+PASS

@@ -1,0 +1,25 @@
+{
+  "utc": "2026-12-25T00:46:34.527511+00:00",
+  "sha256_config": "9bebc4680adbbf8790e0cc4b6424a68e2bc499e6e1144b3fb9312edeadc12d6b",
+  "blind_sha256": "749d0e74a059a9538b3648ccd150b25eeb7a686e35822843c0a144d500d5d467",
+  "rows": {
+    "pilot_samples.tsv": 248,
+    "pilot_primary.tsv": 88,
+    "CIF_T4.tsv": 1053,
+    "T2_NATIVE_REPLAY.tsv": 39,
+    "routeB_blind_features.tsv": 1248,
+    "routeB_val39_eval.tsv": 39,
+    "routeB_val39_sources.tsv": 78,
+    "routeB_val39_all_samples.tsv": 1248
+  },
+  "replay_max": {
+    "coords_3bead": 0.0,
+    "plddt": 0.0,
+    "ptm": 0.0,
+    "ranking_score": 0.0
+  },
+  "replay_same_choice": 39,
+  "max_cif_error": 1.523437498462954e-05,
+  "gpu_peak_allocated_mib": 9586.884765625,
+  "status": "passed"
+}

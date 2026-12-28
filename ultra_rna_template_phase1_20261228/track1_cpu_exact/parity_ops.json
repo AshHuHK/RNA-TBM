@@ -1,0 +1,31 @@
+{
+  "nan_18A_duplicate_empty": true,
+  "panels": [
+    {
+      "chains": 8205,
+      "chains_different": 0,
+      "elements": 72486449,
+      "empty": 0,
+      "finite_mask_diff": 0,
+      "indices": 539110,
+      "max_abs": 0.0,
+      "op": "Op-A",
+      "sha256": "9a4b2464de1ba41bace3145203c91c5566fa9fc00589978711d7be04e20ea778",
+      "uint64_diff": 0
+    },
+    {
+      "chains": 5772,
+      "chains_different": 0,
+      "elements": 36761694,
+      "empty": 2433,
+      "finite_mask_diff": 0,
+      "indices": 266690,
+      "max_abs": 0.0,
+      "op": "Op-B",
+      "sha256": "8b5d76ccdb4e84e8e562c6564daa3990edb10499e651c8e5501957c5624808b4",
+      "uint64_diff": 0
+    }
+  ],
+  "passed": true,
+  "table_bytes": 685287088
+}

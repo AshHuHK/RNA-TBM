@@ -1,0 +1,585 @@
+{
+  "A_PASS": 10,
+  "B_PASS": 7,
+  "C_PASS": true,
+  "H800_executed": false,
+  "M1b_weights_exercised": false,
+  "audit": {
+    "coverage": {
+      "copies": 1237,
+      "elapsed_s": 7.639208976179361,
+      "hits": 8801,
+      "keys": 964,
+      "manifest": "51cd40c3cdc555b78384c8027bd3a8926220c1600310a4801f35bb52a43ffd60",
+      "passed": true,
+      "samples": 790,
+      "training_draws": 8384
+    },
+    "full": {
+      "by_split": {
+        "M1b_RNP_Dev": {
+          "active_positions": 726,
+          "copies": 44,
+          "covered_copies": 44,
+          "covered_samples": 30,
+          "direct_pairs": 18590,
+          "keys": 31,
+          "pdb": 30,
+          "samples": 30,
+          "template_pdb": 184
+        },
+        "M1b_RNP_Train": {
+          "active_positions": 3042,
+          "copies": 108,
+          "covered_copies": 108,
+          "covered_samples": 76,
+          "direct_pairs": 117212,
+          "keys": 89,
+          "pdb": 76,
+          "samples": 76,
+          "template_pdb": 405
+        },
+        "Sealed71_Inputs": {
+          "active_positions": 4434,
+          "copies": 95,
+          "covered_copies": 95,
+          "covered_samples": 71,
+          "direct_pairs": 324552,
+          "keys": 67,
+          "pdb": 61,
+          "samples": 71,
+          "template_pdb": 402
+        },
+        "Stage1C_Dev36": {
+          "active_positions": 2676,
+          "copies": 50,
+          "covered_copies": 50,
+          "covered_samples": 36,
+          "direct_pairs": 219656,
+          "keys": 44,
+          "pdb": 36,
+          "samples": 36,
+          "template_pdb": 292
+        },
+        "Stage1C_Train": {
+          "active_positions": 35678,
+          "copies": 940,
+          "covered_copies": 940,
+          "covered_samples": 577,
+          "direct_pairs": 2488466,
+          "keys": 770,
+          "pdb": 577,
+          "samples": 577,
+          "template_pdb": 1154
+        }
+      },
+      "elapsed_s": 70.5960439555347,
+      "error_max": {
+        "cosine": 4.76837158203125e-07,
+        "features": 5.960464477539063e-08,
+        "frame": 2.9802297185632654e-08,
+        "score": 1.1512704789495842e-08
+      },
+      "manifest": "51cd40c3cdc555b78384c8027bd3a8926220c1600310a4801f35bb52a43ffd60",
+      "passed": true,
+      "query_log_sha": "ad9573d61f5ab7959a62a9653932fae82fb553fc7edada2dfedfe81c98381f88",
+      "shared_pdb": {
+        "M1b_RNP_Dev|M1b_RNP_Train": {
+          "shared_keys": 0,
+          "shared_target_pdb": 0,
+          "shared_template_pdb": 94
+        },
+        "M1b_RNP_Dev|Sealed71_Inputs": {
+          "shared_keys": 0,
+          "shared_target_pdb": 0,
+          "shared_template_pdb": 43
+        },
+        "M1b_RNP_Dev|Stage1C_Dev36": {
+          "shared_keys": 0,
+          "shared_target_pdb": 0,
+          "shared_template_pdb": 52
+        },
+        "M1b_RNP_Dev|Stage1C_Train": {
+          "shared_keys": 0,
+          "shared_target_pdb": 0,
+          "shared_template_pdb": 177
+        },
+        "M1b_RNP_Train|Sealed71_Inputs": {
+          "shared_keys": 0,
+          "shared_target_pdb": 0,
+          "shared_template_pdb": 126
+        },
+        "M1b_RNP_Train|Stage1C_Dev36": {
+          "shared_keys": 0,
+          "shared_target_pdb": 0,
+          "shared_template_pdb": 113
+        },
+        "M1b_RNP_Train|Stage1C_Train": {
+          "shared_keys": 37,
+          "shared_target_pdb": 59,
+          "shared_template_pdb": 387
+        },
+        "Sealed71_Inputs|Stage1C_Dev36": {
+          "shared_keys": 0,
+          "shared_target_pdb": 0,
+          "shared_template_pdb": 97
+        },
+        "Sealed71_Inputs|Stage1C_Train": {
+          "shared_keys": 0,
+          "shared_target_pdb": 0,
+          "shared_template_pdb": 302
+        },
+        "Stage1C_Dev36|Stage1C_Train": {
+          "shared_keys": 0,
+          "shared_target_pdb": 0,
+          "shared_template_pdb": 263
+        }
+      },
+      "totals": {
+        "C3": 76,
+        "O5": 5251,
+        "P": 257464,
+        "aligned": 281838,
+        "direct": 262792,
+        "eligible": 1565512,
+        "empty": 0,
+        "gaps": 74870,
+        "high": 1116,
+        "hits": 8801,
+        "keys": 964,
+        "matches": 177359,
+        "missing_P": 23708,
+        "missing_frames": 19047,
+        "nominated": 20685,
+        "positions": 356708,
+        "retrieval": 1503912,
+        "same_seq": 19,
+        "sugar_only": 2,
+        "unknown": 79,
+        "usable": 262768
+      }
+    },
+    "passed": true,
+    "reproduce": "bash verify_step2.sh C",
+    "results": {
+      "C4": {
+        "path": "checks/C4.json",
+        "sha256": "9f7360a9bb6f422aec1402e28a760e2d9675b6eb0605823fc3a42dac2fa9287b"
+      },
+      "CIF": {
+        "path": "checks/CIF.json",
+        "sha256": "b584df85b23fff1e71de724de6e4f0819d278c98cb481fc57a962778600f2e8a"
+      },
+      "C_replay": {
+        "path": "checks/C_replay.json",
+        "sha256": "60859772598c002b21794d9763ad8fcdd2f72655fde9a9d319b3084fca90f101"
+      },
+      "bindings": {
+        "path": "checks/bindings.json",
+        "sha256": "06b4f8fc7f355645c3b5dd98e7e28481eb91a12967d6dc78f3fea48f7d0c36af"
+      },
+      "pins": {
+        "path": "checks/pins.json",
+        "sha256": "5a3f5cc36670e31facfe47331ee6b6a621e55a94e7dfa1d897193d1723e0b0f7"
+      },
+      "runtime_reader": {
+        "path": "checks/runtime_reader.json",
+        "sha256": "e12d38808c4c4370a8ba4ffb2096b8906f69d8353eeb3fe4438f7708d01b92c4"
+      }
+    }
+  },
+  "blind_labels_read": false,
+  "common": {
+    "M1": "4b3830daf2d187ae817090802462b853863b362937052c3ff913c675b86dc5b4",
+    "TF32": false,
+    "base": "8f931f9774a396b67033d0e58628e1834f4a1448165e04254b40a780b0c0d599",
+    "deterministic": true,
+    "fixture_builder_sha": "bce1e9351ad33d4edca2d6204ad2abee228dbd3c528ed3130f3a65e2f011e214",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "gpu_visible": "1",
+    "interface_fixture": {
+      "path": "checks/A.json",
+      "sha256": "969d0014ea42983614772f85771bd867e258da1ff4fb88294b768ddf7ccad7d0"
+    },
+    "manifest": "51cd40c3cdc555b78384c8027bd3a8926220c1600310a4801f35bb52a43ffd60",
+    "numerical_replay": "NumPy 1.26.4, /opt/conda/bin/python3",
+    "python": "3.12",
+    "source_pins": {
+      "path": "logs/pins.log",
+      "sha256": "62511da78da8760be5c96d300417dc04aa6a082f41a9b82464ad3f30d94c15e5"
+    },
+    "spec": "88e92019a010d9034312550358a30e1be194ade49c61cd65383311b1ea0a3133",
+    "step": 400,
+    "taskset": "48-63,112-127",
+    "threads_per_library": 1,
+    "torch": "2.7.1+cu126"
+  },
+  "cpu": {
+    "A01": {
+      "criterion": "external SHA, canonical path, non-pickle NPZ and JSON integrity",
+      "device": "CPU",
+      "elapsed_s": 1.7004921808838844,
+      "id": "A01",
+      "inherits": "common",
+      "passed": true,
+      "rejected": {
+        "corrupt": "ValueError SHA mismatch 2abc_595e0ce64fc442b1c5270f1a23a37815437b5f5e7e60515bf447b2978e630727.npz",
+        "duplicate key": "ValueError duplicate JSON field x",
+        "missing": "FileNotFoundError unexpected_missing 2abc_595e0ce64fc442b1c5270f1a23a37815437b5f5e7e60515bf447b2978e630727.npz",
+        "missing field": "ValueError bad archive fields",
+        "missing pin": "ValueError missing or invalid SHA",
+        "object array": "ValueError shape/dtype/layout seq_id",
+        "oversize declaration": "ValueError candidate count",
+        "self re-sign": "ValueError SHA mismatch m2_manifest.json",
+        "symlink": "ValueError path escape/symlink",
+        "traversal": "ValueError invalid relative path",
+        "wrong dtype": "ValueError invalid NPZ payload size coords"
+      },
+      "reproduce": "bash verify_step2.sh A"
+    },
+    "A02": {
+      "criterion": "no fallback for missing or mismatched sample identity",
+      "device": "CPU",
+      "elapsed_s": 0.04996085539460182,
+      "id": "A02",
+      "inherits": "common",
+      "passed": true,
+      "rejected": {
+        "drop cannot hide corrupt file": "ValueError forbidden/self/duplicate PDB",
+        "false empty": "ValueError candidate status",
+        "wrong day": "ValueError cutoff mismatch",
+        "wrong pdb": "KeyError ('Stage1C_Train', '2aaa')",
+        "wrong sequence": "KeyError 'unexpected_missing 2abc_7c826c9641fda33793e1c344ba1c27937440882e21ea0337f0201204f3c77b7c'",
+        "wrong split": "KeyError ('M1b_RNP_Dev', '2abc')"
+      },
+      "reproduce": "bash verify_step2.sh A"
+    },
+    "A03": {
+      "criterion": "integer tier boundary, sequence, mapping, counts and ranks",
+      "device": "CPU",
+      "elapsed_s": 0.09304718673229218,
+      "id": "A03",
+      "inherits": "common",
+      "passed": true,
+      "rejected": {
+        "canonical duplicate": "ValueError tier leakage",
+        "duplicate PDB": "ValueError forbidden/self/duplicate PDB",
+        "duplicate mapping": "ValueError mapping digest",
+        "forbidden high training": "ValueError high_id forbidden in training",
+        "gaps": "ValueError mapped mask/index",
+        "out of range": "ValueError mapping digest",
+        "reversed": "ValueError mapping digest",
+        "tier substitution": "ValueError row/rank",
+        "unknown match": "ValueError hit counts",
+        "wrong enumeration": "ValueError gap or local6"
+      },
+      "reproduce": "bash verify_step2.sh A"
+    },
+    "A04": {
+      "criterion": "calendar cutoff inclusive and all dates validated before truncation",
+      "device": "CPU",
+      "elapsed_s": 0.06840780377388,
+      "id": "A04",
+      "inherits": "common",
+      "passed": true,
+      "rejected": {
+        "Q minus 59": "ValueError inadmissible date",
+        "bad source": "ValueError no verified date",
+        "blacklisted alias": "ValueError forbidden/self/duplicate PDB",
+        "falsified earliest": "ValueError inadmissible date",
+        "late": "ValueError inadmissible date",
+        "self": "ValueError forbidden/self/duplicate PDB"
+      },
+      "reproduce": "bash verify_step2.sh A"
+    },
+    "A05": {
+      "criterion": "ordered token identity, C1 representative and index mapping",
+      "device": "CPU",
+      "elapsed_s": 0.03160804137587547,
+      "id": "A05",
+      "inherits": "common",
+      "passed": true,
+      "rejected": {
+        "RNP off by one": "ValueError chain overlap/asym",
+        "bad asym_id": "ValueError chain overlap/asym",
+        "bad atom_to_token_idx": "ValueError Rep atoms are not 1-to-1 monotonic with tokens 0..L-1",
+        "bad distogram_rep_atom_mask": "ValueError Expected 20 rep atoms, found 19",
+        "bad residue_index": "ValueError residue offset",
+        "bad restype": "ValueError query restype mismatch",
+        "missing copy": "ValueError copy count",
+        "mixed atom": "ValueError Intra-token mixed is_rna flag detected (fail-closed)",
+        "permuted copies": "ValueError copy identity/order"
+      },
+      "reproduce": "bash verify_step2.sh A"
+    },
+    "A06": {
+      "criterion": "rigid invariance <=1e-5, orthogonal frame and exact boundary buckets",
+      "device": "CPU",
+      "elapsed_s": 0.12587866559624672,
+      "id": "A06",
+      "inherits": "common",
+      "passed": true,
+      "rejected": {
+        "NaN observed": "ValueError nonfinite coords",
+        "confidence >1": "ValueError confidence bounds align_conf",
+        "hidden missing": "ValueError imputed coordinates",
+        "left hand": "ValueError non-orthogonal/left-handed frame",
+        "swap ref": "ValueError wrong P frame convention",
+        "transpose axes": "ValueError wrong P frame convention"
+      },
+      "reproduce": "bash verify_step2.sh A",
+      "rotation_error": 3.688037395477295e-07
+    },
+    "A07": {
+      "criterion": "108 native columns plus 3 confidence terms, j before i",
+      "device": "CPU",
+      "elapsed_s": 4.526450987905264,
+      "id": "A07",
+      "inherits": "common",
+      "passed": true,
+      "rejected": {
+        "column test 0": "ValueError column order",
+        "column test 40": "ValueError column order"
+      },
+      "reproduce": "bash verify_step2.sh A",
+      "verified_columns": 108
+    },
+    "A08": {
+      "criterion": "all native tensors unchanged, no repeated namespace",
+      "device": "CPU",
+      "elapsed_s": 0.01096395030617714,
+      "id": "A08",
+      "inherits": "common",
+      "passed": true,
+      "rejected": {
+        "RNP through pure": "KeyError 0",
+        "overwritten protein": "ValueError protein",
+        "stale": "ValueError stale template namespace"
+      },
+      "reproduce": "bash verify_step2.sh A"
+    },
+    "A09": {
+      "K": {
+        "1": 5964,
+        "2": 5919,
+        "3": 6066,
+        "4": 6051
+      },
+      "counts": {
+        "A1+T": 4701,
+        "A1_": 3721,
+        "M+T": 8616,
+        "M_": 6962
+      },
+      "criterion": "independent draw streams, 24000 eligible draws and common masks",
+      "device": "CPU",
+      "elapsed_s": 8.445753205567598,
+      "eligible": 24000,
+      "id": "A09",
+      "inherits": "common",
+      "passed": true,
+      "rejected": {
+        "changed tape": "ValueError tape",
+        "no seed": "ValueError missing draw key"
+      },
+      "reproduce": "bash verify_step2.sh A",
+      "residue_drop_fraction": 0.14989166666666667
+    },
+    "A10": {
+      "criterion": "eligibility precedes nominations and no late entries accepted",
+      "device": "CPU",
+      "elapsed_s": 0.04744962230324745,
+      "id": "A10",
+      "inherits": "common",
+      "passed": true,
+      "rejected": {
+        "late entry eligible_rows": "ValueError pre-truncation universe mismatch",
+        "late entry medoid": "ValueError invalid medoid",
+        "late entry nominations": "ValueError invalid nominations",
+        "late entry normalization": "ValueError invalid normalization",
+        "late entry scored": "ValueError invalid scored",
+        "late entry top": "ValueError invalid top",
+        "ranking order": "ValueError row/rank",
+        "wrong tier rank": "ValueError row/rank"
+      },
+      "reproduce": "bash verify_step2.sh A"
+    }
+  },
+  "gpu": {
+    "B01": {
+      "artifacts": {
+        "B01": {
+          "path": "checks/B01.json",
+          "sha256": "b9b1577703b317c016597fefb887492bdd042da1f161cf88e115f8d00f53b25c"
+        },
+        "B01_negatives": {
+          "path": "checks/B01_negatives.json",
+          "sha256": "1c8ac3a214247ccb02143e7dfaa0b93365db009a7cefb44ab5980d52d66891ba"
+        }
+      },
+      "criterion": "strict base, M1, shapes, freeze, disjoint parameters and RNG identity",
+      "device": "NVIDIA GeForce RTX 4090",
+      "elapsed_s": 2.430572956800461,
+      "id": "B01",
+      "inherits": "common",
+      "passed": true,
+      "reproduce": "bash verify_step2.sh B"
+    },
+    "B02": {
+      "artifacts": {
+        "B02": {
+          "path": "checks/B02.json",
+          "sha256": "7a883807e8f3dfa482cfd9c1ec71a054b014977fdede0be9f974bafb084a49f0"
+        },
+        "B02_full": {
+          "path": "checks/B02_full.json",
+          "sha256": "713141c2d6662ae86a6dbab4de8d87db520a0f83a7f9641dc2aaf241474690c0"
+        }
+      },
+      "criterion": "finite dtype/shape/byte equality, same draws and untouched empty path",
+      "device": "NVIDIA GeForce RTX 4090",
+      "elapsed_s": 52.61400646716356,
+      "id": "B02",
+      "inherits": "common",
+      "passed": true,
+      "reproduce": "bash verify_step2.sh B"
+    },
+    "B03": {
+      "artifacts": {
+        "B03": {
+          "path": "checks/B03.json",
+          "sha256": "bbca9b6f14a11453f45cd5aec564535b1e7333902d9ea9ece02acf41611ad7be"
+        }
+      },
+      "criterion": "direct residual exactly zero outside valid RNA blocks, copy isolation",
+      "device": "NVIDIA GeForce RTX 4090",
+      "elapsed_s": 3.421150464564562,
+      "id": "B03",
+      "inherits": "common",
+      "passed": true,
+      "reproduce": "bash verify_step2.sh B"
+    },
+    "B04": {
+      "artifacts": {
+        "B04": {
+          "path": "checks/B04.json",
+          "sha256": "ae9f777664b5f2d1dc012555d1f2308fb7f94b85a02c6ea50a8c941d44d7c5f9"
+        }
+      },
+      "criterion": "W0 first, nonzero gate and projection by second update, empty accumulation skipped",
+      "device": "NVIDIA GeForce RTX 4090",
+      "elapsed_s": 8.849457576870918,
+      "id": "B04",
+      "inherits": "common",
+      "passed": true,
+      "reproduce": "bash verify_step2.sh B"
+    },
+    "B05": {
+      "artifacts": {
+        "B05": {
+          "path": "checks/B05.json",
+          "sha256": "3380b78db00fcdb16ba8f920e41753a297aaf7f898158a501a631d9bad6cfe5c"
+        }
+      },
+      "criterion": "checkpoint relative L2 <=1e-5 FP32 and <=1e-2 BF16, identical output",
+      "device": "NVIDIA GeForce RTX 4090",
+      "elapsed_s": 19.79912868887186,
+      "id": "B05",
+      "inherits": "common",
+      "passed": true,
+      "reproduce": "bash verify_step2.sh B"
+    },
+    "B06": {
+      "artifacts": {
+        "B06": {
+          "path": "checks/B06.json",
+          "sha256": "66ccedea91beb548d7af71f3571e472031d8d15e9de2571da5b6f27f00a261c1"
+        }
+      },
+      "criterion": "18 configurations, K0/1/4, same inputs, both modes, all finite or bypass",
+      "device": "NVIDIA GeForce RTX 4090",
+      "elapsed_s": 11.095162898302078,
+      "id": "B06",
+      "inherits": "common",
+      "passed": true,
+      "reproduce": "bash verify_step2.sh B"
+    },
+    "B07": {
+      "artifacts": {
+        "B07": {
+          "path": "checks/B07.json",
+          "sha256": "5514bc1be85b3c1fc64474edb05f1b8514e94ea486c8f12b2442913f82f56ac0"
+        },
+        "B07_entry": {
+          "path": "checks/B07_entry.json",
+          "sha256": "90ec001d5b0e68b25fea2e1f4eeea7433d02029ff0177ff76182eebdce7ed303"
+        },
+        "B07_joint": {
+          "path": "checks/B07_joint.json",
+          "sha256": "8370b8702ac67d9660e7d2f49ced4f057564aa4ad929695a306bbea55cd77d66"
+        }
+      },
+      "criterion": "end-to-end loss, taped inference, snapshot restore, immutable host, five negative controls",
+      "device": "NVIDIA GeForce RTX 4090",
+      "elapsed_s": 105.42160673812032,
+      "id": "B07",
+      "inherits": "common",
+      "passed": true,
+      "reproduce": "bash verify_step2.sh B"
+    }
+  },
+  "observations": {
+    "determinism": {
+      "False": {
+        "hashes": [
+          "5ee6ab3a9658523fe18082564b397127dd6681d589e3610f8abc3c98fac84ea9",
+          "68c12ac18dc757bd040475c5ceafeb24c6cf722f0f9957a67e64afe28f7559a9",
+          "f2dd8a95f19ad9e6d0f7fbb42d5e7fb04bca9f9b895554f1867afbdb6472e2d6",
+          "5ee6ab3a9658523fe18082564b397127dd6681d589e3610f8abc3c98fac84ea9",
+          "7a27a7e14367e70b667c44b23ee922a0da3f59264341c1c725d52e3b0649fd13",
+          "f2dd8a95f19ad9e6d0f7fbb42d5e7fb04bca9f9b895554f1867afbdb6472e2d6"
+        ],
+        "max": 1.1920928955078125e-07
+      },
+      "True": {
+        "hashes": [
+          "13ef64f90e8086cd4a819ebba98d35ab0bc7f4d1a6d05291a31db84c41823b01",
+          "13ef64f90e8086cd4a819ebba98d35ab0bc7f4d1a6d05291a31db84c41823b01",
+          "13ef64f90e8086cd4a819ebba98d35ab0bc7f4d1a6d05291a31db84c41823b01",
+          "13ef64f90e8086cd4a819ebba98d35ab0bc7f4d1a6d05291a31db84c41823b01",
+          "13ef64f90e8086cd4a819ebba98d35ab0bc7f4d1a6d05291a31db84c41823b01",
+          "13ef64f90e8086cd4a819ebba98d35ab0bc7f4d1a6d05291a31db84c41823b01"
+        ],
+        "max": 0.0
+      }
+    },
+    "medoid_environments": [
+      {
+        "coordinates_sha": "80e8036bb0efec161758bb520d32f5305978cb6327b975741a0b61a797ecd605",
+        "evidence": "e2fef9255d53a8f157ea2cb66535c497b847a088681ae2669bfbe3ec997d5485",
+        "feature": "medoid_tm",
+        "key": "1csl_2b4adbe2a831693ac2f0567ccd5cb76c3ab54daafa59e1cdb040922566334994",
+        "numpy": "1.26.4",
+        "pool_row": 804,
+        "published": 0.09056381006618784,
+        "replay": 0.09056381006618783,
+        "short_initial_overlaps": 25,
+        "worst_delta": 1.3877787807814457e-17
+      },
+      {
+        "coordinates_sha": "80e8036bb0efec161758bb520d32f5305978cb6327b975741a0b61a797ecd605",
+        "evidence": "e2fef9255d53a8f157ea2cb66535c497b847a088681ae2669bfbe3ec997d5485",
+        "feature": "medoid_tm",
+        "key": "1csl_2b4adbe2a831693ac2f0567ccd5cb76c3ab54daafa59e1cdb040922566334994",
+        "numpy": "2.4.3",
+        "pool_row": 16,
+        "published": 0.15729506662758425,
+        "replay": 0.15676385733899956,
+        "short_initial_overlaps": 25,
+        "worst_delta": 0.0005312092885846886
+      }
+    ]
+  },
+  "scope": "4090 implementation checks and independent frozen-package replay",
+  "version": "m2_v1"
+}

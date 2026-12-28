@@ -1,0 +1,13 @@
+2026-12-28T12:24:41.092482+00:00 waiting for lock Op-A+B-w4-shared-build
+{'stage': 'Op-A+B-w4-shared-build', 'pid': 2852872, 'start': '2026-12-28T12:29:47.796044+00:00', 'lock': '/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase1_exec/audit/TIMING_LOCK'}
+2026-12-28T12:30:14.816372+00:00 Op-A 4 shared warm pair 0
+2026-12-28T12:30:19.313877+00:00 Op-A 4 shared warm pair 1
+2026-12-28T12:30:24.232840+00:00 Op-A 4 shared warm pair 2
+2026-12-28T12:30:29.213729+00:00 Op-A 4 shared warm pair 3
+2026-12-28T12:30:33.684177+00:00 Op-A 4 shared warm pair 4
+2026-12-28T12:30:53.511422+00:00 Op-B 4 shared warm pair 0
+2026-12-28T12:30:55.624246+00:00 Op-B 4 shared warm pair 1
+2026-12-28T12:30:58.156509+00:00 Op-B 4 shared warm pair 2
+2026-12-28T12:31:00.488833+00:00 Op-B 4 shared warm pair 3
+2026-12-28T12:31:02.612603+00:00 Op-B 4 shared warm pair 4
+{'stage': 'Op-A+B-w4-shared-build', 'pid': 2852872, 'start': '2026-12-28T12:29:47.796044+00:00', 'lock': '/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase1_exec/audit/TIMING_LOCK', 'ok': True, 'end': '2026-12-28T12:31:04.429115+00:00'}

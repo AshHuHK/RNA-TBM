@@ -1,0 +1,19 @@
+{
+  "elapsed_sec": 147.8,
+  "train_pdb_list_count": 5715,
+  "train_pdb_extracted": 5478,
+  "train_entity_entries": 7925,
+  "train_unique_sequences": 3433,
+  "train_in_date_entries": 4966,
+  "train_release_le20210930_entries": 4966,
+  "val_queries_count": 39,
+  "val_unique_pdbs": 35,
+  "train_val_pdb_overlap": 0,
+  "missing_v961_rank1_templates": [],
+  "val_release_dates_min_max": [
+    "2025-06-04",
+    "2026-03-18"
+  ],
+  "v961_rank1_mean_rmsd": 15.9397,
+  "v961_rank1_median_rmsd": 11.89
+}

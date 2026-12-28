@@ -1,0 +1,431 @@
+[
+  {
+    "name": "9ljn_1",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GGGUUGUAUAAGCUCGUUAAUUUGGAAUGAGCGUAUCUACAGGCAACCGUAAAUUGCCCCAGGCUACAAUC",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9iwf_1",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GGUGUAUAAGCUCAUUAAUACGGUUUGAGCGUUUCGACCAGGCAACCCUAAAUUGCCCCAGGCUACAUC",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9yck_3",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GGGAAUGAUUAGGCUAAUUAUUCGUAAUUAGCCUAAUCC",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9lel_1",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GGAGUAGGCGUUGCGCAUUUUGUUGCUCAAAAGGCGACGAAACGCAAGGCAAUGCACGUCUGCGAUACACGAAAACAAUGCUAUUUGUUGAAAAUAUUGGAAUAAAGCAAAAGUCAUUGCCCGUCGCAAACGAAAGUGUGCUUCGGUAGCUAGGCUACCUGCUAGAGUCUCGCAAGGAUAAUAGCAAAGUCAAAGAGUAAAGCAGCUUAGACCUUUAGCGGGGUUUUCGUUAAUUGAAAAAUGGCUUAGUAGUUUGCGGCGUAACGAGUGGUUAGCGAUACUAACCGCGCAUGGUUGUUACUUGAAGGGAUUUGAGUGGAUAAAAAACUAAAACAUAAGGUUUUGAAAGACAACUGACUAAACGUGUAAUCUCAGCGUAUUUGCAUUUGGAAAGUUACUCAAGUGGUUUAAGAGGACAGGUUGCUACCUUGUUAGGCGUGUAAAAGCGUGCGUGGGUUCGAAUCCUACACUUUCUA",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "8znq_1",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "ACCGUGACGGGCCUUUUGGCUAUACGCGGU",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9ybn_3",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "CGUGCCGCCACUAUAUCUUUGAGA",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9hro_1",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GGUGUUUCGGAAAGCUUCGGCUUCUACCGAGCACC",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9xzq_1",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GCGCAAGUGGUUUAGUGGUAAAAUCCAACGUUGCCAUCGUUGGGCCCCCGGUUCGAUUCCGGGCUUGCGCA",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9od4_1",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "CUCCUUCUAAUUAUUAAAAGGAG",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9rwz_4",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "UGGAAGACUAGUGAUUUUGUUGUU",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9ycm_3",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GGGAAAGGGAUUUUAAUAGCUUCGGCUAUUAAAAUCCCU",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9ybn_2",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "UCUCAAAGAAAUACUUGCGGCACG",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9vtp_1",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "CUGAUAAUGAGAUACCACAAGCUCAAGCAGAUGCUAACAGGUGAACUGCCGAAUAGGUAG",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9kgg_1",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GGUAAUUGAGGCCUGAGUAUAAGGUGACUUAUACUUGUAAUCUAUCUAAACGGGGAACCUCUCUAGUAGACAAUCCCGUGCUAAAUUGUAGGACUGCCCGGGUUCUACAUAAAUGCCUAACGACUAUCCCUUUGGGGAGUAGGGUCAAGUGACUCGAAACGAUAGACAACUUGCUUUAACAAGUUGGAGAUAUAGUCUGCUCUGCAUGGUGACAUGCAGCUGGAUAUAAUUCCGGGGUAAGAUUAACGACCUUAUCUGAACAUAAUG",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9jgm_1",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GGAAGGGGAGUAACUUCAUUGCCGGUCGAUCGUCAUUACGAUGUGUGAAAACACAUCCGGUCACCGGGCAACCUGCCGAAAGGCAGGUUGUAAGUGAGACCUUCC",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "21cb_2",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GCUCUAGAUGGAAGCACUGUCUGUUGUAUAAAAGAAAAGAUCGUGCAUCCCUUUAGAGUGU",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9e75_1",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GGUAAGGUCAUGUUCGUGGUUGAAAGUCCAAGCCAGCUACGGGCAAAGGGAUCCACGUAAGCUGCUGCGGAGACGGCAGUGAUCAUGGCGUAGCUUAGAAGUAAGUCCUCCGGGAAACUCGGGUUAAGGCAAGUGUGGGGUCAAAAACCAGGUCGAGUGGCCUUG",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "21cq_1",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GGGAUAUUUCUCGCAGAUCUCAUGUGAAAAAAAAAACACAUGACAUCUGUGAGAAAUAUUCUUA",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9obm_1",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GGUAGCACUAAAGUGCUUAUAGUGCAGGUAGUGUUUAGUUAUCUACUGCAUUAUGAGCACUUAAAGUACUGCC",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9vhe_4",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "ACUCUUUAGCGUUGGACGGUUACGUCUAGUCGGGUGAUUAGCCAGACUCUAACUUAUUGAACGUA",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9rwz_6",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GGGACAAAUGUUACAAGUUGUUUAAGAACAACAAAAUCACCAAUGUCUUCCAUUUUGAGAUGUGUAUAGUUUUGUAAGCAUUAGUGCUUGGUAGCAUAUUGUAGUGCCAUGUUAGAAAAA",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9e74_1",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GGUCCGUCCGGGUCCGUGGUUGCGUCGUUCAGGCGCCCGGUCUCCGGGUGCGCGAGCGACUAGCCGAUGCCAGUCGCAGGCAAAGCGGUCCACGUAACCCCGGCAACGGGGGAUCACGGUGCGGCUUAGACGUAAGUCCUGCCUCGUGGCCAUCGUCAGAUACGACGGCGUACGGGAGAAGGCCGGUAGUGGCAGAGAAGCUGCGGAAGCCUCAGCAGGCGAUUGUGGGGUCGAAGACCAGGUCGGCCGGACGGA",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9g4q_1",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "CCUUGCAUCCACAUGAUUUGAGAUGGUCACACGUUUUGAGGGCGUGGUAAGG",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9g4r_1",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "CCCUACAGACGGAUUGAACGGCAACCGAUAGCGAGAAUCGGGUAGGG",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9rvp_2",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "CAAGGUGCGGUGCUAACUAAAUCCCUAGCACCCC",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9mme_1",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "UAUUUGAAUCAUACCUGCGAUCAACUCGAUGAAUAAAGUACGCCAGUACUUCGAGGUGUGUGGUAAAUCCAAUAGACCCGGAAACGGGUGAGGGGCGCCCAGUCAACCAAAUCAAGGAUACUUCUUUUGGAAGGCUGCCGGGGUUUAGUGAUAAAUCCCGGGAAGACGGAAACCGUCAACGGAAACACAUAUCGCAGAAAUGCCCGCAUUUAAAAGCACGGAACUUCUGGAUGCAGCAAUAGACGCCUACGGUGUAGGAGUAAGCCUAAGGGGUAUCAGUGUGGCAACUGAUAUGACAGAGGUAAAGCCAACAAUGCAUUCUGCCUUGAUGACGGAGAAAUCCGCCUAUAACAGAAGUCGCCGGUGAAAGUAGCCAUAUGGCAGAUUGACAAAAACUCGUUUAUUAAUCUGAAUGGACGGUGAAAUUUACAGGUAGCCAAUCCUGUGCAGGCUUGUGGCGUAAGCCAAGGGUAAGAAGUUAGGGGUCGCUCCCCGAAGCUCAGACUUAUCUUCCUGGUGGCAGAAUAUAAGUGAAGGGCACGGAUUGUACGGCGAAGGCCGGAUCGUAGGUAUGAUUCAA",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9s1f_1",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "CACGCAUGUAGGCAGAUUUGUUGGUUGUGAAUCGCAACCAGUGGCCUUAAUGGCAGGAGGAAUCGCCUCCCUAAAAUCCUUGAUUCAGAGCUAUACGGCAGGUGUGCUGUGCGAAGGAGUGCCUGCAUGCGU",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9zcc_1",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GGGUCCGCACUUUGCACCGAGCUCUCGGCAACAAGCCAGCCGAGAGUUCGGUAGUGGGUAUGUUCGCAUACCCGCUUCCAGUACGCUAAUUCGUUAGUGUACUCCGCUGUUAAGGGUUCGCCCUUGACAGGCCCUGAUAGUCGUUCGCGGCUAUCAGCCGGAGUGUGACUUUCGAGUUGCACUCGGGCCUGCAGUAUUUCGAUACUGUGGGCCCUGUCACAUAACAAGGUAUCAGUUGUGUGACACGGGCUGGUCGCUAAAUCGACGAUAGCGAUCAGCGGCGUGGGUCCGUAAAAGACCGAUACGGAUCUACCGGGAGUUGCGAUCAAUGAUGGAGAUCGUAGCUCGGAGUAAAGUGUGGACCCUAAGGAUAACUCAUACCGUGAGGGUUGCGAACCAUCAACGCGACCUUCGGCCAGGGUCGUAGGAACGGUCUACCUACGAUCCUCCCGAACUGAUUCGAACGUCGAACGAAUCGGUUCCCGCCAGUGUUAUGAAGAUACCACAUAGCACUGGGAUGUUGCGGGUACAAGGCUUGAGUGUUCGCAAUAUCACGGGAGUCUUUCGAGGCUCCCGUCGGAUCUAGGUCAUUCGUGACCUAGGUGGGCAUAUCCGCCUUCGGGCGGAUGUGGGCGUGUCUGUCCUUCGGGGCAGACACCGGGUGCACGCGGUUCGCCGCGUGUACGCCACAUAAUCCUUUCGAGGGUUAUGUGGCUAUGAGUUGUCCUUA",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "21kl_2",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "AGUCAUUCCGUUAAAGACAACCACGGAGACGAAGCGA",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9ebp_1",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GGAUGAAAAAACACGAUUCGGUUGGUAGUCCGGAUGCCGAAAGGUCAGUAACCUUCCACGAAAGUGGAUGUCCAUCAUCCA",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9g4p_2",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GGCGGGAGAUGAGGAUUGUCACCCUCCUAUACC",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9g4p_1",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GGUAUAGAGGAUGGAACGGGCAGCCAUCGCCCGCC",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9nln_3",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GGCGGCCCCUGAAUGCGGCUAAUCCUAACUGCGGAGCACACACCCUCGAAACACGAGGGCAGUGUGUCGUAACGGGCAACUCUGCAGCGGAACCGACUACUUUGGGUGUCCGCC",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9t56_3",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GGGCAAGUGACAAACCGGACAGUAUCAUGGACCGGUUUUCCCGGUAAUCCGCAUUCACAAGGCUGGUCUCACUUUUUUU",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9cfn_1",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "AAGUACCCUCCAAGCCCUACAGGUUGGAAGAGGGGGCUAUCAGUCCUGUAGGCAGACUC",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9t74_1",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GGNGANAUUUGUAAUUNNUGGANNGAUANUUNNGUNAGGANAGAGGUUGNN",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9t56_2",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GGGAGUGCAGGGAGAACCGGCCAGUUCUCUCUGCCAUGCGGUCCGCAUGCCGUAUCAGGCCUCAGGCUAAUAACCUGUGACGUAGAUUUAUGCAGCGGACCGCCGUUUUUU",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9k2z_2",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GGAAUUGUGAGCGGAUAACAAUUCCCCAGGACUAAUUAUUAAGCAGUCUAAUAUAUAGACAAAAGUGUAAACAAGUGGACAAGUGUAUAAUUACAUUUCUUGUUUACACUUGCUUAACAAUAGGUUUCAAGCCUUAGUGACUGCUACUAUCGAAAGAUAUGUUGCAGAUACGAACUACGUUAGGGAAAAGGUUAAAGACACACCUUUAGAUGUACUCGUCAGUCUGAAGCUCUGUGAGUGCCAAUCAAGAAACUGUGCUAAUGUCCUGUACAGAUAACAGAGAAACACAUAUACCUUCCCCGACAUUGGCAAGACGAAGAUUACUCCGAAAGGAAGGUAUCCAGAGAUGGAAAAUGAA",
+          "count": 1
+        }
+      }
+    ]
+  },
+  {
+    "name": "9xcf_2",
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "CGGGAUUCACGGCGGGCUUGAAAUUCACGGCGAAAGCGGGCUUGAAAUUCACGGCGAAAUUCACGGCGGGCUUGAAAUUCACGGCGGGAUUCACGGCGGGCUUGAAAUUCACGGCGAAAUUCACGGCGGGCUUGAAAUUCACGGCGAAAUUCACGGCGGGCUUGAAAUUCACGGCGGGAUUCACG",
+          "count": 1
+        }
+      }
+    ]
+  }
+]

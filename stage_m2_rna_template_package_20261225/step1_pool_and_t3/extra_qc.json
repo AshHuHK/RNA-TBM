@@ -1,0 +1,94 @@
+{
+ "template_overlap": {
+  "n_old_tid": 4966,
+  "n_old_pdb": 3473,
+  "old_pdb_not_in_new": 0,
+  "old_pdb_examples": [],
+  "n_old_seq": 2362,
+  "old_seq_not_in_new": 4,
+  "new_seq_not_in_old": 1146,
+  "full_T1_missing": 1119,
+  "full_T1_missing_nt": 385855,
+  "raw_nt": 1390123,
+  "le738": 2999,
+  "le738_nt": 179134,
+  "le738_raw_T1_missing": 990,
+  "le738_missing_nt": 56358
+ },
+ "eligible_le738": 4412,
+ "frozen_t5b_overlap": {
+  "train577": [
+   15,
+   100,
+   141,
+   157
+  ],
+  "dev36": [
+   1,
+   12,
+   16,
+   18
+  ],
+  "rnp76": [
+   3,
+   12,
+   19,
+   22
+  ],
+  "rnp30": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "sealed71": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "sets": [
+  "train577",
+  "dev36",
+  "rnp76",
+  "rnp30",
+  "sealed71"
+ ],
+ "n_no_length_match_deny_both": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "n_no_length_match_deny_holdout": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "date_csv_template": {
+  "matches": 3474,
+  "missing": 1164,
+  "equal": 3473,
+  "later": 1,
+  "earlier": 0,
+  "cross_after": []
+ },
+ "date_csv_query": {
+  "matches": 584,
+  "missing": 76,
+  "equal": 584,
+  "later": 0,
+  "earlier": 0,
+  "cross_after": []
+ },
+ "sources": {
+  "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_rfm_lw_ssadapter_20261221/wave21_real_cryoem_and_shape_20261224/preflight_wave21_cryoem.py": "0d0b20f8c03fb02c5df25458c6f96d275e42dd1af52f1d39b7319a5f7587d671",
+  "/inspire/ssd/project/sais-bio/public/xiangwenkai/data/rebuilt_modified/protenix_prepared/rna_train_pdb_list_train.date_filter_20260911T055408425797Z.csv": "2c04341c2fc67b326672d3c3326e989f14ad1c04e6497ff6f36fcddaf5f6dc6a",
+  "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_upperbound_20261225/track_T5_post22_external_eval/input/query.json": "9e51221d2b74a02fb9e8c3b7765787a9d0e6567306ed34a938760ef8caa1d8a8",
+  "/inspire/ssd/project/sais-bio/public/Protein/data/AI_Models/protenix_v1_dataset/common/release_date_cache.json": "8b1ef12ddc01a0d5eb2d388c77ded91aa906eebce7440726c57b6f8d1a3ec142"
+ }
+}

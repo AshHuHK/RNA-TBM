@@ -1,0 +1,159 @@
+{
+ "payload": {
+  "inputs": {
+   "core3.py": "e48bbfa0635fee1ac7ea0415b0a31404ed2952dfcf3df215a7b5b5e42ab54ad5",
+   "align3.py": "b4792070d763c1cf6c49555fd1ecce5e3902bebca83107bc8507f74824cf35bb",
+   "affine.cpp": "f89477c7d8f643c7a44cca2b9aeaf60d81a0f68cf2c5188b397fbf02692d3ebf",
+   "affine.so": "4e24931469f8c34c5eaee34d200873ae5da27bd2804eff86b41baf28d01d9589",
+   "cluster.cpp": "f5a0bcf88726650a1e23ccec972b443885789e48e8656b0bda00074dcb3f7fb8",
+   "cluster_edges.tsv": "65c22d38da754275bbd001536cdfd7b1ccf046f3766cd241a8cff55496efda55",
+   "split.py": "882ff86ae6e9747dfed0447b6248a442dc3e4408613f07c3425cd2b6f3e9603c",
+   "dev2d.py": "0c0ab82bfb88c378957d849b9e61d077ffd7b06dbd7097174a47389339c1c7ec",
+   "rfdev.sh": "d8ac230630425fd6f3879b6f06169a42016fffffcef1a032c9ff27ffe8bbb8ee",
+   "rfdev_pp.py": "aeca3ca49fd09bba5268e8d3efc7e3cec5a184471dcb87a35c899b4b6bd2312d",
+   "rfdev_pp.json": "6fb524e8a3e16a65d83ae346f77dc8070fced4b1f4e9ed7d98bd46c0ca9e36d1",
+   "omni.py": "237a2147b99ec1303f6fb4ce78a083a7074a118d11c991a130fcdd998bf41ad7",
+   "devfit.py": "f3a17bc552c4ca8ea6c3f268dc9be3e85dbd89606456023a42b4aede0e12f8fb",
+   "train_dev.json": "8a03ae78525a933ec385d9781d2005384af4252711439022969fc13e40b41217",
+   "dev_grid.json": "2cf95921471dee59d626c93347ece6814aff2a0893191a45709c2a0f2bfea169",
+   "cv.json": "411f03d4d2fcb0aeb2aaa70546692c40329764578a570964ac3607e421edd58d",
+   "ridge.json": "052bdfab95c3394f3a904c8146ec3766421139cf48cfd2f1d9a277507cd7ccff",
+   "fold.py": "a8a12b6d75b5b532d8d1be02e803a8eced2b2bee239950ba6596b0ce21d16769",
+   "blindmosaic.py": "e285a7ba422c837dae9fddcbb12acfc1178a8e3b92903a46aa45bdf3778907bb",
+   "predict.py": "c577ab13dc174cfae5741f947c15744cd2852db139c09ceff148e97f22b055a0",
+   "lock.py": "0668df5bd90c1989843b441d7904a23010541cf4d980062a472d7d806c8dea5d",
+   "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_upperbound_20261225/scripts/tbm_geometry_ext.py": "00822cc79b67b1894ed061bd37f0e2c6da3057ef6f29b9fbf23fa396a8fd1d2d",
+   "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_upperbound_20261225/scripts/tbm_metrics.py": "3f3608780b4cd9f2535f7e516a1c71de327c7fb038c6924f7cf858898cc76d58",
+   "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_upperbound_20261225/track_T1_oracle_and_priors/priors.py": "5a7b8cd743e55f82f40ea55f789358159858c72133d940d378a31efc09b295a2",
+   "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_upperbound_20261225/track_T1_oracle_and_priors/SHA256SUMS": "9089ad620fa10976dcfdab93c347372e968eb4a8fb694a11b969c1dae7afd281",
+   "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_upperbound_20261225/shared_corpus/train_templates.pkl": "95e3f3d0dfd243ecd30be82a2de057bf7749adcf875858f931996161c16c0ae2"
+  },
+  "n": 60,
+  "n_dev_pairs": 1920,
+  "n_kept": 7455,
+  "dev_seed": 159,
+  "cv": "5 PDB and component disjoint folds for ridge after Train-Dev alignment grid. No Protenix training.",
+  "align": {
+   "pool": 0.2,
+   "family": 0.2,
+   "ri": 8.0,
+   "pp": 5.0,
+   "alpha": 0.9,
+   "stem": 1.5,
+   "pair": 2.4
+  },
+  "alignment_rules": {
+   "nw": [
+    2.0,
+    -1.5,
+    -8.0,
+    -0.4
+   ],
+   "pool_length_penalty": 0.06,
+   "relative_length": [
+    0.5,
+    2.0
+   ],
+   "pp_min": 0.7,
+   "pp_power": 2,
+   "ts_cww_weight": 0.9,
+   "bpp_weight": 0.09999999999999998,
+   "pair_rounds": 2,
+   "min_edge": 0.15,
+   "anchor_style": "CM shared consensus column",
+   "cos": "cos - 0.5*(rowmean+colmean)"
+  },
+  "ridge": {
+   "keys": [
+    "nw_norm",
+    "seq_id",
+    "coverage",
+    "rinalmo_aligned_mean_cos",
+    "rfam_soft_pp_support",
+    "pair_geom_sat",
+    "pair_bp_exact",
+    "pair_severe_viol",
+    "stem_skeleton_cov",
+    "pair_support_frac",
+    "length_ratio",
+    "max_unmapped",
+    "step_viol",
+    "template_cov",
+    "medoid_tm"
+   ],
+   "std": [
+    0.08171297332115844,
+    0.07518667678111655,
+    0.1288067097295788,
+    0.0904722283506704,
+    0.1022543216192199,
+    0.21206239234227675,
+    0.18029497075387224,
+    0.24237566458359106,
+    0.22441566455440598,
+    0.17849209124578447,
+    0.10349370845287739,
+    0.09967254542854116,
+    0.11288014781027794,
+    0.09855968706353775,
+    0.06217826144979565
+   ],
+   "coef": [
+    0.02857851798205803,
+    0.0025202893035867523,
+    0.009117681569333284,
+    0.011858010863073299,
+    0.026984649839481428,
+    0.03140619770211439,
+    0.029150142513910727,
+    -0.02861369530441145,
+    -0.001369362094876573,
+    0.0066647858158102435,
+    0.003492953763397154,
+    -0.005226249207253579,
+    -0.009069242846538726,
+    0.003832626839104564,
+    0.030488640077051106
+   ],
+   "rho": 3.0,
+   "target": "within-query centered -log1p(compact RMSD), within-query centered features, loss equal to pairwise full quadratic with ridge"
+  },
+  "gate_plddt": 50.0,
+  "gate_ptm": 0.33,
+  "geometry": "No development Protenix. Fixed task cutoffs. Use geometric map only at or above both gates and if pLDDT-weighted mean of predicted TM, lDDT and rescaled distance correlation improves. Blend z-ridge and z-agreement with weight sqrt(pTM*pLDDT/100), zero below gate.",
+  "budgets": [
+   20,
+   40
+  ],
+  "pools": [
+   "prior",
+   "cut2021"
+  ],
+  "selection": "Unique PDB and exact sequence within each set. Alternating seq,fold. 10 of each then 10 more of each. T2 map and geometric order with geometric-only refill after dedup. Also report seq-only pools.",
+  "primary": "prior,40,BlindMosaic2 including fallback, rank1 and Best@4 by compact three-bead RMSD",
+  "bootstrap": "PDB cluster, seed 159, 10000 paired resamples, percentile 95%, positive improvement. Best@4 historical mean only if row labels unavailable.",
+  "mosaic": {
+   "min_side": 20,
+   "segment_k": 12,
+   "bad_run": 50,
+   "cos_low": 0.4519150733947754,
+   "cos_rule": "10th percentile of Train-Dev seq rank1 aligned cosines, 9 nt smoothed, masked zero; gaps cut near endpoints, no edge >=.5 across. Distinct non-overlapping Rfam families take precedence.",
+   "min_bead": 2.0,
+   "min_c1": 3.5,
+   "seam_c1": [
+    5.5,
+    6.2
+   ],
+   "seam_c4": [
+    4.5,
+    7.0
+   ],
+   "pose": "3 starts, L-BFGS-B 6 DOF. No worse cross-pair satisfaction or high-confidence layout. Accepted segment pair replaces top1, retains its slot score.",
+   "confidence": "mapped * clip((cosine+1)/2,0,1), heuristic"
+  },
+  "coordinates": "Only template transfer, compact completion and blind rigid transform. No copying of predictions. Original interpolation replays same maps and transforms.",
+  "validation_labels_accessed": false,
+  "created": "2026-12-25T00:03:40.103387+00:00"
+ },
+ "sha256_payload": "7483ff9aafaee216c1bac2f5c664069f47d495ebadafa3146472422ad9017ab3"
+}

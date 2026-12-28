@@ -1,0 +1,19 @@
+{
+  "weight": "/inspire/ssd/project/sais-bio/public/xiangwenkai/Protenix_v1/checkpoint/protenix_base_default_v0.5.0.pt",
+  "sha256": "9ea20b0aba42f2256711da1d0cd081510a4b291e64375bff6b70ced70b87a5f1",
+  "model": "protenix_base_default_v0.5.0",
+  "seed": 20261225,
+  "N_sample": 5,
+  "N_cycle": 4,
+  "N_step": 200,
+  "precision": "bf16",
+  "tf32": false,
+  "no_templates": true,
+  "msa": "single query only",
+  "gpu": "_CudaDeviceProperties(name='NVIDIA GeForce RTX 4090', major=8, minor=9, total_memory=24090MB, multi_processor_count=128, uuid=a6a2e0d9-73b8-6784-010d-bad3cea4b24f, L2_cache_size=72MB)",
+  "software": "2.7.0+cu126",
+  "load": {
+    "n_native_keys": 4092,
+    "n_missing_adapter_keys": 0
+  }
+}

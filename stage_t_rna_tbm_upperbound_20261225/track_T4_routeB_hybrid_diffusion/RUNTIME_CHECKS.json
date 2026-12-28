@@ -1,0 +1,107 @@
+{
+  "utc": "2026-12-24T23:54:29.852835+00:00",
+  "src": "/inspire/ssd/project/sais-bio/public/xiangwenkai/anaconda3/envs/protenix1",
+  "files": {
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai/anaconda3/envs/protenix1/bin/python3.12": {
+      "sha256": "d3ec2f3fe4b5ab5a2e5017215c75576bb7cb545b9592915be0098ad5de447264",
+      "size": 31026872,
+      "local": "bin/python"
+    },
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai/anaconda3/envs/protenix1/lib/python3.12/site-packages/torch/_C.cpython-312-x86_64-linux-gnu.so": {
+      "sha256": "d6a97166515171c2b48a2fa66df3c47371d1ccfeefea1282e8fa4f62b932822b",
+      "size": 25561,
+      "local": "torch/_C.cpython-312-x86_64-linux-gnu.so"
+    },
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai/anaconda3/envs/protenix1/lib/python3.12/site-packages/torch/__init__.py": {
+      "sha256": "9801e75447c7f585545f989f8a21940b60e0c4cc888effb2f08e739664b4b904",
+      "size": 100862,
+      "local": "torch/__init__.py"
+    },
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai/anaconda3/envs/protenix1/lib/python3.12/site-packages/torch/lib/libc10.so": {
+      "sha256": "e03523b398502fb29ac67ca0e69b5db16cae194a636d5e6dc961474839907ab6",
+      "size": 1440073,
+      "local": "torch/lib/libc10.so"
+    },
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai/anaconda3/envs/protenix1/lib/python3.12/site-packages/torch/lib/libc10_cuda.so": {
+      "sha256": "128fb12dbc562df24ad3e623b19a3b4214186e36f6b020f40d809a818adec572",
+      "size": 696537,
+      "local": "torch/lib/libc10_cuda.so"
+    },
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai/anaconda3/envs/protenix1/lib/python3.12/site-packages/torch/lib/libcaffe2_nvrtc.so": {
+      "sha256": "39c11f8846c7bf5a1690028583468e599ea4ab1eaf5ccb965135e138b8b7471e",
+      "size": 22929,
+      "local": "torch/lib/libcaffe2_nvrtc.so"
+    },
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai/anaconda3/envs/protenix1/lib/python3.12/site-packages/torch/lib/libgomp-c9fef706.so.1": {
+      "sha256": "1605f8125934fb9fa24234a9c8ef8fde48e09b7013f9a11dac0c2d22f316c385",
+      "size": 254273,
+      "local": "torch/lib/libgomp-c9fef706.so.1"
+    },
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai/anaconda3/envs/protenix1/lib/python3.12/site-packages/torch/lib/libshm.so": {
+      "sha256": "4df8893808ea45e21e189bb6625c109195d11818b3e865c83eb2b9ae6f143cb3",
+      "size": 57233,
+      "local": "torch/lib/libshm.so"
+    },
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai/anaconda3/envs/protenix1/lib/python3.12/site-packages/torch/lib/libtorch.so": {
+      "sha256": "90b00f041ee9e4a38b7a151d9e1b11e4adb4df6df673b92ed02fe82ead3e5913",
+      "size": 258641,
+      "local": "torch/lib/libtorch.so"
+    },
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai/anaconda3/envs/protenix1/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so": {
+      "sha256": "60aa4ad4e89a5664664009c10a7d0f79a8ca58397592d70f0f2bcb1604514043",
+      "size": 427026177,
+      "local": "torch/lib/libtorch_cpu.so"
+    },
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai/anaconda3/envs/protenix1/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so": {
+      "sha256": "688e86e599f9a1f694f0e2bee18da80963e922807640d615d618a8778c4fa4f0",
+      "size": 1057009449,
+      "local": "torch/lib/libtorch_cuda.so"
+    },
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai/anaconda3/envs/protenix1/lib/python3.12/site-packages/torch/lib/libtorch_cuda_linalg.so": {
+      "sha256": "ed6ea1c3a285f232b45742836cf112b10a773110127539e8a0fba4ec1de0e403",
+      "size": 96099457,
+      "local": "torch/lib/libtorch_cuda_linalg.so"
+    },
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai/anaconda3/envs/protenix1/lib/python3.12/site-packages/torch/lib/libtorch_global_deps.so": {
+      "sha256": "72d85196670577d0f4c3d0bd0c467aa0c585e328c4812354daf9b3a7b1902ae7",
+      "size": 21209,
+      "local": "torch/lib/libtorch_global_deps.so"
+    },
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai/anaconda3/envs/protenix1/lib/python3.12/site-packages/torch/lib/libtorch_python.so": {
+      "sha256": "6dae17fe3f16b3e13a319222517f904a56789d15c68142799a77efae0624a813",
+      "size": 26724201,
+      "local": "torch/lib/libtorch_python.so"
+    },
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai/anaconda3/envs/protenix1/lib/python3.12/site-packages/nvidia/cuda_nvrtc/lib/libnvrtc-builtins.so.12.6": {
+      "sha256": "a1d5fce3e3ef04a7b5e6604c0bb17f40d39f9965a3f6d0b2b7a2bc308e189ed0",
+      "size": 5322632,
+      "local": "nvidia/cuda_nvrtc/lib/libnvrtc-builtins.so.12.6"
+    },
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai/anaconda3/envs/protenix1/lib/python3.12/site-packages/nvidia/cuda_nvrtc/lib/libnvrtc.so.12": {
+      "sha256": "ced830bff406b5555298cc1eacc8670b6bb6b9378e6e5783fac53ddcf7cbbf5b",
+      "size": 58726320,
+      "local": "nvidia/cuda_nvrtc/lib/libnvrtc.so.12"
+    },
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai/anaconda3/envs/protenix1/lib/python3.12/site-packages/nvidia/cublas/lib/libcublas.so.12": {
+      "sha256": "d9343511e1d2ed51e4d65fa94a25cb8f73b0ebc5ae5487da794e18e6950c98dc",
+      "size": 108244960,
+      "local": "nvidia/cublas/lib/libcublas.so.12"
+    },
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai/anaconda3/envs/protenix1/lib/python3.12/site-packages/nvidia/cublas/lib/libcublasLt.so.12": {
+      "sha256": "a4ddaed1410acc604815f0e84cdd6c4a70c61cfd2b95dc96360f0799169f0374",
+      "size": 491106832,
+      "local": "nvidia/cublas/lib/libcublasLt.so.12"
+    },
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai/anaconda3/envs/protenix1/lib/python3.12/site-packages/nvidia/cublas/lib/libnvblas.so.12": {
+      "sha256": "0bd3351776383a299aeb96dc3aa218f764ad472a4b1972ec02b89c1a5d276b92",
+      "size": 757496,
+      "local": "nvidia/cublas/lib/libnvblas.so.12"
+    },
+    "/inspire/ssd/project/sais-bio/public/xiangwenkai/anaconda3/envs/protenix1/lib/python3.12/site-packages/nvidia/cuda_runtime/lib/libcudart.so.12": {
+      "sha256": "095296727cfb5f51e5b3ae69a3cb88cbd7b6592f314ace0fdfc4e1d758c2aa85",
+      "size": 716128,
+      "local": "nvidia/cuda_runtime/lib/libcudart.so.12"
+    }
+  },
+  "bytes": 2305637842
+}

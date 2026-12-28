@@ -1,0 +1,1582 @@
+{
+  "prior": {
+    "all": {
+      "n": 39,
+      "means": {
+        "v961_rmsd": 15.939743589743586,
+        "native_rmsd": 17.205487179487175,
+        "best_rmsd": 16.278284615384617,
+        "native_tm": 0.31713589743589743,
+        "native_lddt": 0.594671794871795,
+        "common_delta": -5.172830167667592,
+        "common_delta1": -5.897108614493024,
+        "common_coverage": 0.6051286871547761,
+        "hybrid_rmsd": 21.071428205128207,
+        "hybrid_tm": 0.2961179487179487,
+        "hybrid_lddt": 0.4497692307692307,
+        "gate_rmsd": 15.754379487179486,
+        "gate_tm": 0.33066666666666666,
+        "gate_lddt": 0.5537051282051282,
+        "hybrid4": 13.279033333333333,
+        "diverse4_native": 12.556987179487178,
+        "geom_nw_40": 11.898541025641027,
+        "full60": 11.812238461538461,
+        "oracle_history_geom": 11.013102564102564,
+        "oracle_native_geom": 15.402974358974362,
+        "oracle_both_geom": 10.795774358974361,
+        "geom_rmsd": 17.637620512820515,
+        "geom_tm": 0.2685230769230769,
+        "geom_lddt": 0.45172307692307695,
+        "geom_cov": 0.8305903241287428,
+        "geom_avg_rmsd": 19.323019743589743,
+        "geom_avg_tm": 0.23455512820512828,
+        "geom_avg_lddt": 0.42027307692307686,
+        "geom_avg_cov": 0.7982831243786516,
+        "geom_top4": 16.54596666666666,
+        "geom_best20": 15.64898717948718,
+        "geom_max_tm": 0.3168282051282051,
+        "same_nw_rmsd": 22.75239487179487,
+        "same_nw_tm": 0.18564102564102564,
+        "same_nw_lddt": 0.31738205128205127,
+        "same_nw_cov": 0.8657903524191846,
+        "same_nw_avg_rmsd": 23.545665384615386,
+        "same_nw_avg_tm": 0.16655961538461542,
+        "same_nw_avg_lddt": 0.28514807692307687,
+        "same_nw_avg_cov": 0.838292425257144,
+        "same_nw_top4": 19.962833333333336,
+        "same_nw_best20": 16.203064102564102,
+        "same_nw_max_tm": 0.2698589743589744,
+        "nw_rmsd": 22.426323076923072,
+        "nw_tm": 0.25997179487179484,
+        "nw_lddt": 0.36396153846153845,
+        "nw_cov": 0.8349059011894912,
+        "nw_avg_rmsd": 27.552883589743594,
+        "nw_avg_tm": 0.16461269230769232,
+        "nw_avg_lddt": 0.28078102564102564,
+        "nw_avg_cov": 0.820776779171863,
+        "nw_top4": 17.764276923076924,
+        "nw_best20": 14.984330769230773,
+        "nw_max_tm": 0.32679230769230766
+      },
+      "totals": {
+        "novel_geom_hits": 7,
+        "novel_geom_templates": 187,
+        "new_geometry_hit": 5,
+        "novel_no_nw": 3,
+        "geom_any_hit": 9,
+        "nw_any_hit": 9,
+        "same_nw_any_hit": 4,
+        "register_geom_wins": 605,
+        "register_nw_wins": 168,
+        "register_tm_wins": 619
+      },
+      "novel_queries": {
+        "9yck_3": "9d9o_2",
+        "21cb_2": "6noa_1,5zal_3,9bci_1,7xw2_2,4m4o_2",
+        "9obm_1": "5zal_3"
+      },
+      "novel_no_nw_ids": [
+        "9yck_3",
+        "21cb_2",
+        "9obm_1"
+      ],
+      "new_geometry_hit_ids": [
+        "9yck_3",
+        "9jgm_1",
+        "21cb_2",
+        "21cq_1",
+        "9obm_1"
+      ],
+      "geom_beats_nw_at20": 22,
+      "geom_beats_nw_at1": 27,
+      "geom_beats_same_nw_at1": 31,
+      "deltas": {
+        "geom_avg_tm__same_nw_avg_tm": {
+          "delta": 0.06799551282051282,
+          "ci95": [
+            0.04476811689666239,
+            0.09409347297297298
+          ],
+          "pdb_clusters": 35,
+          "bootstrap": 10000
+        },
+        "geom_avg_rmsd__same_nw_avg_rmsd": {
+          "delta": -4.222645641025641,
+          "ci95": [
+            -5.850310336348686,
+            -2.5725024466346174
+          ],
+          "pdb_clusters": 35,
+          "bootstrap": 10000
+        },
+        "geom_avg_lddt__same_nw_avg_lddt": {
+          "delta": 0.135125,
+          "ci95": [
+            0.09109152195121951,
+            0.18285399802927926
+          ],
+          "pdb_clusters": 35,
+          "bootstrap": 10000
+        },
+        "geom_rmsd__same_nw_rmsd": {
+          "delta": -5.114774358974359,
+          "ci95": [
+            -7.454542628205126,
+            -2.9926081794425086
+          ],
+          "pdb_clusters": 35,
+          "bootstrap": 10000
+        },
+        "geom_best20__nw_best20": {
+          "delta": 0.6646564102564103,
+          "ci95": [
+            -2.3447339900426747,
+            3.9516344594594592
+          ],
+          "pdb_clusters": 35,
+          "bootstrap": 10000
+        },
+        "geom_nw_40__nw_best20": {
+          "delta": -3.0857897435897437,
+          "ci95": [
+            -4.535899342105263,
+            -1.862456158536586
+          ],
+          "pdb_clusters": 35,
+          "bootstrap": 10000
+        },
+        "gate_rmsd__native_rmsd": {
+          "delta": -1.4511076923076927,
+          "ci95": [
+            -3.9859286486486485,
+            0.5262691447368419
+          ],
+          "pdb_clusters": 35,
+          "bootstrap": 10000
+        },
+        "hybrid_rmsd__nw_rmsd": {
+          "delta": -1.3548948717948721,
+          "ci95": [
+            -5.134251407163742,
+            2.5162056364749024
+          ],
+          "pdb_clusters": 35,
+          "bootstrap": 10000
+        }
+      }
+    },
+    "low": {
+      "n": 7,
+      "means": {
+        "v961_rmsd": 19.642857142857142,
+        "native_rmsd": 16.00507142857143,
+        "best_rmsd": 14.970385714285714,
+        "native_tm": 0.3616857142857143,
+        "native_lddt": 0.6087714285714286,
+        "common_delta": -6.760109695453407,
+        "common_delta1": -8.609873004951519,
+        "common_coverage": 0.6312453091008603,
+        "hybrid_rmsd": 23.286028571428574,
+        "hybrid_tm": 0.2454714285714286,
+        "hybrid_lddt": 0.4164428571428571,
+        "gate_rmsd": 16.349114285714286,
+        "gate_tm": 0.3061857142857143,
+        "gate_lddt": 0.5786999999999999,
+        "hybrid4": 14.152314285714287,
+        "diverse4_native": 12.499685714285716,
+        "geom_nw_40": 12.271785714285715,
+        "full60": 12.098042857142858,
+        "oracle_history_geom": 11.288114285714286,
+        "oracle_native_geom": 15.247214285714284,
+        "oracle_both_geom": 10.861257142857143,
+        "geom_rmsd": 19.190428571428573,
+        "geom_tm": 0.2984428571428572,
+        "geom_lddt": 0.45741428571428583,
+        "geom_cov": 0.8244958618885355,
+        "geom_avg_rmsd": 21.014422142857143,
+        "geom_avg_tm": 0.2664871428571428,
+        "geom_avg_lddt": 0.4495264285714286,
+        "geom_avg_cov": 0.7905001443076844,
+        "geom_top4": 16.958557142857142,
+        "geom_best20": 15.674071428571429,
+        "geom_max_tm": 0.33622857142857143,
+        "same_nw_rmsd": 24.59162857142857,
+        "same_nw_tm": 0.19118571428571426,
+        "same_nw_lddt": 0.28432857142857143,
+        "same_nw_cov": 0.8925615813858189,
+        "same_nw_avg_rmsd": 25.049100714285718,
+        "same_nw_avg_tm": 0.16472,
+        "same_nw_avg_lddt": 0.24101142857142857,
+        "same_nw_avg_cov": 0.8356766419957362,
+        "same_nw_top4": 23.584714285714284,
+        "same_nw_best20": 15.467057142857142,
+        "same_nw_max_tm": 0.3077857142857143,
+        "nw_rmsd": 22.322371428571433,
+        "nw_tm": 0.21389999999999998,
+        "nw_lddt": 0.2912571428571428,
+        "nw_cov": 0.8150170596548211,
+        "nw_avg_rmsd": 34.211437857142855,
+        "nw_avg_tm": 0.137425,
+        "nw_avg_lddt": 0.20215714285714287,
+        "nw_avg_cov": 0.8125972793793533,
+        "nw_top4": 20.593557142857144,
+        "nw_best20": 17.250471428571434,
+        "nw_max_tm": 0.2834285714285714
+      },
+      "totals": {
+        "novel_geom_hits": 2,
+        "novel_geom_templates": 42,
+        "new_geometry_hit": 2,
+        "novel_no_nw": 2,
+        "geom_any_hit": 2,
+        "nw_any_hit": 0,
+        "same_nw_any_hit": 0,
+        "register_geom_wins": 121,
+        "register_nw_wins": 16,
+        "register_tm_wins": 125
+      },
+      "novel_queries": {
+        "9yck_3": "9d9o_2",
+        "9obm_1": "5zal_3"
+      },
+      "novel_no_nw_ids": [
+        "9yck_3",
+        "9obm_1"
+      ],
+      "new_geometry_hit_ids": [
+        "9yck_3",
+        "9obm_1"
+      ],
+      "geom_beats_nw_at20": 6,
+      "geom_beats_nw_at1": 5,
+      "geom_beats_same_nw_at1": 5,
+      "deltas": {
+        "geom_avg_tm__same_nw_avg_tm": {
+          "delta": 0.10176714285714285,
+          "ci95": [
+            0.046035,
+            0.165095
+          ],
+          "pdb_clusters": 7,
+          "bootstrap": 10000
+        },
+        "geom_avg_rmsd__same_nw_avg_rmsd": {
+          "delta": -4.034678571428569,
+          "ci95": [
+            -7.844637142857143,
+            1.4821342857142898
+          ],
+          "pdb_clusters": 7,
+          "bootstrap": 10000
+        },
+        "geom_avg_lddt__same_nw_avg_lddt": {
+          "delta": 0.208515,
+          "ci95": [
+            0.08646142857142858,
+            0.33185714285714285
+          ],
+          "pdb_clusters": 7,
+          "bootstrap": 10000
+        },
+        "geom_rmsd__same_nw_rmsd": {
+          "delta": -5.4011999999999984,
+          "ci95": [
+            -9.524368928571429,
+            -0.5372857142857149
+          ],
+          "pdb_clusters": 7,
+          "bootstrap": 10000
+        },
+        "geom_best20__nw_best20": {
+          "delta": -1.5764000000000007,
+          "ci95": [
+            -6.671657142857143,
+            7.153044642857142
+          ],
+          "pdb_clusters": 7,
+          "bootstrap": 10000
+        },
+        "geom_nw_40__nw_best20": {
+          "delta": -4.9786857142857155,
+          "ci95": [
+            -6.671687500000002,
+            -3.0538428571428575
+          ],
+          "pdb_clusters": 7,
+          "bootstrap": 10000
+        },
+        "gate_rmsd__native_rmsd": {
+          "delta": 0.3440428571428572,
+          "ci95": [
+            0.0,
+            0.8452142857142858
+          ],
+          "pdb_clusters": 7,
+          "bootstrap": 10000
+        },
+        "hybrid_rmsd__nw_rmsd": {
+          "delta": 0.9636571428571428,
+          "ci95": [
+            -9.228985714285715,
+            13.550212499999983
+          ],
+          "pdb_clusters": 7,
+          "bootstrap": 10000
+        }
+      }
+    },
+    "high": {
+      "n": 32,
+      "means": {
+        "v961_rmsd": 15.1296875,
+        "native_rmsd": 17.468078124999998,
+        "best_rmsd": 16.5643875,
+        "native_tm": 0.30739062500000003,
+        "native_lddt": 0.5915874999999999,
+        "common_delta": -4.825612770964446,
+        "common_delta1": -5.3036914040802285,
+        "common_coverage": 0.5994156761040702,
+        "hybrid_rmsd": 20.586984375,
+        "hybrid_tm": 0.30719687500000004,
+        "hybrid_lddt": 0.45705937500000005,
+        "gate_rmsd": 15.62428125,
+        "gate_tm": 0.336021875,
+        "gate_lddt": 0.5482375,
+        "hybrid4": 13.088003125,
+        "diverse4_native": 12.569521875,
+        "geom_nw_40": 11.816893749999998,
+        "full60": 11.74971875,
+        "oracle_history_geom": 10.95294375,
+        "oracle_native_geom": 15.437046875,
+        "oracle_both_geom": 10.78145,
+        "geom_rmsd": 17.29794375,
+        "geom_tm": 0.261978125,
+        "geom_lddt": 0.450478125,
+        "geom_cov": 0.831923487743788,
+        "geom_avg_rmsd": 18.95302546875,
+        "geom_avg_tm": 0.22757,
+        "geom_avg_lddt": 0.41387390625,
+        "geom_avg_cov": 0.7999856512691756,
+        "geom_top4": 16.4557125,
+        "geom_best20": 15.6435,
+        "geom_max_tm": 0.312584375,
+        "same_nw_rmsd": 22.3500625,
+        "same_nw_tm": 0.184428125,
+        "same_nw_lddt": 0.3246125,
+        "same_nw_cov": 0.8599341460827333,
+        "same_nw_avg_rmsd": 23.216788906250002,
+        "same_nw_avg_tm": 0.16696203125,
+        "same_nw_avg_lddt": 0.29480296875,
+        "same_nw_avg_cov": 0.8388646278455769,
+        "same_nw_top4": 19.170546875,
+        "same_nw_best20": 16.364065625000002,
+        "same_nw_max_tm": 0.26156250000000003,
+        "nw_rmsd": 22.449062499999997,
+        "nw_tm": 0.27005,
+        "nw_lddt": 0.379865625,
+        "nw_cov": 0.8392565852752001,
+        "nw_avg_rmsd": 26.09632484375,
+        "nw_avg_tm": 0.17056000000000002,
+        "nw_avg_lddt": 0.29798,
+        "nw_avg_cov": 0.8225660447514744,
+        "nw_top4": 17.145371875000002,
+        "nw_best20": 14.4886125,
+        "nw_max_tm": 0.336278125
+      },
+      "totals": {
+        "novel_geom_hits": 5,
+        "novel_geom_templates": 145,
+        "new_geometry_hit": 3,
+        "novel_no_nw": 1,
+        "geom_any_hit": 7,
+        "nw_any_hit": 9,
+        "same_nw_any_hit": 4,
+        "register_geom_wins": 484,
+        "register_nw_wins": 152,
+        "register_tm_wins": 494
+      },
+      "novel_queries": {
+        "21cb_2": "6noa_1,5zal_3,9bci_1,7xw2_2,4m4o_2"
+      },
+      "novel_no_nw_ids": [
+        "21cb_2"
+      ],
+      "new_geometry_hit_ids": [
+        "9jgm_1",
+        "21cb_2",
+        "21cq_1"
+      ],
+      "geom_beats_nw_at20": 16,
+      "geom_beats_nw_at1": 22,
+      "geom_beats_same_nw_at1": 26,
+      "deltas": {
+        "geom_avg_tm__same_nw_avg_tm": {
+          "delta": 0.06060796875,
+          "ci95": [
+            0.036814403186274526,
+            0.08875885909090907
+          ],
+          "pdb_clusters": 28,
+          "bootstrap": 10000
+        },
+        "geom_avg_rmsd__same_nw_avg_rmsd": {
+          "delta": -4.263763437500001,
+          "ci95": [
+            -5.959292110337244,
+            -2.652118539919358
+          ],
+          "pdb_clusters": 28,
+          "bootstrap": 10000
+        },
+        "geom_avg_lddt__same_nw_avg_lddt": {
+          "delta": 0.1190709375,
+          "ci95": [
+            0.07457002954545454,
+            0.16693787580645159
+          ],
+          "pdb_clusters": 28,
+          "bootstrap": 10000
+        },
+        "geom_rmsd__same_nw_rmsd": {
+          "delta": -5.05211875,
+          "ci95": [
+            -7.624320967741936,
+            -2.7040027258687283
+          ],
+          "pdb_clusters": 28,
+          "bootstrap": 10000
+        },
+        "geom_best20__nw_best20": {
+          "delta": 1.1548875000000003,
+          "ci95": [
+            -2.0268956939338234,
+            4.677466271505374
+          ],
+          "pdb_clusters": 28,
+          "bootstrap": 10000
+        },
+        "geom_nw_40__nw_best20": {
+          "delta": -2.67171875,
+          "ci95": [
+            -4.348404322580644,
+            -1.3185589325396827
+          ],
+          "pdb_clusters": 28,
+          "bootstrap": 10000
+        },
+        "gate_rmsd__native_rmsd": {
+          "delta": -1.8437968749999998,
+          "ci95": [
+            -4.933126071428571,
+            0.6050754278074857
+          ],
+          "pdb_clusters": 28,
+          "bootstrap": 10000
+        },
+        "hybrid_rmsd__nw_rmsd": {
+          "delta": -1.862078125,
+          "ci95": [
+            -5.605522989583333,
+            1.9281424465240635
+          ],
+          "pdb_clusters": 28,
+          "bootstrap": 10000
+        }
+      }
+    },
+    "long": {
+      "n": 6,
+      "means": {
+        "v961_rmsd": 17.596666666666668,
+        "native_rmsd": 38.5565,
+        "best_rmsd": 36.167633333333335,
+        "native_tm": 0.2511666666666667,
+        "native_lddt": 0.45665,
+        "common_delta": -6.697104708503869,
+        "common_delta1": -7.557150965160246,
+        "common_coverage": 0.5455085004980571,
+        "hybrid_rmsd": 50.908950000000004,
+        "hybrid_tm": 0.4019166666666667,
+        "hybrid_lddt": 0.34673333333333334,
+        "gate_rmsd": 33.1795,
+        "gate_tm": 0.3766333333333334,
+        "gate_lddt": 0.5003,
+        "hybrid4": 26.4837,
+        "diverse4_native": 25.782383333333332,
+        "geom_nw_40": 25.224183333333333,
+        "full60": 24.9456,
+        "oracle_history_geom": 15.914433333333333,
+        "oracle_native_geom": 33.92046666666666,
+        "oracle_both_geom": 15.62345,
+        "geom_rmsd": 37.84361666666667,
+        "geom_tm": 0.23126666666666665,
+        "geom_lddt": 0.21471666666666667,
+        "geom_cov": 0.6621885356947895,
+        "geom_avg_rmsd": 45.07987333333333,
+        "geom_avg_tm": 0.16438083333333334,
+        "geom_avg_lddt": 0.1520975,
+        "geom_avg_cov": 0.6385305200476593,
+        "geom_top4": 37.01938333333333,
+        "geom_best20": 34.39790000000001,
+        "geom_max_tm": 0.24896666666666667,
+        "same_nw_rmsd": 42.843183333333336,
+        "same_nw_tm": 0.20964999999999998,
+        "same_nw_lddt": 0.20620000000000002,
+        "same_nw_cov": 0.8775992011579322,
+        "same_nw_avg_rmsd": 47.46057333333334,
+        "same_nw_avg_tm": 0.12553499999999998,
+        "same_nw_avg_lddt": 0.13845500000000002,
+        "same_nw_avg_cov": 0.873175414870174,
+        "same_nw_top4": 40.75253333333333,
+        "same_nw_best20": 30.662966666666666,
+        "same_nw_max_tm": 0.33515,
+        "nw_rmsd": 40.405300000000004,
+        "nw_tm": 0.4877,
+        "nw_lddt": 0.3775833333333333,
+        "nw_cov": 0.7845581808345935,
+        "nw_avg_rmsd": 56.99310916666667,
+        "nw_avg_tm": 0.13778500000000002,
+        "nw_avg_lddt": 0.14804083333333332,
+        "nw_avg_cov": 0.7796711485553653,
+        "nw_top4": 28.472199999999997,
+        "nw_best20": 27.272516666666665,
+        "nw_max_tm": 0.5074500000000001
+      },
+      "totals": {
+        "novel_geom_hits": 0,
+        "novel_geom_templates": 3,
+        "new_geometry_hit": 0,
+        "novel_no_nw": 0,
+        "geom_any_hit": 1,
+        "nw_any_hit": 3,
+        "same_nw_any_hit": 1,
+        "register_geom_wins": 100,
+        "register_nw_wins": 20,
+        "register_tm_wins": 112
+      },
+      "novel_queries": {},
+      "novel_no_nw_ids": [],
+      "new_geometry_hit_ids": [],
+      "geom_beats_nw_at20": 2,
+      "geom_beats_nw_at1": 2,
+      "geom_beats_same_nw_at1": 5,
+      "deltas": {
+        "geom_avg_tm__same_nw_avg_tm": {
+          "delta": 0.03884583333333332,
+          "ci95": [
+            0.01360083333333332,
+            0.06339416666666668
+          ],
+          "pdb_clusters": 6,
+          "bootstrap": 10000
+        },
+        "geom_avg_rmsd__same_nw_avg_rmsd": {
+          "delta": -2.380699999999998,
+          "ci95": [
+            -7.653636666666666,
+            3.9760325000000036
+          ],
+          "pdb_clusters": 6,
+          "bootstrap": 10000
+        },
+        "geom_avg_lddt__same_nw_avg_lddt": {
+          "delta": 0.013642499999999986,
+          "ci95": [
+            0.004673333333333325,
+            0.022611666666666645
+          ],
+          "pdb_clusters": 6,
+          "bootstrap": 10000
+        },
+        "geom_rmsd__same_nw_rmsd": {
+          "delta": -4.999566666666666,
+          "ci95": [
+            -9.848316666666664,
+            1.8429666666666666
+          ],
+          "pdb_clusters": 6,
+          "bootstrap": 10000
+        },
+        "geom_best20__nw_best20": {
+          "delta": 7.125383333333333,
+          "ci95": [
+            -2.0907833333333343,
+            16.595633333333335
+          ],
+          "pdb_clusters": 6,
+          "bootstrap": 10000
+        },
+        "geom_nw_40__nw_best20": {
+          "delta": -2.0483333333333333,
+          "ci95": [
+            -4.266966666666665,
+            0.0
+          ],
+          "pdb_clusters": 6,
+          "bootstrap": 10000
+        },
+        "gate_rmsd__native_rmsd": {
+          "delta": -5.377,
+          "ci95": [
+            -11.7417,
+            0.0
+          ],
+          "pdb_clusters": 6,
+          "bootstrap": 10000
+        },
+        "hybrid_rmsd__nw_rmsd": {
+          "delta": 10.503649999999999,
+          "ci95": [
+            -0.5494333333333342,
+            22.058366666666668
+          ],
+          "pdb_clusters": 6,
+          "bootstrap": 10000
+        }
+      }
+    },
+    "short": {
+      "n": 17,
+      "means": {
+        "v961_rmsd": 12.141764705882352,
+        "native_rmsd": 10.494635294117646,
+        "best_rmsd": 10.079641176470588,
+        "native_tm": 0.28082941176470594,
+        "native_lddt": 0.5949294117647059,
+        "common_delta": -4.017261139679587,
+        "common_delta1": -5.054836168162311,
+        "common_coverage": 0.6656767618237073,
+        "hybrid_rmsd": 13.034635294117647,
+        "hybrid_tm": 0.19277647058823527,
+        "hybrid_lddt": 0.41243529411764707,
+        "gate_rmsd": 10.080723529411765,
+        "gate_tm": 0.23735882352941176,
+        "gate_lddt": 0.4950705882352941,
+        "hybrid4": 8.369635294117646,
+        "diverse4_native": 7.259194117647059,
+        "geom_nw_40": 6.892147058823529,
+        "full60": 6.792952941176471,
+        "oracle_history_geom": 7.303029411764705,
+        "oracle_native_geom": 9.771088235294117,
+        "oracle_both_geom": 7.034205882352941,
+        "geom_rmsd": 12.018888235294115,
+        "geom_tm": 0.23967058823529416,
+        "geom_lddt": 0.5239000000000001,
+        "geom_cov": 0.8862617284119361,
+        "geom_avg_rmsd": 11.923684411764706,
+        "geom_avg_tm": 0.20622941176470588,
+        "geom_avg_lddt": 0.4769620588235294,
+        "geom_avg_cov": 0.8726756200440137,
+        "geom_top4": 10.498970588235293,
+        "geom_best20": 10.03991176470588,
+        "geom_max_tm": 0.2937470588235294,
+        "same_nw_rmsd": 15.726511764705883,
+        "same_nw_tm": 0.14934705882352942,
+        "same_nw_lddt": 0.34130588235294124,
+        "same_nw_cov": 0.8895667750169014,
+        "same_nw_avg_rmsd": 15.676409411764707,
+        "same_nw_avg_tm": 0.13940147058823527,
+        "same_nw_avg_lddt": 0.2976370588235294,
+        "same_nw_avg_cov": 0.8458021024283807,
+        "same_nw_top4": 13.257176470588234,
+        "same_nw_best20": 10.342400000000001,
+        "same_nw_max_tm": 0.2243647058823529,
+        "nw_rmsd": 14.412664705882355,
+        "nw_tm": 0.17596470588235294,
+        "nw_lddt": 0.3549294117647059,
+        "nw_cov": 0.846498667966213,
+        "nw_avg_rmsd": 18.940772941176473,
+        "nw_avg_tm": 0.1329191176470588,
+        "nw_avg_lddt": 0.2905291176470588,
+        "nw_avg_cov": 0.8216902978477199,
+        "nw_top4": 12.543658823529412,
+        "nw_best20": 9.465441176470586,
+        "nw_max_tm": 0.2478352941176471
+      },
+      "totals": {
+        "novel_geom_hits": 1,
+        "novel_geom_templates": 155,
+        "new_geometry_hit": 1,
+        "novel_no_nw": 1,
+        "geom_any_hit": 1,
+        "nw_any_hit": 1,
+        "same_nw_any_hit": 0,
+        "register_geom_wins": 266,
+        "register_nw_wins": 67,
+        "register_tm_wins": 266
+      },
+      "novel_queries": {
+        "9yck_3": "9d9o_2"
+      },
+      "novel_no_nw_ids": [
+        "9yck_3"
+      ],
+      "new_geometry_hit_ids": [
+        "9yck_3"
+      ],
+      "geom_beats_nw_at20": 11,
+      "geom_beats_nw_at1": 12,
+      "geom_beats_same_nw_at1": 13,
+      "deltas": {
+        "geom_avg_tm__same_nw_avg_tm": {
+          "delta": 0.06682794117647059,
+          "ci95": [
+            0.03935397185672516,
+            0.09835228079044118
+          ],
+          "pdb_clusters": 15,
+          "bootstrap": 10000
+        },
+        "geom_avg_rmsd__same_nw_avg_rmsd": {
+          "delta": -3.7527250000000008,
+          "ci95": [
+            -5.67644326510417,
+            -1.9442442565789482
+          ],
+          "pdb_clusters": 15,
+          "bootstrap": 10000
+        },
+        "geom_avg_lddt__same_nw_avg_lddt": {
+          "delta": 0.17932499999999996,
+          "ci95": [
+            0.11596237499999999,
+            0.25179346421568627
+          ],
+          "pdb_clusters": 15,
+          "bootstrap": 10000
+        },
+        "geom_rmsd__same_nw_rmsd": {
+          "delta": -3.707623529411765,
+          "ci95": [
+            -6.390027000000002,
+            -1.247520178018576
+          ],
+          "pdb_clusters": 15,
+          "bootstrap": 10000
+        },
+        "geom_best20__nw_best20": {
+          "delta": 0.5744705882352944,
+          "ci95": [
+            -3.347839760416666,
+            5.616127481617647
+          ],
+          "pdb_clusters": 15,
+          "bootstrap": 10000
+        },
+        "geom_nw_40__nw_best20": {
+          "delta": -2.5732941176470585,
+          "ci95": [
+            -3.9578010937499997,
+            -1.3760660416666672
+          ],
+          "pdb_clusters": 15,
+          "bootstrap": 10000
+        },
+        "gate_rmsd__native_rmsd": {
+          "delta": -0.4139117647058819,
+          "ci95": [
+            -4.798619181985294,
+            2.330379687499999
+          ],
+          "pdb_clusters": 15,
+          "bootstrap": 10000
+        },
+        "hybrid_rmsd__nw_rmsd": {
+          "delta": -1.3780294117647058,
+          "ci95": [
+            -6.165689843749999,
+            3.1435881066176456
+          ],
+          "pdb_clusters": 15,
+          "bootstrap": 10000
+        }
+      }
+    }
+  },
+  "cut2021": {
+    "all": {
+      "n": 39,
+      "means": {
+        "v961_rmsd": 15.939743589743586,
+        "native_rmsd": 17.205487179487175,
+        "best_rmsd": 16.278284615384617,
+        "native_tm": 0.31713589743589743,
+        "native_lddt": 0.594671794871795,
+        "common_delta": -5.595412756642685,
+        "common_delta1": -6.607270656261328,
+        "common_coverage": 0.6041484688430151,
+        "hybrid_rmsd": 20.260474358974356,
+        "hybrid_tm": 0.23742820512820514,
+        "hybrid_lddt": 0.3978589743589744,
+        "gate_rmsd": 15.877594871794871,
+        "gate_tm": 0.3115846153846154,
+        "gate_lddt": 0.5556333333333334,
+        "hybrid4": 16.01221794871795,
+        "diverse4_native": 14.889717948717948,
+        "geom_nw_40": 13.86396153846154,
+        "full60": 13.7383358974359,
+        "oracle_history_geom": 11.049215384615382,
+        "oracle_native_geom": 15.62808205128205,
+        "oracle_both_geom": 10.797633333333334,
+        "geom_rmsd": 17.86723076923077,
+        "geom_tm": 0.2602512820512821,
+        "geom_lddt": 0.43968717948717956,
+        "geom_cov": 0.8614570775594614,
+        "geom_avg_rmsd": 19.29182282051282,
+        "geom_avg_tm": 0.22764961538461534,
+        "geom_avg_lddt": 0.41187205128205123,
+        "geom_avg_cov": 0.7951620762741148,
+        "geom_top4": 16.531884615384616,
+        "geom_best20": 15.908348717948716,
+        "geom_max_tm": 0.30671282051282045,
+        "same_nw_rmsd": 23.787228205128205,
+        "same_nw_tm": 0.1829153846153846,
+        "same_nw_lddt": 0.3110179487179488,
+        "same_nw_cov": 0.8930627145304311,
+        "same_nw_avg_rmsd": 24.124521025641027,
+        "same_nw_avg_tm": 0.16247884615384614,
+        "same_nw_avg_lddt": 0.28200025641025644,
+        "same_nw_avg_cov": 0.8422904659545373,
+        "same_nw_top4": 20.152479487179484,
+        "same_nw_best20": 17.773353846153846,
+        "same_nw_max_tm": 0.24999487179487184,
+        "nw_rmsd": 22.664451282051278,
+        "nw_tm": 0.19734615384615384,
+        "nw_lddt": 0.30624615384615383,
+        "nw_cov": 0.8460835117086177,
+        "nw_avg_rmsd": 27.806095000000003,
+        "nw_avg_tm": 0.15472948717948717,
+        "nw_avg_lddt": 0.2717232051282051,
+        "nw_avg_cov": 0.8204698909542435,
+        "nw_top4": 20.03518205128205,
+        "nw_best20": 17.49956666666667,
+        "nw_max_tm": 0.24874102564102565
+      },
+      "totals": {
+        "novel_geom_hits": 4,
+        "novel_geom_templates": 190,
+        "new_geometry_hit": 5,
+        "novel_no_nw": 2,
+        "geom_any_hit": 8,
+        "nw_any_hit": 3,
+        "same_nw_any_hit": 3,
+        "register_geom_wins": 600,
+        "register_nw_wins": 174,
+        "register_tm_wins": 623
+      },
+      "novel_queries": {
+        "21cb_2": "6noa_1,5zal_3,4m4o_2",
+        "9obm_1": "5zal_3"
+      },
+      "novel_no_nw_ids": [
+        "21cb_2",
+        "9obm_1"
+      ],
+      "new_geometry_hit_ids": [
+        "9yck_3",
+        "9xzq_1",
+        "9jgm_1",
+        "21cb_2",
+        "9obm_1"
+      ],
+      "geom_beats_nw_at20": 27,
+      "geom_beats_nw_at1": 31,
+      "geom_beats_same_nw_at1": 30,
+      "deltas": {
+        "geom_avg_tm__same_nw_avg_tm": {
+          "delta": 0.06517076923076924,
+          "ci95": [
+            0.04430264374999998,
+            0.08863048938223936
+          ],
+          "pdb_clusters": 35,
+          "bootstrap": 10000
+        },
+        "geom_avg_rmsd__same_nw_avg_rmsd": {
+          "delta": -4.832698205128207,
+          "ci95": [
+            -6.313146745559212,
+            -3.434519704551899
+          ],
+          "pdb_clusters": 35,
+          "bootstrap": 10000
+        },
+        "geom_avg_lddt__same_nw_avg_lddt": {
+          "delta": 0.12987179487179487,
+          "ci95": [
+            0.0888657641447368,
+            0.17457588571428567
+          ],
+          "pdb_clusters": 35,
+          "bootstrap": 10000
+        },
+        "geom_rmsd__same_nw_rmsd": {
+          "delta": -5.919997435897437,
+          "ci95": [
+            -8.572002368421053,
+            -3.5063340806754235
+          ],
+          "pdb_clusters": 35,
+          "bootstrap": 10000
+        },
+        "geom_best20__nw_best20": {
+          "delta": -1.5912179487179492,
+          "ci95": [
+            -4.056787794669671,
+            1.0856907692307678
+          ],
+          "pdb_clusters": 35,
+          "bootstrap": 10000
+        },
+        "geom_nw_40__nw_best20": {
+          "delta": -3.6356051282051283,
+          "ci95": [
+            -5.154113591430499,
+            -2.3094088125
+          ],
+          "pdb_clusters": 35,
+          "bootstrap": 10000
+        },
+        "gate_rmsd__native_rmsd": {
+          "delta": -1.3278923076923077,
+          "ci95": [
+            -3.5045140349965354,
+            0.25164018412162154
+          ],
+          "pdb_clusters": 35,
+          "bootstrap": 10000
+        },
+        "hybrid_rmsd__nw_rmsd": {
+          "delta": -2.403976923076923,
+          "ci95": [
+            -4.781976293859649,
+            -0.1486537314189193
+          ],
+          "pdb_clusters": 35,
+          "bootstrap": 10000
+        }
+      }
+    },
+    "low": {
+      "n": 7,
+      "means": {
+        "v961_rmsd": 19.642857142857142,
+        "native_rmsd": 16.00507142857143,
+        "best_rmsd": 14.970385714285714,
+        "native_tm": 0.3616857142857143,
+        "native_lddt": 0.6087714285714286,
+        "common_delta": -8.643329957315773,
+        "common_delta1": -9.672409015035923,
+        "common_coverage": 0.6389686754730206,
+        "hybrid_rmsd": 23.074028571428574,
+        "hybrid_tm": 0.2536,
+        "hybrid_lddt": 0.43294285714285713,
+        "gate_rmsd": 16.09852857142857,
+        "gate_tm": 0.33761428571428576,
+        "gate_lddt": 0.6015571428571428,
+        "hybrid4": 16.4691,
+        "diverse4_native": 14.782528571428571,
+        "geom_nw_40": 14.775757142857143,
+        "full60": 14.775757142857143,
+        "oracle_history_geom": 11.146471428571427,
+        "oracle_native_geom": 14.4523,
+        "oracle_both_geom": 10.823014285714285,
+        "geom_rmsd": 17.678157142857142,
+        "geom_tm": 0.3024428571428571,
+        "geom_lddt": 0.46168571428571425,
+        "geom_cov": 0.8574567557432842,
+        "geom_avg_rmsd": 20.053492857142857,
+        "geom_avg_tm": 0.2595007142857143,
+        "geom_avg_lddt": 0.4413664285714286,
+        "geom_avg_cov": 0.794566810559039,
+        "geom_top4": 15.40707142857143,
+        "geom_best20": 14.775757142857143,
+        "geom_max_tm": 0.33802857142857146,
+        "same_nw_rmsd": 26.013385714285715,
+        "same_nw_tm": 0.18702857142857146,
+        "same_nw_lddt": 0.28512857142857145,
+        "same_nw_cov": 0.9125274563892587,
+        "same_nw_avg_rmsd": 26.387028571428573,
+        "same_nw_avg_tm": 0.15159214285714287,
+        "same_nw_avg_lddt": 0.23347285714285712,
+        "same_nw_avg_cov": 0.8472194032410844,
+        "same_nw_top4": 23.75374285714286,
+        "same_nw_best20": 20.117728571428568,
+        "same_nw_max_tm": 0.24570000000000003,
+        "nw_rmsd": 24.585485714285713,
+        "nw_tm": 0.17935714285714285,
+        "nw_lddt": 0.2954428571428572,
+        "nw_cov": 0.8388321074381919,
+        "nw_avg_rmsd": 33.19005,
+        "nw_avg_tm": 0.12949785714285714,
+        "nw_avg_lddt": 0.20475428571428572,
+        "nw_avg_cov": 0.7997394502912077,
+        "nw_top4": 23.565,
+        "nw_best20": 20.346185714285717,
+        "nw_max_tm": 0.24055714285714283
+      },
+      "totals": {
+        "novel_geom_hits": 1,
+        "novel_geom_templates": 39,
+        "new_geometry_hit": 2,
+        "novel_no_nw": 1,
+        "geom_any_hit": 2,
+        "nw_any_hit": 0,
+        "same_nw_any_hit": 0,
+        "register_geom_wins": 122,
+        "register_nw_wins": 15,
+        "register_tm_wins": 128
+      },
+      "novel_queries": {
+        "9obm_1": "5zal_3"
+      },
+      "novel_no_nw_ids": [
+        "9obm_1"
+      ],
+      "new_geometry_hit_ids": [
+        "9yck_3",
+        "9obm_1"
+      ],
+      "geom_beats_nw_at20": 7,
+      "geom_beats_nw_at1": 6,
+      "geom_beats_same_nw_at1": 5,
+      "deltas": {
+        "geom_avg_tm__same_nw_avg_tm": {
+          "delta": 0.10790857142857142,
+          "ci95": [
+            0.06040941071428571,
+            0.16315571428571424
+          ],
+          "pdb_clusters": 7,
+          "bootstrap": 10000
+        },
+        "geom_avg_rmsd__same_nw_avg_rmsd": {
+          "delta": -6.3335357142857145,
+          "ci95": [
+            -9.261004999999997,
+            -3.5348600000000014
+          ],
+          "pdb_clusters": 7,
+          "bootstrap": 10000
+        },
+        "geom_avg_lddt__same_nw_avg_lddt": {
+          "delta": 0.20789357142857143,
+          "ci95": [
+            0.09378412500000004,
+            0.3235371428571429
+          ],
+          "pdb_clusters": 7,
+          "bootstrap": 10000
+        },
+        "geom_rmsd__same_nw_rmsd": {
+          "delta": -8.335228571428571,
+          "ci95": [
+            -14.373428928571428,
+            -1.8299571428571433
+          ],
+          "pdb_clusters": 7,
+          "bootstrap": 10000
+        },
+        "geom_best20__nw_best20": {
+          "delta": -5.570428571428573,
+          "ci95": [
+            -7.5842857142857145,
+            -3.6770857142857154
+          ],
+          "pdb_clusters": 7,
+          "bootstrap": 10000
+        },
+        "geom_nw_40__nw_best20": {
+          "delta": -5.570428571428573,
+          "ci95": [
+            -7.5842857142857145,
+            -3.6770857142857154
+          ],
+          "pdb_clusters": 7,
+          "bootstrap": 10000
+        },
+        "gate_rmsd__native_rmsd": {
+          "delta": 0.09345714285714288,
+          "ci95": [
+            0.0,
+            0.2803714285714286
+          ],
+          "pdb_clusters": 7,
+          "bootstrap": 10000
+        },
+        "hybrid_rmsd__nw_rmsd": {
+          "delta": -1.5114571428571426,
+          "ci95": [
+            -5.926514285714286,
+            3.126128571428572
+          ],
+          "pdb_clusters": 7,
+          "bootstrap": 10000
+        }
+      }
+    },
+    "high": {
+      "n": 32,
+      "means": {
+        "v961_rmsd": 15.1296875,
+        "native_rmsd": 17.468078124999998,
+        "best_rmsd": 16.5643875,
+        "native_tm": 0.30739062500000003,
+        "native_lddt": 0.5915874999999999,
+        "common_delta": -4.928680868995448,
+        "common_delta1": -5.936771640279384,
+        "common_coverage": 0.5965315486427013,
+        "hybrid_rmsd": 19.645009375,
+        "hybrid_tm": 0.233890625,
+        "hybrid_lddt": 0.390184375,
+        "gate_rmsd": 15.829265625,
+        "gate_tm": 0.30589062499999997,
+        "gate_lddt": 0.5455874999999999,
+        "hybrid4": 15.912275,
+        "diverse4_native": 14.913165625000001,
+        "geom_nw_40": 13.66450625,
+        "full60": 13.511400000000002,
+        "oracle_history_geom": 11.027940625,
+        "oracle_native_geom": 15.885284375,
+        "oracle_both_geom": 10.792081249999999,
+        "geom_rmsd": 17.908590625000002,
+        "geom_tm": 0.251021875,
+        "geom_lddt": 0.434875,
+        "geom_cov": 0.8623321479567501,
+        "geom_avg_rmsd": 19.1252075,
+        "geom_avg_tm": 0.22068218750000002,
+        "geom_avg_lddt": 0.40542015625,
+        "geom_avg_cov": 0.7952922906492877,
+        "geom_top4": 16.7779375,
+        "geom_best20": 16.156103125,
+        "geom_max_tm": 0.29986250000000003,
+        "same_nw_rmsd": 23.30025625,
+        "same_nw_tm": 0.18201562500000001,
+        "same_nw_lddt": 0.31668124999999997,
+        "same_nw_cov": 0.8888048022488125,
+        "same_nw_avg_rmsd": 23.629597500000003,
+        "same_nw_avg_tm": 0.1648603125,
+        "same_nw_avg_lddt": 0.29261562500000005,
+        "same_nw_avg_cov": 0.8412122609231049,
+        "same_nw_top4": 19.364703125,
+        "same_nw_best20": 17.260521875000002,
+        "same_nw_max_tm": 0.250934375,
+        "nw_rmsd": 22.244225,
+        "nw_tm": 0.20128125,
+        "nw_lddt": 0.308609375,
+        "nw_cov": 0.8476697563927733,
+        "nw_avg_rmsd": 26.62835484375,
+        "nw_avg_tm": 0.16024890625,
+        "nw_avg_lddt": 0.28637265625,
+        "nw_avg_cov": 0.8250046748492825,
+        "nw_top4": 19.263034375,
+        "nw_best20": 16.87686875,
+        "nw_max_tm": 0.25053125
+      },
+      "totals": {
+        "novel_geom_hits": 3,
+        "novel_geom_templates": 151,
+        "new_geometry_hit": 3,
+        "novel_no_nw": 1,
+        "geom_any_hit": 6,
+        "nw_any_hit": 3,
+        "same_nw_any_hit": 3,
+        "register_geom_wins": 478,
+        "register_nw_wins": 159,
+        "register_tm_wins": 495
+      },
+      "novel_queries": {
+        "21cb_2": "6noa_1,5zal_3,4m4o_2"
+      },
+      "novel_no_nw_ids": [
+        "21cb_2"
+      ],
+      "new_geometry_hit_ids": [
+        "9xzq_1",
+        "9jgm_1",
+        "21cb_2"
+      ],
+      "geom_beats_nw_at20": 20,
+      "geom_beats_nw_at1": 25,
+      "geom_beats_same_nw_at1": 25,
+      "deltas": {
+        "geom_avg_tm__same_nw_avg_tm": {
+          "delta": 0.05582187499999999,
+          "ci95": [
+            0.034738122373949576,
+            0.08040845080645162
+          ],
+          "pdb_clusters": 28,
+          "bootstrap": 10000
+        },
+        "geom_avg_rmsd__same_nw_avg_rmsd": {
+          "delta": -4.504390000000001,
+          "ci95": [
+            -6.142358654338155,
+            -2.9483205001082258
+          ],
+          "pdb_clusters": 28,
+          "bootstrap": 10000
+        },
+        "geom_avg_lddt__same_nw_avg_lddt": {
+          "delta": 0.11280453124999999,
+          "ci95": [
+            0.07167112226890754,
+            0.15742879166666662
+          ],
+          "pdb_clusters": 28,
+          "bootstrap": 10000
+        },
+        "geom_rmsd__same_nw_rmsd": {
+          "delta": -5.391665625000002,
+          "ci95": [
+            -8.235549089439655,
+            -2.865218851351352
+          ],
+          "pdb_clusters": 28,
+          "bootstrap": 10000
+        },
+        "geom_best20__nw_best20": {
+          "delta": -0.7207656250000005,
+          "ci95": [
+            -3.593687983870968,
+            2.3880264702380947
+          ],
+          "pdb_clusters": 28,
+          "bootstrap": 10000
+        },
+        "geom_nw_40__nw_best20": {
+          "delta": -3.2123625000000007,
+          "ci95": [
+            -4.998059808238637,
+            -1.732551523617511
+          ],
+          "pdb_clusters": 28,
+          "bootstrap": 10000
+        },
+        "gate_rmsd__native_rmsd": {
+          "delta": -1.6388124999999998,
+          "ci95": [
+            -4.253269894153226,
+            0.2579432142857134
+          ],
+          "pdb_clusters": 28,
+          "bootstrap": 10000
+        },
+        "hybrid_rmsd__nw_rmsd": {
+          "delta": -2.5992156250000007,
+          "ci95": [
+            -5.308617177419355,
+            -0.10134302398990128
+          ],
+          "pdb_clusters": 28,
+          "bootstrap": 10000
+        }
+      }
+    },
+    "long": {
+      "n": 6,
+      "means": {
+        "v961_rmsd": 17.596666666666668,
+        "native_rmsd": 38.5565,
+        "best_rmsd": 36.167633333333335,
+        "native_tm": 0.2511666666666667,
+        "native_lddt": 0.45665,
+        "common_delta": -9.725802199040643,
+        "common_delta1": -8.38676502456015,
+        "common_coverage": 0.571127288693492,
+        "hybrid_rmsd": 47.72505,
+        "hybrid_tm": 0.19563333333333333,
+        "hybrid_lddt": 0.20320000000000002,
+        "gate_rmsd": 36.36185,
+        "gate_tm": 0.29316666666666663,
+        "gate_lddt": 0.4608666666666667,
+        "hybrid4": 38.318783333333336,
+        "diverse4_native": 34.93555,
+        "geom_nw_40": 33.98356666666667,
+        "full60": 33.98356666666667,
+        "oracle_history_geom": 15.852466666666666,
+        "oracle_native_geom": 35.24765,
+        "oracle_both_geom": 15.62345,
+        "geom_rmsd": 39.000683333333335,
+        "geom_tm": 0.20476666666666668,
+        "geom_lddt": 0.18878333333333333,
+        "geom_cov": 0.7342579560498553,
+        "geom_avg_rmsd": 44.17714833333333,
+        "geom_avg_tm": 0.15800000000000003,
+        "geom_avg_lddt": 0.14523833333333333,
+        "geom_avg_cov": 0.6587082495089726,
+        "geom_top4": 36.544066666666666,
+        "geom_best20": 35.66311666666667,
+        "geom_max_tm": 0.22760000000000002,
+        "same_nw_rmsd": 47.381116666666664,
+        "same_nw_tm": 0.19446666666666665,
+        "same_nw_lddt": 0.20130000000000003,
+        "same_nw_cov": 0.9503030797456851,
+        "same_nw_avg_rmsd": 50.49330083333334,
+        "same_nw_avg_tm": 0.10762333333333335,
+        "same_nw_avg_lddt": 0.12928166666666666,
+        "same_nw_avg_cov": 0.9043703855687455,
+        "same_nw_top4": 43.0334,
+        "same_nw_best20": 41.08071666666667,
+        "same_nw_max_tm": 0.22433333333333336,
+        "nw_rmsd": 43.042300000000004,
+        "nw_tm": 0.21813333333333332,
+        "nw_lddt": 0.20989999999999998,
+        "nw_cov": 0.8143447427986007,
+        "nw_avg_rmsd": 59.24726833333333,
+        "nw_avg_tm": 0.112055,
+        "nw_avg_lddt": 0.1321975,
+        "nw_avg_cov": 0.7873213081586746,
+        "nw_top4": 41.80146666666666,
+        "nw_best20": 38.47703333333333,
+        "nw_max_tm": 0.227
+      },
+      "totals": {
+        "novel_geom_hits": 0,
+        "novel_geom_templates": 3,
+        "new_geometry_hit": 0,
+        "novel_no_nw": 0,
+        "geom_any_hit": 1,
+        "nw_any_hit": 1,
+        "same_nw_any_hit": 1,
+        "register_geom_wins": 105,
+        "register_nw_wins": 15,
+        "register_tm_wins": 114
+      },
+      "novel_queries": {},
+      "novel_no_nw_ids": [],
+      "new_geometry_hit_ids": [],
+      "geom_beats_nw_at20": 5,
+      "geom_beats_nw_at1": 5,
+      "geom_beats_same_nw_at1": 5,
+      "deltas": {
+        "geom_avg_tm__same_nw_avg_tm": {
+          "delta": 0.05037666666666666,
+          "ci95": [
+            0.03362916666666667,
+            0.06971241666666662
+          ],
+          "pdb_clusters": 6,
+          "bootstrap": 10000
+        },
+        "geom_avg_rmsd__same_nw_avg_rmsd": {
+          "delta": -6.316152500000006,
+          "ci95": [
+            -9.209018333333345,
+            -3.3588741666666686
+          ],
+          "pdb_clusters": 6,
+          "bootstrap": 10000
+        },
+        "geom_avg_lddt__same_nw_avg_lddt": {
+          "delta": 0.01595666666666665,
+          "ci95": [
+            0.01242249999999997,
+            0.019303333333333318
+          ],
+          "pdb_clusters": 6,
+          "bootstrap": 10000
+        },
+        "geom_rmsd__same_nw_rmsd": {
+          "delta": -8.380433333333333,
+          "ci95": [
+            -15.528416666666667,
+            0.13913333333333355
+          ],
+          "pdb_clusters": 6,
+          "bootstrap": 10000
+        },
+        "geom_best20__nw_best20": {
+          "delta": -2.813916666666668,
+          "ci95": [
+            -7.356066666666668,
+            2.8911166666666634
+          ],
+          "pdb_clusters": 6,
+          "bootstrap": 10000
+        },
+        "geom_nw_40__nw_best20": {
+          "delta": -4.493466666666667,
+          "ci95": [
+            -7.414783333333333,
+            -1.6307141666666694
+          ],
+          "pdb_clusters": 6,
+          "bootstrap": 10000
+        },
+        "gate_rmsd__native_rmsd": {
+          "delta": -2.1946499999999998,
+          "ci95": [
+            -6.583949999999999,
+            0.0
+          ],
+          "pdb_clusters": 6,
+          "bootstrap": 10000
+        },
+        "hybrid_rmsd__nw_rmsd": {
+          "delta": 4.68275,
+          "ci95": [
+            0.7366333333333337,
+            9.101433333333334
+          ],
+          "pdb_clusters": 6,
+          "bootstrap": 10000
+        }
+      }
+    },
+    "short": {
+      "n": 17,
+      "means": {
+        "v961_rmsd": 12.141764705882352,
+        "native_rmsd": 10.494635294117646,
+        "best_rmsd": 10.079641176470588,
+        "native_tm": 0.28082941176470594,
+        "native_lddt": 0.5949294117647059,
+        "common_delta": -3.9240900697459966,
+        "common_delta1": -5.122835901668665,
+        "common_coverage": 0.6525091328654737,
+        "hybrid_rmsd": 12.150805882352943,
+        "hybrid_tm": 0.19189411764705883,
+        "hybrid_lddt": 0.40089411764705885,
+        "gate_rmsd": 9.329564705882353,
+        "gate_tm": 0.2644823529411765,
+        "gate_lddt": 0.5506529411764706,
+        "hybrid4": 9.350523529411765,
+        "diverse4_native": 8.389029411764705,
+        "geom_nw_40": 7.2778,
+        "full60": 7.1047705882352945,
+        "oracle_history_geom": 7.425458823529412,
+        "oracle_native_geom": 9.79515294117647,
+        "oracle_both_geom": 7.058270588235295,
+        "geom_rmsd": 11.897211764705881,
+        "geom_tm": 0.22970000000000002,
+        "geom_lddt": 0.49760588235294123,
+        "geom_cov": 0.9074861756376349,
+        "geom_avg_rmsd": 12.141513823529413,
+        "geom_avg_tm": 0.2018888235294118,
+        "geom_avg_lddt": 0.47007029411764706,
+        "geom_avg_cov": 0.8602443009343914,
+        "geom_top4": 10.591311764705882,
+        "geom_best20": 10.162341176470589,
+        "geom_max_tm": 0.2860470588235295,
+        "same_nw_rmsd": 15.828829411764707,
+        "same_nw_tm": 0.14574705882352945,
+        "same_nw_lddt": 0.3240529411764706,
+        "same_nw_cov": 0.9032296869902013,
+        "same_nw_avg_rmsd": 15.67864794117647,
+        "same_nw_avg_tm": 0.13740558823529414,
+        "same_nw_avg_lddt": 0.29297882352941174,
+        "same_nw_avg_cov": 0.840376406773027,
+        "same_nw_top4": 13.355564705882355,
+        "same_nw_best20": 10.39860588235294,
+        "same_nw_max_tm": 0.22525882352941173,
+        "nw_rmsd": 14.644799999999998,
+        "nw_tm": 0.16860588235294116,
+        "nw_lddt": 0.3220941176470588,
+        "nw_cov": 0.8306123803407948,
+        "nw_avg_rmsd": 18.734945,
+        "nw_avg_tm": 0.12470911764705883,
+        "nw_avg_lddt": 0.2795882352941177,
+        "nw_avg_cov": 0.8206898319184193,
+        "nw_top4": 11.575623529411766,
+        "nw_best20": 9.571088235294116,
+        "nw_max_tm": 0.23065882352941178
+      },
+      "totals": {
+        "novel_geom_hits": 0,
+        "novel_geom_templates": 147,
+        "new_geometry_hit": 1,
+        "novel_no_nw": 0,
+        "geom_any_hit": 1,
+        "nw_any_hit": 0,
+        "same_nw_any_hit": 0,
+        "register_geom_wins": 263,
+        "register_nw_wins": 71,
+        "register_tm_wins": 270
+      },
+      "novel_queries": {},
+      "novel_no_nw_ids": [],
+      "new_geometry_hit_ids": [
+        "9yck_3"
+      ],
+      "geom_beats_nw_at20": 11,
+      "geom_beats_nw_at1": 13,
+      "geom_beats_same_nw_at1": 13,
+      "deltas": {
+        "geom_avg_tm__same_nw_avg_tm": {
+          "delta": 0.06448323529411765,
+          "ci95": [
+            0.038916740789473686,
+            0.09431313694852936
+          ],
+          "pdb_clusters": 15,
+          "bootstrap": 10000
+        },
+        "geom_avg_rmsd__same_nw_avg_rmsd": {
+          "delta": -3.537134117647059,
+          "ci95": [
+            -5.3096978359374996,
+            -1.885149065789474
+          ],
+          "pdb_clusters": 15,
+          "bootstrap": 10000
+        },
+        "geom_avg_lddt__same_nw_avg_lddt": {
+          "delta": 0.17709147058823535,
+          "ci95": [
+            0.11783032638888889,
+            0.24674915625000005
+          ],
+          "pdb_clusters": 15,
+          "bootstrap": 10000
+        },
+        "geom_rmsd__same_nw_rmsd": {
+          "delta": -3.931617647058823,
+          "ci95": [
+            -6.584572499999999,
+            -1.4532567260061924
+          ],
+          "pdb_clusters": 15,
+          "bootstrap": 10000
+        },
+        "geom_best20__nw_best20": {
+          "delta": 0.5912529411764704,
+          "ci95": [
+            -2.95312078125,
+            5.159221088235294
+          ],
+          "pdb_clusters": 15,
+          "bootstrap": 10000
+        },
+        "geom_nw_40__nw_best20": {
+          "delta": -2.2932882352941175,
+          "ci95": [
+            -3.61026775,
+            -1.1833616640866877
+          ],
+          "pdb_clusters": 15,
+          "bootstrap": 10000
+        },
+        "gate_rmsd__native_rmsd": {
+          "delta": -1.1650705882352939,
+          "ci95": [
+            -5.367812499999999,
+            1.1605066666666668
+          ],
+          "pdb_clusters": 15,
+          "bootstrap": 10000
+        },
+        "hybrid_rmsd__nw_rmsd": {
+          "delta": -2.493994117647059,
+          "ci95": [
+            -5.329684656250001,
+            -0.14040974999999997
+          ],
+          "pdb_clusters": 15,
+          "bootstrap": 10000
+        }
+      }
+    }
+  }
+}

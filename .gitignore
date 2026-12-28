@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Compiled binaries & shared libraries
+*.so
+*.o
+*.a
+*.out
+
+# Large binary caches, weights & raw structures
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.pkl
+*.joblib
+*.cif
+*.cif.gz
+*.pdb
+*.pdb.gz
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Temp & runtime scratch
+tmp/
+runs/
+TIMING_LOCK
+
+# Secrets & local env
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*token*
+kaggle.json
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/

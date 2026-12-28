@@ -1,0 +1,150 @@
+{
+  "audited_utc": "2026-12-28T13:16:12.955748+00:00",
+  "overall_verdict": "PHASE1_CERTIFIED_PASS",
+  "sha256_verified": {
+    "audit_frozen_inputs": "8/8 PASS",
+    "discussion_signoff": "8/8 PASS",
+    "grand_total": "1041/1041 PASS",
+    "track1_sha256sums": "995/995 PASS",
+    "track2_sha256sums": "30/30 PASS"
+  },
+  "staggered_timing_audit": {
+    "all_disjoint_overlaps": 0,
+    "n_lock_windows": 11,
+    "status": "PASS",
+    "windows": [
+      {
+        "end": "2026-12-28T12:15:49.035521+00:00",
+        "sec": 154.656,
+        "stage": "Op-A-w1",
+        "start": "2026-12-28T12:13:14.379285+00:00",
+        "track": "T1"
+      },
+      {
+        "end": "2026-12-28T12:17:12.525336+00:00",
+        "sec": 83.488,
+        "stage": "Op-B-w1",
+        "start": "2026-12-28T12:15:49.037730+00:00",
+        "track": "T1"
+      },
+      {
+        "end": "2026-12-28T12:18:06.861389+00:00",
+        "sec": 54.335,
+        "stage": "Op-A-w4",
+        "start": "2026-12-28T12:17:12.526761+00:00",
+        "track": "T1"
+      },
+      {
+        "end": "2026-12-28T12:23:00.124039+00:00",
+        "sec": 265.794,
+        "stage": "cuda_formal",
+        "start": "2026-12-28T12:18:34.330084+00:00",
+        "track": "T2"
+      },
+      {
+        "end": "2026-12-28T12:23:35.624199+00:00",
+        "sec": 35.402,
+        "stage": "Op-B-w4",
+        "start": "2026-12-28T12:23:00.222463+00:00",
+        "track": "T1"
+      },
+      {
+        "end": "2026-12-28T12:29:31.488057+00:00",
+        "sec": 355.863,
+        "stage": "query-AB-w4",
+        "start": "2026-12-28T12:23:35.625478+00:00",
+        "track": "T1"
+      },
+      {
+        "end": "2026-12-28T12:29:47.775511+00:00",
+        "sec": 16.184,
+        "stage": "avx512_formal",
+        "start": "2026-12-28T12:29:31.592010+00:00",
+        "track": "T2"
+      },
+      {
+        "end": "2026-12-28T12:31:04.429115+00:00",
+        "sec": 76.633,
+        "stage": "Op-A+B-w4-shared-build",
+        "start": "2026-12-28T12:29:47.796044+00:00",
+        "track": "T1"
+      },
+      {
+        "end": "2026-12-28T12:34:45.397437+00:00",
+        "sec": 220.967,
+        "stage": "query-SC-w4",
+        "start": "2026-12-28T12:31:04.430475+00:00",
+        "track": "T1"
+      },
+      {
+        "end": "2026-12-28T12:58:34.184861+00:00",
+        "sec": 1428.32,
+        "stage": "query-AB-w1",
+        "start": "2026-12-28T12:34:45.864726+00:00",
+        "track": "T1"
+      },
+      {
+        "end": "2026-12-28T13:12:08.075381+00:00",
+        "sec": 813.376,
+        "stage": "query-SC-w1",
+        "start": "2026-12-28T12:58:34.699153+00:00",
+        "track": "T1"
+      }
+    ]
+  },
+  "track1_independent_recheck": {
+    "1w_A_vs_B": {
+      "elements": 9754681,
+      "json_byte_diffs": 0,
+      "json_files": 60,
+      "npz_bitwise_diffs": 0,
+      "npz_files": 120
+    },
+    "1w_S_vs_C": {
+      "elements": 540380,
+      "json_byte_diffs": 0,
+      "json_files": 0,
+      "npz_bitwise_diffs": 0,
+      "npz_files": 60
+    },
+    "1w_vs_4w_A": {
+      "elements": 9754681,
+      "json_byte_diffs": 0,
+      "json_files": 60,
+      "npz_bitwise_diffs": 0,
+      "npz_files": 120
+    },
+    "1w_vs_4w_C": {
+      "elements": 540380,
+      "json_byte_diffs": 0,
+      "json_files": 0,
+      "npz_bitwise_diffs": 0,
+      "npz_files": 60
+    },
+    "4w_A_vs_B": {
+      "elements": 9754681,
+      "json_byte_diffs": 0,
+      "json_files": 60,
+      "npz_bitwise_diffs": 0,
+      "npz_files": 120
+    },
+    "4w_S_vs_C": {
+      "elements": 540380,
+      "json_byte_diffs": 0,
+      "json_files": 0,
+      "npz_bitwise_diffs": 0,
+      "npz_files": 60
+    }
+  },
+  "track2_independent_recheck": {
+    "mode0_int32_path_diff": 0,
+    "mode0_strided_pairs": 1039,
+    "mode0_uint32_score_diff": 0,
+    "mode0_uint32_trace_score_diff": 0,
+    "mode2_int32_path_diff": 0,
+    "mode2_strided_pairs": 500,
+    "mode2_uint32_score_diff": 0,
+    "mode2_uint32_trace_score_diff": 0,
+    "status": "PASS"
+  }
+}

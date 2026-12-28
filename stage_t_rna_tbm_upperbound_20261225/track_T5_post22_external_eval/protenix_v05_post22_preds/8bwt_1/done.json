@@ -1,0 +1,69 @@
+{
+  "id": "8bwt_1",
+  "L": 26,
+  "N_msa": 1,
+  "seed": 20261225,
+  "n_atom": 547,
+  "ranking_j": 4,
+  "plddt_j": 2,
+  "conf": [
+    {
+      "i": 0,
+      "plddt": 79.36243438720703,
+      "ptm": 0.36758658289909363,
+      "ranking_score": 0.0735173150897026,
+      "gpde": 0.5351167917251587,
+      "residue_mean": 79.36048442532834
+    },
+    {
+      "i": 1,
+      "plddt": 79.27281951904297,
+      "ptm": 0.369186133146286,
+      "ranking_score": 0.07383722811937332,
+      "gpde": 0.5299686789512634,
+      "residue_mean": 79.2621338263222
+    },
+    {
+      "i": 2,
+      "plddt": 79.84778594970703,
+      "ptm": 0.36992451548576355,
+      "ranking_score": 0.07398490607738495,
+      "gpde": 0.5204140543937683,
+      "residue_mean": 79.84983659951874
+    },
+    {
+      "i": 3,
+      "plddt": 79.73397064208984,
+      "ptm": 0.36925840377807617,
+      "ranking_score": 0.07385168224573135,
+      "gpde": 0.5238192081451416,
+      "residue_mean": 79.73303273201859
+    },
+    {
+      "i": 4,
+      "plddt": 79.62166595458984,
+      "ptm": 0.37077781558036804,
+      "ranking_score": 0.07415556162595749,
+      "gpde": 0.5170373320579529,
+      "residue_mean": 79.61200417752227
+    }
+  ],
+  "seq_sha256": "d15d5f26d1ba7ab848808a6bc49428212a2b485e529f545360de2d5a133420de",
+  "chunk": null,
+  "chunk_size": null,
+  "capture_utc": "2026-12-25T00:20:05.525155+00:00",
+  "wall_gpu_s": 9.618894215673208,
+  "max_allocated_mib": 1678.30322265625,
+  "max_reserved_mib": 1722.0,
+  "wall_all_s": 9.855253469198942,
+  "completed": "2026-12-25T00:20:13.911248+00:00",
+  "hashes": {
+    "protenix_v05_post22_preds/8bwt_1/coords.npz": "c724bf957274cb4caf4a713f39c8aed0dbe6d9054cdb96015e29ced943d46cbb",
+    "protenix_v05_post22_preds/8bwt_1/distogram.npz": "96a7025e2e4122c61f44713b4a2a3fbe11c2605dbaa43a54d544736a79e2440c",
+    "protenix_v05_post22_preds/8bwt_1/sample_0.cif": "4417fa1b8e562523703ec0fc84cc19fc8940f858ae8592e71c42053d7725f03f",
+    "protenix_v05_post22_preds/8bwt_1/sample_1.cif": "18e628db20f50fe301c6e6ef0c7e127b32c8ee28c2fbda4c06e48585ec0db7c4",
+    "protenix_v05_post22_preds/8bwt_1/sample_2.cif": "6759d63e27cd3e235e2650c982fad6f03d9a029c8b1e50b910ab95804873d003",
+    "protenix_v05_post22_preds/8bwt_1/sample_3.cif": "fa23db641bdd08a39b26659f0d9ed88add197e3c6c516631f88deea7566e66ff",
+    "protenix_v05_post22_preds/8bwt_1/sample_4.cif": "48739db7a8dda68bb67571d1f146a49173720fe838e966b5d6cc4d217f70cc46"
+  }
+}
