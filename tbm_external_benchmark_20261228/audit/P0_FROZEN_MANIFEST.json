@@ -1,0 +1,93 @@
+{
+  "created_utc": "2026-12-28T18:42:59.367456+00:00",
+  "pinned_files": {
+    "blind_queries_fa": {
+      "bytes": 3741,
+      "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_benchmark_20261228/audit/frozen_inputs/post22_47_blind_queries.fa",
+      "sha256": "a89670036830e11b994e02f70c168b43616460f58da0690068c5d709ae5266d5"
+    },
+    "blind_queries_json": {
+      "bytes": 13426,
+      "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_benchmark_20261228/audit/frozen_inputs/post22_47_blind_queries.json",
+      "sha256": "2d4609f7ae624e9e30c69448c2abb3dc5762931de37ae0cb38d31af8fd3f261b"
+    },
+    "dev6_sanity": {
+      "bytes": 29128,
+      "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_benchmark_20261228/audit/frozen_inputs/dev6_sanity_queries.json",
+      "sha256": "530b003d55d39882cb44ffb9cdfeab8348258231d875e53ab5f17cda0ed5005c"
+    },
+    "legal_rows_by_query": {
+      "bytes": 1059835,
+      "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_benchmark_20261228/audit/frozen_inputs/legal_rows_by_query.json",
+      "sha256": "a9902adb6fd17e7f00cac896cba384ef9723c1c2ab45454f8d13b8cd3e6a7d79"
+    },
+    "negative_fixtures": {
+      "bytes": 1608,
+      "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_benchmark_20261228/audit/frozen_inputs/negative_fixtures.json",
+      "sha256": "355610de8cfe28a07d35a215ce28422b87fb07e8edaa6ccd5bed4308ab5fba2e"
+    },
+    "shared_eval_contract": {
+      "bytes": 11012,
+      "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_benchmark_20261228/audit/shared_eval_contract.py",
+      "sha256": "db803787a71dd1f9fe93e76fe3f5c23bdf30c4fa728eef1eeede4c7e938622b1"
+    },
+    "spec": {
+      "bytes": 12999,
+      "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_benchmark_20261228/audit/P0_FROZEN_SPEC_v1.md",
+      "sha256": "75cb869bd2199d09ba1b22fcebf435ac3637c38a3fd317ea79ca4a9a6ba654f4"
+    },
+    "templates_fa": {
+      "bytes": 3568660,
+      "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_benchmark_20261228/audit/frozen_inputs/templates_le2021_4966.fa",
+      "sha256": "e3c5115131d8708f5f37a5b651ec44208d01127e0aff4cbf25ec827c264deffb"
+    },
+    "templates_meta": {
+      "bytes": 2084342,
+      "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_benchmark_20261228/audit/frozen_inputs/templates_le2021_4966_meta.json",
+      "sha256": "f25fe4e692541fa4ac8d9fed6a2e9fc513901acbb7581e6dae9b80544124187d"
+    },
+    "templates_pkl": {
+      "bytes": 171239327,
+      "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_benchmark_20261228/audit/frozen_inputs/templates_le2021_4966.pkl",
+      "sha256": "eaad3cf480241c62bebd35155ccffa8f00451a81861738707403ebee7b4e9e06"
+    },
+    "upstream_kaggle_sol2": {
+      "bytes": 13048,
+      "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai/GITHUB/RNAPro/preprocess/template_generation_sol2.py",
+      "sha256": "b1dda3f51c9a1e58ea8eadeec3b2dbc462507308b87635fc7431014822a3a737"
+    },
+    "upstream_rfam_cm": {
+      "bytes": 326091713,
+      "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_rna_tpl_m2_20261225/step1_pool_and_t3/rfam/Rfam.cm",
+      "sha256": "3ca4b9f40cfabf708ae20493240b69460d6a6fdb1ac93ba915c5c43a0074a2a8"
+    },
+    "upstream_rnapro_utils": {
+      "bytes": 32329,
+      "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai/GITHUB/RNAPro/preprocess/utils.py",
+      "sha256": "cc986f1762fbc9a92f42760cf33d2a3e910cfeb7d06ddd18e607e562653e16d3"
+    },
+    "upstream_t5b_locked": {
+      "bytes": 7471,
+      "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_upperbound_20261225/track_T5b_strict_pre2021_refit/LOCKED_T5B_PRE2021.json",
+      "sha256": "91681563fb9a0831ef350b3f67b96f0b350d73c22212c487d656a2845ad4458a"
+    },
+    "upstream_tbm_geometry_ext": {
+      "bytes": 11283,
+      "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_upperbound_20261225/scripts/tbm_geometry_ext.py",
+      "sha256": "00822cc79b67b1894ed061bd37f0e2c6da3057ef6f29b9fbf23fa396a8fd1d2d"
+    },
+    "upstream_tbm_metrics": {
+      "bytes": 8919,
+      "path": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_upperbound_20261225/scripts/tbm_metrics.py",
+      "sha256": "3f3608780b4cd9f2535f7e516a1c71de327c7fb038c6924f7cf858898cc76d58"
+    }
+  },
+  "schema": "TBMBenchmarkFrozenManifestV1",
+  "sole_writers": {
+    "agy_audit": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_benchmark_20261228/audit",
+    "trackA_codex1": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_benchmark_20261228/trackA_ours_and_3d",
+    "trackB_codex2": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_benchmark_20261228/trackB_external_tbm"
+  },
+  "timing_lock": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_benchmark_20261228/audit/TIMING_LOCK",
+  "workspace_root": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_benchmark_20261228"
+}

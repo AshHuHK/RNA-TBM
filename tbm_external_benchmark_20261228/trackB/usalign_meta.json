@@ -1,0 +1,138 @@
+{
+  "args": [
+    "-mol",
+    "RNA",
+    "-atom",
+    " C1'"
+  ],
+  "binary": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_benchmark_20261228/trackB_external_tbm/third_party/USalign/USalign",
+  "binary_path": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_benchmark_20261228/trackB_external_tbm/third_party/USalign/USalign",
+  "binary_sha256": "4e8b88451473bb28d70f69577d2bbd64c4779b74cb31c8c714074542d155448e",
+  "commit": "23f14ffcf8647f2dc1c0e01043db3a7f3a661c28",
+  "compiler": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+  "dir2_matches_individual": true,
+  "fixed_by_residue": {
+    "absent": [
+      0.9583,
+      1.0,
+      0.0,
+      0.958,
+      1.0,
+      1.0,
+      24.0,
+      23.0,
+      23.0
+    ],
+    "deleted": [
+      0.9583,
+      1.0,
+      0.0,
+      0.958,
+      1.0,
+      1.0,
+      24.0,
+      23.0,
+      23.0
+    ],
+    "id": [
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      24.0,
+      24.0,
+      24.0
+    ],
+    "shift": [
+      0.1121,
+      0.1121,
+      3.31,
+      0.0,
+      0.0,
+      0.0,
+      24.0,
+      24.0,
+      23.0
+    ],
+    "short": [
+      0.2083,
+      1.0,
+      0.0,
+      0.208,
+      1.0,
+      1.0,
+      24.0,
+      5.0,
+      5.0
+    ]
+  },
+  "fixture_pass": true,
+  "flags": "g++ -O3 -ffp-contract=off -std=c++17",
+  "free": {
+    "absent": [
+      0.9583,
+      1.0,
+      0.0,
+      0.958,
+      1.0,
+      1.0,
+      24.0,
+      23.0,
+      23.0
+    ],
+    "deleted": [
+      0.9583,
+      1.0,
+      0.0,
+      0.958,
+      1.0,
+      1.0,
+      24.0,
+      23.0,
+      23.0
+    ],
+    "id": [
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      24.0,
+      24.0,
+      24.0
+    ],
+    "shift": [
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      24.0,
+      24.0,
+      24.0
+    ],
+    "short": [
+      0.2083,
+      1.0,
+      0.0,
+      0.208,
+      1.0,
+      1.0,
+      24.0,
+      5.0,
+      5.0
+    ]
+  },
+  "license": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_tbm_benchmark_20261228/trackB_external_tbm/third_party/USalign/LICENSE",
+  "license_sha256": "5bb88694391d0e0fef49ee8b60cd9208ce755d90213584c117bd8a21837bcdca",
+  "note": "Use -TMscore 1 plus the listed args on original numeric residue IDs for the independent audit. Use -outfmt 1 for search maps.",
+  "passed": true,
+  "sha256": "4e8b88451473bb28d70f69577d2bbd64c4779b74cb31c8c714074542d155448e",
+  "source": "https://github.com/pylelab/USalign",
+  "tiny_rejected": "Sequence is too short <3!: tiny.pdb",
+  "version": "\n ********************************************************************\n * US-align (Version 20261019)                                      *\n * Universal Structure Alignment of Proteins and Nucleic Acids      *\n * Reference: C Zhang, L Fred"
+}

@@ -1,0 +1,17 @@
+{
+  "fasta_rfam_and_hash_s": 2.9269928224384785,
+  "imported": "Frozen T1 per-nt and pooled embeddings, Rfam.cm + pressed indices, T5b grid coefficients, P0 template coordinates. No original upstream model training or embedding generation costs measured.",
+  "manifest": "7ba6f6270055ef18d189bef9a2cbc636d2d4827e07966b070c67c98d444bd684",
+  "online": "Fresh cmscan, cmfetch, cmsearch on template UID records and cmalign charged online from scratch per batch.",
+  "read_validate_index_s": 1.3073810525238514,
+  "resources": {
+    "rss_kib": 322312,
+    "threads": 1
+  },
+  "rfam_bytes": 676345115,
+  "rows": 4966,
+  "sha_and_repack_embeddings_s": 14.534502737224102,
+  "template_bank_bytes": 2565870511,
+  "total_build_s": 18.76887682825327,
+  "uid": 2362
+}
