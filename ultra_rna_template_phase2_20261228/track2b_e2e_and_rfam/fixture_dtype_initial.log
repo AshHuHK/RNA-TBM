@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase2_exec/track2b_e2e_and_rfam/check_native.py", line 205, in <module>
+    if sys.argv[1:]==['check']:print(check())
+                                     ^^^^^^^
+  File "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase2_exec/track2b_e2e_and_rfam/check_native.py", line 180, in check
+    z,idx=scenario([('a',0,s,1),('a',0,s,20),('a',1,s,20),('b',0,s,20),('b',2,'N'+s[1:],20),
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase2_exec/track2b_e2e_and_rfam/check_native.py", line 173, in scenario
+    refstate=e.alignall(key)[1]
+             ^^^^^^^^^^^^^^^
+  File "M2/classify.py:10-36", line 15, in alignall
+  File "M2/engine.py", line 145, in pairmap
+IndexError: arrays used as indices must be of integer (or boolean) type

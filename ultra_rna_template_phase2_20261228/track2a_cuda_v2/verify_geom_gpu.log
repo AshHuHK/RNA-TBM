@@ -1,0 +1,2 @@
+Fit checks gpu {'n': 171, 'cases': [1, 1, 1, 2, 3, 3, 4, 5, 0, 0, 0], 'retained': 7, 'max_rms_rotation_translation_det_orth': [8.881784197001252e-16, 6.994405055138486e-15, 1.4432899320127035e-15, 1.1102230246251565e-15, 1.1102230246251565e-15], 'pose_sha': 'de2b4c417ac80a7778fa758144724691591f1555f052f6f42add61cf85c47686', 'status_sha': 'e2a2eb62972f2344e619151d9dc93484821bbe808bc6bd23cc3070ce4e869199'}
+Outputs geom_gpu [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]

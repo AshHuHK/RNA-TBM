@@ -1,0 +1,2 @@
+Before analyzing results we exclude all of rep=0 (AB). A development geometry smoke run launched at the beginning of the first lock window. Preserve rep=0 in dp_timings.jsonl. Use reps 1..5 and a new rep=6 with matching AB order for all three modes.
+2026-12-28T14:25:38,517108470+00:00

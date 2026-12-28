@@ -1,0 +1,38 @@
+2026-12-28T14:18:04.000727+00:00 waiting for lock 2B-2-dev60
+{'stage': '2B-2-dev60', 'pid': 3249405, 'start': '2026-12-28T14:18:04.001727+00:00', 'lock': '/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase2_exec/audit/TIMING_LOCK'}
+2026-12-28T14:18:04.002855+00:00 start dev60-serial_check-0-1-1
+2026-12-28T14:18:27.047715+00:00 dev60-serial_check-0-1-1 s 23.021 scan 21.38 hit 29 thread 2 2 proj 0 hash 82d0b5b1a0
+2026-12-28T14:18:27.072948+00:00 start dev60-serial_check-0-1-0
+2026-12-28T14:18:48.176174+00:00 dev60-serial_check-0-1-0 s 21.077 scan 19.577 hit 29 thread 1 1 proj 0 hash 82d0b5b1a0
+2026-12-28T14:18:48.187725+00:00 start dev60-paired-0-1-1
+2026-12-28T14:19:11.950187+00:00 dev60-paired-0-1-1 s 23.742 scan 22.152 hit 29 thread 2 2 proj 0 hash 82d0b5b1a0
+2026-12-28T14:19:11.960864+00:00 start dev60-paired-0-4-0
+2026-12-28T14:19:23.612275+00:00 dev60-paired-0-4-0 s 11.632 scan 11.209 hit 29 thread 1 1 proj 0 hash 82d0b5b1a0
+2026-12-28T14:19:23.622848+00:00 start dev60-paired-1-4-0
+2026-12-28T14:19:35.575733+00:00 dev60-paired-1-4-0 s 11.932 scan 11.431 hit 29 thread 1 1 proj 0 hash 82d0b5b1a0
+2026-12-28T14:19:35.586215+00:00 start dev60-paired-1-1-1
+2026-12-28T14:19:58.828178+00:00 dev60-paired-1-1-1 s 23.226 scan 21.646 hit 29 thread 2 2 proj 0 hash 82d0b5b1a0
+2026-12-28T14:19:58.840520+00:00 start dev60-paired-2-1-1
+2026-12-28T14:20:21.828379+00:00 dev60-paired-2-1-1 s 22.967 scan 21.511 hit 29 thread 2 2 proj 0 hash 82d0b5b1a0
+2026-12-28T14:20:21.838998+00:00 start dev60-paired-2-4-0
+2026-12-28T14:20:33.339149+00:00 dev60-paired-2-4-0 s 11.484 scan 10.98 hit 29 thread 1 1 proj 0 hash 82d0b5b1a0
+{'stage': '2B-2-dev60', 'pid': 3249405, 'start': '2026-12-28T14:18:04.001727+00:00', 'lock': '/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase2_exec/audit/TIMING_LOCK', 'ok': True, 'end': '2026-12-28T14:20:33.345512+00:00'}
+2026-12-28T14:20:33.346942+00:00 waiting for lock 2B-2-dev240
+{'stage': '2B-2-dev240', 'pid': 3249405, 'start': '2026-12-28T14:20:33.951497+00:00', 'lock': '/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase2_exec/audit/TIMING_LOCK'}
+2026-12-28T14:20:33.952126+00:00 start dev240-serial_check-0-1-1
+2026-12-28T14:21:20.517107+00:00 dev240-serial_check-0-1-1 s 46.548 scan 42.503 hit 78 thread 2 2 proj 0 hash 3d2200e536
+2026-12-28T14:21:20.529312+00:00 start dev240-serial_check-0-1-0
+2026-12-28T14:22:01.335249+00:00 dev240-serial_check-0-1-0 s 40.783 scan 37.039 hit 78 thread 1 1 proj 0 hash 3d2200e536
+2026-12-28T14:22:01.361977+00:00 start dev240-paired-0-1-1
+2026-12-28T14:22:47.740942+00:00 dev240-paired-0-1-1 s 46.357 scan 42.465 hit 78 thread 2 2 proj 0 hash 3d2200e536
+2026-12-28T14:22:47.754618+00:00 start dev240-paired-0-4-0
+2026-12-28T14:23:04.339029+00:00 dev240-paired-0-4-0 s 16.567 scan 15.462 hit 78 thread 1 1 proj 0 hash 3d2200e536
+2026-12-28T14:23:04.354508+00:00 start dev240-paired-1-4-0
+2026-12-28T14:23:20.522449+00:00 dev240-paired-1-4-0 s 16.151 scan 15.116 hit 78 thread 1 1 proj 0 hash 3d2200e536
+2026-12-28T14:23:20.540993+00:00 start dev240-paired-1-1-1
+2026-12-28T14:24:06.057341+00:00 dev240-paired-1-1-1 s 45.496 scan 41.515 hit 78 thread 2 2 proj 0 hash 3d2200e536
+2026-12-28T14:24:06.069344+00:00 start dev240-paired-2-1-1
+2026-12-28T14:24:52.658362+00:00 dev240-paired-2-1-1 s 46.568 scan 42.628 hit 78 thread 2 2 proj 0 hash 3d2200e536
+2026-12-28T14:24:52.671779+00:00 start dev240-paired-2-4-0
+2026-12-28T14:25:08.888405+00:00 dev240-paired-2-4-0 s 16.199 scan 15.1 hit 78 thread 1 1 proj 0 hash 3d2200e536
+{'stage': '2B-2-dev240', 'pid': 3249405, 'start': '2026-12-28T14:20:33.951497+00:00', 'lock': '/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase2_exec/audit/TIMING_LOCK', 'ok': True, 'end': '2026-12-28T14:25:08.906488+00:00'}

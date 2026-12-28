@@ -1,0 +1,13 @@
+pair	ref	alt	same_target_accession	same_locus_strand	same_with_score	same_with_evalue	same_with_trunc_model_bounds	minus_ref	minus_alt	equal	same_locus_e	same_locus_trunc	same_locus_trunc_bounds	truncated_ref	truncated_alt
+cmscan_vs_search_0	29	29	29	29	29	0	0	0	0	False	0	29	29	8	8
+cmscan_vs_gpu_0	29	53	29	26	18	0	0	0	0	False	0	21	21	8	0
+cmsearch_vs_gpu_0	29	53	29	26	18	0	0	0	0	False	0	21	21	8	0
+cmscan_vs_search_1	29	29	29	29	29	0	0	0	0	False	0	29	29	8	8
+cmscan_vs_gpu_1	29	53	29	26	18	0	0	0	0	False	0	21	21	8	0
+cmsearch_vs_gpu_1	29	53	29	26	18	0	0	0	0	False	0	21	21	8	0
+gpu_vs_repeat_1	53	53	53	53	53	53	53	0	0	True	53	53	53	0	0
+cmscan_vs_search_2	29	29	29	29	29	0	0	0	0	False	0	29	29	8	8
+cmscan_vs_gpu_2	29	53	29	26	18	0	0	0	0	False	0	21	21	8	0
+cmsearch_vs_gpu_2	29	53	29	26	18	0	0	0	0	False	0	21	21	8	0
+gpu_vs_repeat_2	53	53	53	53	53	53	53	0	0	True	53	53	53	0	0
+same_flags_vs_gpu	53	53	53	53	53	53	53	0	0	True	53	53	53	0	0

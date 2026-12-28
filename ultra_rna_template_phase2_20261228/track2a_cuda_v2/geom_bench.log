@@ -1,0 +1,15 @@
+Queued 2026-12-28T14:27:55+00:00
+{'name': 'geom', 'lock': '/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase2_exec/audit/TIMING_LOCK', 'inode': 1098879575154279643, 'start': '2026-12-28T14:31:52.688422+00:00', 'cpu': [32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111], 'status': 'RUNNING'}
+2026-12-28T14:32:28.409532+00:00 bench_geom.py worker 0 cpu4
+2026-12-28T14:32:29.664071+00:00 bench_geom.py worker 0 gpu
+2026-12-28T14:32:31.076358+00:00 bench_geom.py worker 1 gpu
+2026-12-28T14:33:06.741877+00:00 bench_geom.py worker 1 cpu4
+2026-12-28T14:33:42.291289+00:00 bench_geom.py worker 2 cpu4
+2026-12-28T14:33:43.641351+00:00 bench_geom.py worker 2 gpu
+2026-12-28T14:33:44.832538+00:00 bench_geom.py worker 3 gpu
+2026-12-28T14:34:20.467546+00:00 bench_geom.py worker 3 cpu4
+2026-12-28T14:34:55.120608+00:00 bench_geom.py worker 4 cpu4
+2026-12-28T14:34:56.343158+00:00 bench_geom.py worker 4 gpu
+2026-12-28T14:34:57.593446+00:00 bench_geom.py worker 5 gpu
+2026-12-28T14:35:32.816624+00:00 bench_geom.py worker 5 cpu4
+{'name': 'geom', 'lock': '/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase2_exec/audit/TIMING_LOCK', 'inode': 1098879575154279643, 'start': '2026-12-28T14:31:52.688422+00:00', 'cpu': [32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111], 'status': 'OK', 'end': '2026-12-28T14:35:32.819398+00:00'}

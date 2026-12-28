@@ -1,0 +1,222 @@
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Tue_May_27_02:21:03_PDT_2025
+Cuda compilation tools, release 12.9, V12.9.86
+Build cuda_12.9.r12.9/compiler.36037853_0
+11.4.0
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi24ELi2ELb0EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi24ELi2ELb0EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 167 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 51.309 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi24ELi2ELb1EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi24ELi2ELb1EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 172 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 62.569 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi24ELi1ELb0EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi24ELi1ELb0EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 114 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 27.058 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi24ELi1ELb1EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi24ELi1ELb1EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 34.513 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi24ELi0ELb0EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi24ELi0ELb0EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 122 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 26.319 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi24ELi0ELb1EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi24ELi0ELb1EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 126 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 32.100 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error9backtrackILi24EEEvPKNS_4TaskEiPKhPi' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error9backtrackILi24EEEvPKNS_4TaskEiPKhPi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 18 registers, used 0 barriers, 384 bytes cmem[0]
+ptxas info    : Compile time = 6.202 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi16ELi2ELb0EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi16ELi2ELb0EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 121 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 31.963 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi16ELi2ELb1EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi16ELi2ELb1EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 123 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 38.390 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi16ELi1ELb0EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi16ELi1ELb0EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 85 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 18.876 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi16ELi1ELb1EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi16ELi1ELb1EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 80 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 23.363 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi16ELi0ELb0EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi16ELi0ELb0EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 74 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 17.739 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi16ELi0ELb1EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi16ELi0ELb1EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 80 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 22.239 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error9backtrackILi16EEEvPKNS_4TaskEiPKhPi' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error9backtrackILi16EEEvPKNS_4TaskEiPKhPi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 18 registers, used 0 barriers, 384 bytes cmem[0]
+ptxas info    : Compile time = 6.042 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi8ELi2ELb0EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi8ELi2ELb0EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 70 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 19.189 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi8ELi2ELb1EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi8ELi2ELb1EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 75 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 22.254 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi8ELi1ELb0EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi8ELi1ELb0EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 53 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 10.873 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi8ELi1ELb1EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi8ELi1ELb1EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 55 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 13.697 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi8ELi0ELb0EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi8ELi0ELb0EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 45 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 10.371 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi8ELi0ELb1EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi8ELi0ELb1EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 12.781 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error9backtrackILi8EEEvPKNS_4TaskEiPKhPi' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error9backtrackILi8EEEvPKNS_4TaskEiPKhPi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 18 registers, used 0 barriers, 384 bytes cmem[0]
+ptxas info    : Compile time = 5.978 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi4ELi2ELb0EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi4ELi2ELb0EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 12.983 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi4ELi2ELb1EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi4ELi2ELb1EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 14.970 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi4ELi1ELb0EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi4ELi1ELb0EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 37 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 8.112 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi4ELi1ELb1EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi4ELi1ELb1EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 9.517 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi4ELi0ELb0EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi4ELi0ELb0EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 38 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 13.590 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi4ELi0ELb1EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi4ELi0ELb1EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 39 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 9.152 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error9backtrackILi4EEEvPKNS_4TaskEiPKhPi' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error9backtrackILi4EEEvPKNS_4TaskEiPKhPi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 18 registers, used 0 barriers, 384 bytes cmem[0]
+ptxas info    : Compile time = 6.052 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi2ELi2ELb0EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi2ELi2ELb0EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 44 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 17.181 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi2ELi2ELb1EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi2ELi2ELb1EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 47 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 11.296 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi2ELi1ELb0EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi2ELi1ELb0EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 34 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 10.960 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi2ELi1ELb1EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi2ELi1ELb1EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 38 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 13.766 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi2ELi0ELb0EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi2ELi0ELb0EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 10.225 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi2ELi0ELb1EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi2ELi0ELb1EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 39 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 12.429 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error9backtrackILi2EEEvPKNS_4TaskEiPKhPi' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error9backtrackILi2EEEvPKNS_4TaskEiPKhPi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 18 registers, used 0 barriers, 384 bytes cmem[0]
+ptxas info    : Compile time = 5.973 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi1ELi2ELb0EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi1ELi2ELb0EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 35 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 13.086 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi1ELi2ELb1EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi1ELi2ELb1EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 14.660 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi1ELi1ELb0EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi1ELi1ELb0EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 30 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 13.511 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi1ELi1ELb1EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi1ELi1ELb1EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 34 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 14.707 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi1ELi0ELb0EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi1ELi0ELb0EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 28 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 11.690 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi1ELi0ELb1EEEvPKNS_4TaskEiPKvPfPh' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error7advanceILi1ELi0ELb1EEEvPKNS_4TaskEiPKvPfPh
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 9.731 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error9backtrackILi1EEEvPKNS_4TaskEiPKhPi' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error9backtrackILi1EEEvPKNS_4TaskEiPKhPi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 16 registers, used 0 barriers, 384 bytes cmem[0]
+ptxas info    : Compile time = 5.947 ms
+ptxas info    : Compiling entry function '_ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error12check_floatsEPKfmPi' for 'sm_89'
+ptxas info    : Function properties for _ZN51_GLOBAL__N__97a89dfc_18_ultra_affine_v2_cu_ua_error12check_floatsEPKfmPi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 8 registers, used 0 barriers, 376 bytes cmem[0]
+ptxas info    : Compile time = 1.673 ms

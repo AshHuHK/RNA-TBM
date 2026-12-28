@@ -1,0 +1,84 @@
+{
+  "created_utc": "2026-12-28T14:14:49.511229+00:00",
+  "mode1_panel": {
+    "bucket_cells": {
+      "129_256": 23381602,
+      "33_128": 24186102,
+      "gt256": 24798996,
+      "le32": 945840
+    },
+    "bucket_matrices": {
+      "129_256": 1070,
+      "33_128": 4029,
+      "gt256": 358,
+      "le32": 1471
+    },
+    "bytes_fp32": 293250160,
+    "max_m": 625,
+    "max_n": 338,
+    "n_matrices": 6928,
+    "selection_rule": "dev60 PairC2F real orig (round=0) + first-scatter sc (round=1) with bucket strides {le32:12, 33_128:25, 129_256:20, gt256:4}",
+    "total_cells": 73312540
+  },
+  "phase2_projected_hashes": {
+    "frozen_inputs/dev240_rfam.fa": "31dc990b9b360512a253d09b5c87f1f61be28cad15804f99b7ffb65ef06bb2f0",
+    "frozen_inputs/dev60_mode1_panel.npz": "f6f8741099c2f2823cdd4b1868bd8d6506f57f104571b993647577c55e2ee60e",
+    "frozen_inputs/dev60_rfam.fa": "1f61c09594f524fc5086ff2d7eb3cbd6c2f61fac22e24c131bfd18225bd86259"
+  },
+  "pinned_tools_and_dbs": {
+    "M2/rfam/Rfam.cm": "3ca4b9f40cfabf708ae20493240b69460d6a6fdb1ac93ba915c5c43a0074a2a8",
+    "M2/rfam/Rfam.cm.i1f": "3f84886221209e8154a7eabdd52bc44ee89d90de7da67f0805e06786ca1f06b6",
+    "M2/rfam/Rfam.cm.i1i": "3be962b753c6e42595c24dd6b8d79596f01ffe79ebe6590930972307e7f63112",
+    "M2/rfam/Rfam.cm.i1m": "09281ead8e27c3dac1c4a62d7e1d123b5642a75c056033c7abbcdad8ee1d3a79",
+    "M2/rfam/Rfam.cm.i1p": "bf09572b02208111470bc852bd5609617e17fbea75d3f9e05fde30d51b3a2942",
+    "RF2NA/cmalign": "aecf8b41fef94182264d4c272757e37b80f8d3ccb3394ae54bca626d6ffd114c",
+    "RF2NA/cmfetch": "82ee1fd41640c77394decf59b8d2ff53a9f3a13a41ff597104aad58735b58c16",
+    "RF2NA/cmscan": "56eda490be5b7410c3203242b265ece95b46dc4841e24aea4e4b5ffba46e9a1e",
+    "RF2NA/cmsearch": "8cc3a5719093ca8cc97a5f359a184c288fbdee3f01d0f383dcf17abf48081a99",
+    "phase1/audit/PHASE1_FROZEN_MANIFEST.json": "4102e1bece975dd346a05e94d43257c945b45645597432ce00db680ba01033ec",
+    "phase1/audit/affine_ref.so": "d13eda7236f58842e2a8725b36be0b207186fb64873eaa4e89ff2039d987c0a3",
+    "phase1/track2/libavx512.so": "14e6a1093abdf4bfb11ab1ea8828ae2bf05bb3b48cc8c6bef7e09350a76b2aab",
+    "phase1/track2/libultra_affine.so": "23aa0e5b3e4c76b1541590e9410c835c296484c1b3ddf1a292f5f884bd52e465"
+  },
+  "rfam_panels": {
+    "dev240": {
+      "n_accessions": 36,
+      "n_hit_seqs": 68,
+      "n_hits": 78,
+      "n_seqs": 240,
+      "total_nt": 16478
+    },
+    "dev60": {
+      "accessions": [
+        "RF00001",
+        "RF00002",
+        "RF00005",
+        "RF00012",
+        "RF00026",
+        "RF00059",
+        "RF00094",
+        "RF00166",
+        "RF00167",
+        "RF00169",
+        "RF00233",
+        "RF00390",
+        "RF00500",
+        "RF00504",
+        "RF01051",
+        "RF01734",
+        "RF01763",
+        "RF01846",
+        "RF01848",
+        "RF01857",
+        "RF02095"
+      ],
+      "n_accessions": 21,
+      "n_hit_seqs": 25,
+      "n_hits": 29,
+      "n_seqs": 60,
+      "total_nt": 5159
+    }
+  },
+  "spec_version": "ultra_rna_template_phase2_v1",
+  "timing_lockfile": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase2_exec/audit/TIMING_LOCK"
+}

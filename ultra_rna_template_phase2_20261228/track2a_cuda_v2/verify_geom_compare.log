@@ -1,0 +1,96 @@
+{
+  "pairs": 98388,
+  "dp_calls": 1180656,
+  "dp_cells": 11515133280,
+  "step_path_elements": 175130640,
+  "step_path_positions_different": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "dp_uint32_diffs": 0,
+  "max_non_degenerate_delta_tm": 0.0,
+  "max_all_delta_tm": 0.0,
+  "max_all_step_delta_tm": 0.0,
+  "max_selected_transform_delta": 0.0,
+  "seed_choices_different": 0,
+  "iteration_choices_different": 0,
+  "best_path_diffs": 0,
+  "best_pose_histogram": [
+    24809,
+    9383,
+    3599,
+    9245,
+    4248,
+    4269,
+    20362,
+    2362,
+    1663,
+    15862,
+    1650,
+    936
+  ],
+  "max_orthogonal_error": 1.7763568394002505e-15,
+  "max_determinant_error": 1.7763568394002505e-15,
+  "degenerate_pairs_cpu": 0,
+  "degenerate_pairs_gpu": 0,
+  "statuses_cpu": [
+    972994,
+    0,
+    0,
+    0,
+    0,
+    601214
+  ],
+  "statuses_gpu": [
+    972994,
+    0,
+    0,
+    0,
+    0,
+    601214
+  ],
+  "seeds_statuses_gpu": [
+    295041,
+    0,
+    0,
+    0,
+    0,
+    98511
+  ],
+  "refit_statuses_gpu": [
+    677953,
+    0,
+    0,
+    0,
+    0,
+    502703
+  ],
+  "guard_state_diffs": 0,
+  "rank_positions_different": 0,
+  "top1_different": 0,
+  "top8_different": 0,
+  "numpy": {
+    "n": 1024,
+    "excluded_by_guard": 0,
+    "max_rms_rotation_translation_tm": [
+      4.263256414560601e-14,
+      1.854627562636324e-13,
+      1.6626700016786344e-12,
+      2.924049891106506e-14
+    ],
+    "numpy_reference_sha": "3f3608780b4cd9f2535f7e516a1c71de327c7fb038c6924f7cf858898cc76d58"
+  },
+  "probe_status_equal": true,
+  "probe_pose_equal": true,
+  "verdict": "PASS"
+}

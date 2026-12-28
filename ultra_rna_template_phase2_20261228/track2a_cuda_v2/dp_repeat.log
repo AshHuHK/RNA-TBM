@@ -1,0 +1,12 @@
+Queued 2026-12-28T14:25:38+00:00
+{'name': 'dp_repeat', 'lock': '/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase2_exec/audit/TIMING_LOCK', 'inode': 1098879575154279643, 'start': '2026-12-28T14:27:00.390054+00:00', 'cpu': [32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111], 'status': 'RUNNING'}
+2026-12-28T14:27:01.430764+00:00 bench_dp.py worker 6 cpu4 0
+2026-12-28T14:27:01.850998+00:00 bench_dp.py worker 6 page 0
+2026-12-28T14:27:02.213623+00:00 bench_dp.py worker 6 pinned 0
+2026-12-28T14:27:06.134182+00:00 bench_dp.py worker 6 cpu4 1
+2026-12-28T14:27:10.539121+00:00 bench_dp.py worker 6 page 1
+2026-12-28T14:27:12.871359+00:00 bench_dp.py worker 6 pinned 1
+2026-12-28T14:27:17.470299+00:00 bench_dp.py worker 6 cpu4 2
+2026-12-28T14:27:18.771994+00:00 bench_dp.py worker 6 page 2
+2026-12-28T14:27:19.788152+00:00 bench_dp.py worker 6 pinned 2
+{'name': 'dp_repeat', 'lock': '/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase2_exec/audit/TIMING_LOCK', 'inode': 1098879575154279643, 'start': '2026-12-28T14:27:00.390054+00:00', 'cpu': [32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111], 'status': 'OK', 'end': '2026-12-28T14:27:19.790416+00:00'}
