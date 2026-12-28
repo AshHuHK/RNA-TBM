@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ultra-rtbm"
+version = "0.3.0"
+description = "Auditable dev-panel replay for RNA template benchmarks"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23"]
+
+[project.scripts]
+ultra-tbm = "ultra_rtbm.cli:main"
+
+[tool.setuptools]
+packages = ["ultra_rtbm"]

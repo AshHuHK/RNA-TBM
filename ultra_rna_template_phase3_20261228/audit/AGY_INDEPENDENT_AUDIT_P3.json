@@ -1,0 +1,174 @@
+{
+  "audit_utc": "2026-12-28T16:57:03.440799+00:00",
+  "total_sha256_entries_verified": 15735,
+  "sha256_manifests": {
+    "phase1_frozen": {
+      "manifest": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase1_exec/audit/FROZEN_INPUTS.sha256",
+      "n_entries": 8,
+      "ok": true,
+      "stderr": ""
+    },
+    "phase2_frozen": {
+      "manifest": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase2_exec/audit/PHASE2_FROZEN_INPUTS.sha256",
+      "n_entries": 4,
+      "ok": true,
+      "stderr": ""
+    },
+    "phase2_master": {
+      "manifest": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase2_exec/audit/MASTER_PHASE2.sha256",
+      "n_entries": 21,
+      "ok": true,
+      "stderr": ""
+    },
+    "phase3_convergence": {
+      "manifest": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase3_discussion/CONVERGENCE_SIGN_OFF.sha256",
+      "n_entries": 5,
+      "ok": true,
+      "stderr": ""
+    },
+    "phase3_frozen": {
+      "manifest": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase3_exec/audit/PHASE3_FROZEN_INPUTS.sha256",
+      "n_entries": 24,
+      "ok": true,
+      "stderr": ""
+    },
+    "track3a": {
+      "manifest": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase3_exec/track3a_geom_and_gpu/SHA256SUMS",
+      "n_entries": 63,
+      "ok": true,
+      "stderr": ""
+    },
+    "track3b": {
+      "manifest": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase3_exec/track3b_pkg_and_cpu/SHA256SUMS",
+      "n_entries": 15610,
+      "ok": true,
+      "stderr": ""
+    }
+  },
+  "timing_locks": {
+    "n_track3a": 15,
+    "n_track3b": 30,
+    "total_windows": 45,
+    "overlaps": [],
+    "ok": true
+  },
+  "track3a_audit": {
+    "n_paired_reps": 6,
+    "cpu4_median_ms": 11701.488,
+    "cuda_borrowed_median_ms": 147.866,
+    "cuda_borrowed_p95_ms": 152.689,
+    "paired_speedup_median": 78.789,
+    "arrays_byte_equal_vs_p2": {
+      "result": true,
+      "paths": true,
+      "cuts": true,
+      "best_tm": true,
+      "order": true
+    },
+    "ok": true
+  },
+  "track3b_audit": {
+    "rfam_dev240_deltas_pct": [
+      10.7,
+      6.9,
+      4.96
+    ],
+    "rfam_dev240_median_delta_pct": 6.9,
+    "rfam_hashes_match_phase2": true,
+    "cache_singles_median_ratios": {
+      "s1B": {
+        "2LJJ_A": 0.6374640635146764,
+        "4JRC_B": 0.5709231856609285,
+        "5FW3_A": 0.6171210261025842,
+        "6ND4_2": 0.6877569612269532,
+        "5XY3_4": 0.7383351153202448,
+        "6Z1P_Aa": 0.6076937792860981
+      },
+      "s1C": {
+        "2LJJ_A": 0.615475756936611,
+        "4JRC_B": 0.5663678405605174,
+        "5FW3_A": 0.5752538208689751,
+        "6ND4_2": 0.5629104183278549,
+        "5XY3_4": 0.5981651057303297,
+        "6Z1P_Aa": 0.5654186994871202
+      }
+    },
+    "all_singles_le_75pct": true,
+    "batch_tsv_count": 180,
+    "profile_coverage": {
+      "fresh_classify": 0.9663,
+      "fresh_pack": 0.9836,
+      "reuse_classify": 0.9657,
+      "reuse_pack": 0.9819
+    },
+    "rfam_timef1_summary": {
+      "dev60_wall_normal_s": 11.289,
+      "dev60_wall_timeF1_s": 0.264,
+      "dev240_wall_normal_s": 14.778,
+      "dev240_wall_timeF1_s": 0.588,
+      "dev240_s2800": {
+        "normal": {
+          "elapsed_s": 8.98,
+          "ssv_hmm_cm": [
+            8,
+            187
+          ],
+          "cyk": [
+            8
+          ],
+          "hits": [
+            0
+          ],
+          "nt": 125
+        },
+        "timeF1": {
+          "elapsed_s": 0.01,
+          "ssv_hmm_cm": [
+            8,
+            172
+          ],
+          "cyk": [
+            0
+          ],
+          "hits": [
+            0
+          ],
+          "nt": 125
+        },
+        "delta_s": 8.97
+      }
+    },
+    "ok": true
+  },
+  "integrated_offline_package_test": {
+    "offline_install_ok": true,
+    "cpu_only_zero_cuda_import": true,
+    "bundled_adapter_path": "ZERO_CUDA_IMPORT_OK /tmp/agy_rtbm_audit_27xcdj8m/site/ultra_rtbm/geom3d_adapter.py",
+    "unittest_ok": true,
+    "inspect_ok": true,
+    "cli_full_evidence_2keys": {
+      "resolved_backend": "cpu-exact",
+      "cache_used": "accepted_default",
+      "files_checked": 6,
+      "diffs": 0
+    },
+    "cli_std_only_2keys": {
+      "resolved_backend": "cpu-exact",
+      "files_checked": 2,
+      "diffs": 0
+    },
+    "cli_search3d_gpu0_auto_bundled": {
+      "resolved_backend": "cuda",
+      "arrays_byte_equal_vs_p2": {
+        "result": true,
+        "paths": true,
+        "cuts": true,
+        "best_tm": true,
+        "order": true
+      }
+    },
+    "explicit_cuda_without_gpu_rejected": true,
+    "ok": true
+  },
+  "overall_pass": true
+}

@@ -1,0 +1,64 @@
+{
+  "corrupt_default_rejected": true,
+  "default": "accepted_default",
+  "failures": 0,
+  "files": 248,
+  "installed": "offline/release",
+  "runs": [
+    {
+      "backend": "cpu-exact",
+      "contract": "full_evidence",
+      "files": 180,
+      "keys": 60,
+      "run": "0972d059eb924e3396e25d5366c74d13",
+      "selection": "accepted_default",
+      "workers": 4
+    },
+    {
+      "backend": "cpu-exact",
+      "contract": "full_evidence",
+      "files": 3,
+      "keys": 1,
+      "run": "00b7a7b4ef8a48cabc6ee51b91e8a29c",
+      "selection": "none",
+      "workers": 1
+    },
+    {
+      "backend": "cpu-exact",
+      "contract": "full_evidence",
+      "files": 3,
+      "keys": 1,
+      "run": "d9740d114c704fb3a9ab124685e8008b",
+      "selection": "explicit",
+      "workers": 1
+    },
+    {
+      "backend": "cpu-exact",
+      "contract": "std_only",
+      "files": 60,
+      "keys": 60,
+      "run": "82aaa3b4406e44d1b6c09ca0fe3054c4",
+      "selection": "accepted_default",
+      "workers": 4
+    },
+    {
+      "backend": "cpu-exact",
+      "contract": "std_only",
+      "files": 1,
+      "keys": 1,
+      "run": "cd6df7d3d9e24feca00898fa42421db9",
+      "selection": "none",
+      "workers": 1
+    },
+    {
+      "backend": "cpu-exact",
+      "contract": "std_only",
+      "files": 1,
+      "keys": 1,
+      "run": "2cd171e39098475598a35d30092cb8f6",
+      "selection": "explicit",
+      "workers": 1
+    }
+  ],
+  "tests": 20
+}

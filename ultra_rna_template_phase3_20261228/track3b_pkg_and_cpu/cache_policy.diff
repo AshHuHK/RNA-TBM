@@ -1,0 +1,78 @@
+--- measured/api.py
++++ release/api.py
+@@ -1,6 +1,6 @@
+ """Typed API and atomic run-level provenance. CPU and geometry are independent engines."""
+ from __future__ import annotations
+-from dataclasses import dataclass
++from dataclasses import dataclass, replace
+ from pathlib import Path
+ from typing import Any, Literal, Sequence
+ from contextlib import contextmanager
+@@ -65,7 +65,9 @@
+ 
+ class RTBMEngine:
+     """Use from a single host thread with single-threaded BLAS. Close before changing device context."""
+-    def __init__(self,config:Config|None=None,**kwargs):
++    def __init__(self,config:Config|None=None,*,use_default_cache:bool=True,**kwargs):
++        if type(use_default_cache)!=bool:raise TypeError("use_default_cache must be boolean")
++        self._use_default_cache=use_default_cache
+         if config is not None and kwargs:
+             raise TypeError("use a Config or keyword arguments")
+         self.config=config if config is not None else Config(**kwargs)
+@@ -104,7 +106,20 @@
+             self._geo=None
+         if self._session is None or self._session.backend!=backend:
+             self._retire_search()
+-            self._session=Session(self.config,self._assets(),backend)
++            assets=self._assets()
++            cfg=self.config
++            if backend=="cpu-exact" and cfg.cache_dir is None and self._use_default_cache:
++                # The trusted Phase 3 manifest names the single authorized publisher.
++                # Resolve relative to the manifest, including after a project relocation.
++                owner=Path(assets.manifest["sole_writers"]["track3b_codex2"]).name
++                location=assets.path.parent.parent/owner/"mmap_dev"
++                if location.is_symlink():
++                    raise ValueError("default cache must be a real directory")
++                if location.exists():
++                    if digest(location/"manifest.json")!="ae126a33e2b0ca025674a4e1c55c3e422aeef27745378b0b385e33a4736cfd65":
++                        raise ValueError("default cache identity mismatch")
++                    cfg=replace(cfg,cache_dir=location)
++            self._session=Session(cfg,assets,backend)
+         return self._session
+     def _search(self,kind,keys,mode,backend,export):
+         self._check()
+@@ -129,7 +144,9 @@
+                 rss_peak_kib=peaks,reuse_q=self.config.reuse_q and cls is FullEvidenceV1,
+                 query_keys=[r['key']for r in records],worker_s=work_s,
+                 scheduling='dynamic' if cls is FullEvidenceV1 and self.config.workers==4 else 'static',
+-                cache_dir=str(self.config.cache_dir) if self.config.cache_dir else None)
++                cache_dir=str(session.config.cache_dir) if session.config.cache_dir else None,
++                cache_source=("explicit" if self.config.cache_dir else
++                              "accepted_default" if session.config.cache_dir else "none"))
+         self.last_manifest=manifest
+         if cls is StandardV1:return cls(run.out,manifest,records,arrays)
+         return cls(run.out,manifest,records)
+--- measured/cli.py
++++ release/cli.py
+@@ -12,7 +12,11 @@
+         x.add_argument("--out-dir","--output",type=Path,default=Path("runs"))
+         if name in ("search","rfam"):
+             x.add_argument("--workers",choices=[1,4],type=int,default=4)
+-        if name in ("search","build-cache","inspect"):
++        if name=="search":
++            cache=x.add_mutually_exclusive_group()
++            cache.add_argument("--no-cache",action="store_true",help="disable the accepted default mmap")
++            cache.add_argument("--cache-dir",type=Path)
++        if name in ("build-cache","inspect"):
+             x.add_argument("--cache-dir",type=Path,required=name=="build-cache")
+         if mode:x.add_argument("--mode",choices=[mode],default=mode)
+         x.add_argument("--backend",choices=backends or ["cpu"],default=backends[0] if backends else "cpu")
+@@ -39,7 +43,7 @@
+                   cache_dir=getattr(args,"cache_dir",None),reuse_q=not getattr(args,"no_reuse_q",False),
+                   lib_dir=getattr(args,"lib_dir",None))
+     try:
+-        with RTBMEngine(config) as engine:
++        with RTBMEngine(config,use_default_cache=not getattr(args,"no_cache",False)) as engine:
+             if args.cmd=="search":
+                 if args.contract=="full_evidence":
+                     engine.search_full(args.keys,mode=args.mode,backend=args.backend)

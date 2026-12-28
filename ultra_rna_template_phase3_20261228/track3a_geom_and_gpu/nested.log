@@ -1,0 +1,9 @@
+2026-12-28T16:21:30.472909+00:00 1.26.4 {'tolist': True, 'record': False, 'slice': True, 'np_array': False, 'object': False}
+Traceback (most recent call last):
+  File "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase3_exec/track3a_geom_and_gpu/lease_canary.py", line 21, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase3_exec/track3a_geom_and_gpu/lease_canary.py", line 19, in main
+    assert not any(alias.values()),"structured record escapes lease"
+           ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: structured record escapes lease

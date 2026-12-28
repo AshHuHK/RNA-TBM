@@ -1,0 +1,256 @@
+{
+  "base": "c9f02132c62cbc591b57a801db4557ed4e1fbe5e0e55bd7f58e1537920f84336",
+  "description": "Single-worker dev60 separate profile, mutually exclusive Python and C++ monotonic intervals. Raw phase residual excluded. Pack direct align calls outside path0 counted separately. No overhead subtraction or speed claim.",
+  "flags": "-O3 -std=c++17 -fno-fast-math -ffp-contract=off -march=native -fPIC -shared -Wall -Wextra",
+  "fresh": {
+    "files_matching_A": 180,
+    "mode1": 200844,
+    "reuse_q": false,
+    "stages": {
+      "classify": {
+        "calls": {
+          "affine_R0": 70773,
+          "affine_R1": 69152,
+          "affine_R2": 54017,
+          "corridor": 70773,
+          "emit": 70773,
+          "matrix": 70773,
+          "pre_u": 19728,
+          "prep": 60,
+          "retrieve": 60,
+          "scatter": 123169
+        },
+        "cells": {
+          "affine_R0": 603032992,
+          "affine_R1": 584487916,
+          "affine_R2": 502256327
+        },
+        "coverage": 0.9662759230768587,
+        "net_ns": {
+          "affine_R0": 3844812342,
+          "affine_R1": 3712915999,
+          "affine_R2": 3207109048,
+          "corridor": 121060451,
+          "emit": 23193210,
+          "matrix": 101680091,
+          "pre_u": 4478500345,
+          "prep": 281550851,
+          "retrieve": 3510397,
+          "scatter": 472232615
+        },
+        "net_s": {
+          "affine_R0": 3.844812342,
+          "affine_R1": 3.712915999,
+          "affine_R2": 3.207109048,
+          "corridor": 0.121060451,
+          "emit": 0.02319321,
+          "matrix": 0.101680091,
+          "pre_u": 4.478500345,
+          "prep": 0.281550851,
+          "retrieve": 0.003510397,
+          "scatter": 0.472232615
+        },
+        "residual_ns": 567022738,
+        "total_ns": 16813588087
+      },
+      "pack": {
+        "calls": {
+          "affine_R0": 1218,
+          "affine_R1": 1189,
+          "affine_R2": 841,
+          "align": 3654,
+          "arrays": 60,
+          "chosen": 120,
+          "corridor": 1218,
+          "feature_score": 1218,
+          "features": 1218,
+          "fill": 497,
+          "matrix": 1218,
+          "medoid": 69,
+          "nominate": 120,
+          "pairmap": 1218,
+          "pre_u": 1218,
+          "prep": 60,
+          "retrieve": 60,
+          "scatter": 2030,
+          "views": 1218
+        },
+        "cells": {
+          "affine_R0": 13365638,
+          "affine_R1": 12927761,
+          "affine_R2": 10561441
+        },
+        "coverage": 0.9836291879854905,
+        "net_ns": {
+          "affine_R0": 84814168,
+          "affine_R1": 85309912,
+          "affine_R2": 70191201,
+          "align": 293990097,
+          "arrays": 2212647,
+          "chosen": 2240251,
+          "corridor": 28718333,
+          "feature_score": 8571105,
+          "features": 252900200,
+          "fill": 234829742,
+          "matrix": 3141090,
+          "medoid": 1673240847,
+          "nominate": 364372499,
+          "pairmap": 14810343,
+          "pre_u": 447246808,
+          "prep": 339512729,
+          "retrieve": 3202041,
+          "scatter": 10666583,
+          "views": 31454963
+        },
+        "net_s": {
+          "affine_R0": 0.084814168,
+          "affine_R1": 0.085309912,
+          "affine_R2": 0.070191201,
+          "align": 0.293990097,
+          "arrays": 0.002212647,
+          "chosen": 0.002240251,
+          "corridor": 0.028718333,
+          "feature_score": 0.008571105,
+          "features": 0.2529002,
+          "fill": 0.234829742,
+          "matrix": 0.00314109,
+          "medoid": 1.673240847,
+          "nominate": 0.364372499,
+          "pairmap": 0.014810343,
+          "pre_u": 0.447246808,
+          "prep": 0.339512729,
+          "retrieve": 0.003202041,
+          "scatter": 0.010666583,
+          "views": 0.031454963
+        },
+        "residual_ns": 65764666,
+        "total_ns": 4017190225
+      }
+    }
+  },
+  "instrumented": "d669a9cc81ec3f005205c4c66b1023366ff1c4ba098b7fac20c25983ff42307c",
+  "library": "fb79a36b2b35cb9a53e9a574af99046a5537c2e7894339f40f91f8bc1082f7b1",
+  "reuse": {
+    "files_matching_A": 180,
+    "mode1": 200844,
+    "reuse_q": true,
+    "stages": {
+      "classify": {
+        "calls": {
+          "affine_R0": 70773,
+          "affine_R1": 69152,
+          "affine_R2": 54017,
+          "corridor": 70773,
+          "emit": 70773,
+          "matrix": 70773,
+          "pre_u": 19728,
+          "prep": 60,
+          "retrieve": 60,
+          "scatter": 123169
+        },
+        "cells": {
+          "affine_R0": 603032992,
+          "affine_R1": 584487916,
+          "affine_R2": 502256327
+        },
+        "coverage": 0.965700222052878,
+        "net_ns": {
+          "affine_R0": 4065462773,
+          "affine_R1": 3942823149,
+          "affine_R2": 3389738624,
+          "corridor": 124681729,
+          "emit": 26480330,
+          "matrix": 102833988,
+          "pre_u": 4542361698,
+          "prep": 278180994,
+          "retrieve": 3747325,
+          "scatter": 460899762
+        },
+        "net_s": {
+          "affine_R0": 4.065462773,
+          "affine_R1": 3.942823149,
+          "affine_R2": 3.389738624,
+          "corridor": 0.124681729,
+          "emit": 0.02648033,
+          "matrix": 0.102833988,
+          "pre_u": 4.542361698,
+          "prep": 0.278180994,
+          "retrieve": 0.003747325,
+          "scatter": 0.460899762
+        },
+        "residual_ns": 601576495,
+        "total_ns": 17538786867
+      },
+      "pack": {
+        "calls": {
+          "affine_R0": 1218,
+          "affine_R1": 1189,
+          "affine_R2": 841,
+          "align": 3654,
+          "arrays": 60,
+          "chosen": 120,
+          "corridor": 1218,
+          "feature_score": 1218,
+          "features": 1218,
+          "fill": 497,
+          "matrix": 1218,
+          "medoid": 69,
+          "nominate": 120,
+          "pairmap": 1218,
+          "pre_u": 1218,
+          "retrieve": 60,
+          "scatter": 2030,
+          "views": 1218
+        },
+        "cells": {
+          "affine_R0": 13365638,
+          "affine_R1": 12927761,
+          "affine_R2": 10561441
+        },
+        "coverage": 0.9819299963273347,
+        "net_ns": {
+          "affine_R0": 91040412,
+          "affine_R1": 92429971,
+          "affine_R2": 76284417,
+          "align": 313004066,
+          "arrays": 2328908,
+          "chosen": 2479927,
+          "corridor": 22241186,
+          "feature_score": 9288695,
+          "features": 270440883,
+          "fill": 244559650,
+          "matrix": 3314629,
+          "medoid": 1772887593,
+          "nominate": 462396321,
+          "pairmap": 15470273,
+          "pre_u": 473464259,
+          "retrieve": 5770445,
+          "scatter": 11261051,
+          "views": 33526598
+        },
+        "net_s": {
+          "affine_R0": 0.091040412,
+          "affine_R1": 0.092429971,
+          "affine_R2": 0.076284417,
+          "align": 0.313004066,
+          "arrays": 0.002328908,
+          "chosen": 0.002479927,
+          "corridor": 0.022241186,
+          "feature_score": 0.009288695,
+          "features": 0.270440883,
+          "fill": 0.24455965,
+          "matrix": 0.003314629,
+          "medoid": 1.772887593,
+          "nominate": 0.462396321,
+          "pairmap": 0.015470273,
+          "pre_u": 0.473464259,
+          "retrieve": 0.005770445,
+          "scatter": 0.011261051,
+          "views": 0.033526598
+        },
+        "residual_ns": 71810185,
+        "total_ns": 3973999469
+      }
+    }
+  }
+}

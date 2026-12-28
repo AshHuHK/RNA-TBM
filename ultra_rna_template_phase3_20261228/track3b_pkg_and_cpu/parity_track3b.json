@@ -1,0 +1,1514 @@
+{
+  "adversarial": {
+    "count": 39,
+    "native": [
+      "mode0_empty_1_15_16_17_31_32_33",
+      "empty",
+      "both_empty",
+      "score_one",
+      "just_above_one",
+      "half_even_down",
+      "half_even_up",
+      "overlap",
+      "equal_block_ties",
+      "tie_horizontal",
+      "scatter_repeat_18A",
+      "fixed",
+      "no_valid_edges",
+      "missing_C1",
+      "zero_edge",
+      "N",
+      "duplicate_PDB",
+      "duplicate_UID",
+      "retrieval_tie",
+      "19/20",
+      "one_usable",
+      "all_high",
+      "all_empty",
+      "gap_only",
+      "20_of_25"
+    ],
+    "passed": true,
+    "phase1": {
+      "checks": [
+        "N_mismatch",
+        "repeated_scatter",
+        "missing_C1",
+        "empty_edges",
+        "fixed_point",
+        "stable_tie",
+        "duplicate_PDB",
+        "duplicate_UID",
+        "19_of_20",
+        "one_usable",
+        "no_alignment",
+        "all_high",
+        "empty_pool",
+        "lazy_20_of_25"
+      ],
+      "counters": {
+        "calls": 4,
+        "first": 2,
+        "fixed": 2,
+        "no_edges": 1,
+        "no_first": 1
+      },
+      "passed": true
+    }
+  },
+  "bad": 0,
+  "byte_checks": {
+    "m4B": {
+      "bad": 0,
+      "details": {
+        "evidence/components": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 212319,
+          "files": 60
+        },
+        "evidence/decision": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/eligible_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 83903,
+          "files": 60
+        },
+        "evidence/feature_values": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 18270,
+          "files": 60
+        },
+        "evidence/four_maps": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 421728,
+          "files": 60
+        },
+        "evidence/n_aligned": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/n_direct": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/n_match": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/n_usable": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/nominated_rank": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/nominated_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/nominated_tier": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/pair_map": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 5935951,
+          "files": 60
+        },
+        "evidence/raw_cos": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 105432,
+          "files": 60
+        },
+        "evidence/reasons": {
+          "bad": 0,
+          "dtype": "<u2",
+          "elements": 770400,
+          "files": 60
+        },
+        "evidence/retrieval": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/retrieval_rank": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/retrieval_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/scores": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/selected_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 497,
+          "files": 60
+        },
+        "evidence/tier": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 70773,
+          "files": 60
+        },
+        "output/align_conf": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/align_coverage": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/atom_mask": {
+          "bad": 0,
+          "dtype": "|b1",
+          "elements": 173596,
+          "files": 60
+        },
+        "output/coords": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 520788,
+          "files": 60
+        },
+        "output/cos_conf": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/coverage": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/frame_axes": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 390591,
+          "files": 60
+        },
+        "output/frame_mask": {
+          "bad": 0,
+          "dtype": "|b1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/frame_origin": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 130197,
+          "files": 60
+        },
+        "output/frame_source": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/map_support": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/mapped_mask": {
+          "bad": 0,
+          "dtype": "|b1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/seq_id": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/t3_score": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/template_aatype": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/template_index": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 43399,
+          "files": 60
+        }
+      },
+      "elements": 9754681,
+      "fields": 37,
+      "files": 180,
+      "ledgers": 60,
+      "run": "e1a72454b05f4042a4a87b1e1d79b8d2"
+    },
+    "m4C": {
+      "bad": 0,
+      "details": {
+        "output/feature_values": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 18000,
+          "files": 60
+        },
+        "output/four_maps": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 412720,
+          "files": 60
+        },
+        "output/nominated_rank": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1200,
+          "files": 60
+        },
+        "output/nominated_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1200,
+          "files": 60
+        },
+        "output/nominated_tier": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 1200,
+          "files": 60
+        },
+        "output/raw_cos": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 103180,
+          "files": 60
+        },
+        "output/retrieval_rank": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1200,
+          "files": 60
+        },
+        "output/scores": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 1200,
+          "files": 60
+        },
+        "output/selected_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 480,
+          "files": 60
+        }
+      },
+      "elements": 540380,
+      "fields": 9,
+      "files": 60,
+      "ledgers": 0,
+      "run": "2dae0ba7ddb6472f901aa7c2060c1968"
+    },
+    "p1B": {
+      "bad": 0,
+      "details": {
+        "evidence/components": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 212319,
+          "files": 60
+        },
+        "evidence/decision": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/eligible_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 83903,
+          "files": 60
+        },
+        "evidence/feature_values": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 18270,
+          "files": 60
+        },
+        "evidence/four_maps": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 421728,
+          "files": 60
+        },
+        "evidence/n_aligned": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/n_direct": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/n_match": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/n_usable": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/nominated_rank": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/nominated_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/nominated_tier": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/pair_map": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 5935951,
+          "files": 60
+        },
+        "evidence/raw_cos": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 105432,
+          "files": 60
+        },
+        "evidence/reasons": {
+          "bad": 0,
+          "dtype": "<u2",
+          "elements": 770400,
+          "files": 60
+        },
+        "evidence/retrieval": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/retrieval_rank": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/retrieval_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/scores": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/selected_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 497,
+          "files": 60
+        },
+        "evidence/tier": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 70773,
+          "files": 60
+        },
+        "output/align_conf": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/align_coverage": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/atom_mask": {
+          "bad": 0,
+          "dtype": "|b1",
+          "elements": 173596,
+          "files": 60
+        },
+        "output/coords": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 520788,
+          "files": 60
+        },
+        "output/cos_conf": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/coverage": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/frame_axes": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 390591,
+          "files": 60
+        },
+        "output/frame_mask": {
+          "bad": 0,
+          "dtype": "|b1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/frame_origin": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 130197,
+          "files": 60
+        },
+        "output/frame_source": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/map_support": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/mapped_mask": {
+          "bad": 0,
+          "dtype": "|b1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/seq_id": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/t3_score": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/template_aatype": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/template_index": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 43399,
+          "files": 60
+        }
+      },
+      "elements": 9754681,
+      "fields": 37,
+      "files": 180,
+      "ledgers": 60,
+      "run": "b31debc1a4f54e599f866a5e1669fc66"
+    },
+    "p1C": {
+      "bad": 0,
+      "details": {
+        "output/feature_values": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 18000,
+          "files": 60
+        },
+        "output/four_maps": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 412720,
+          "files": 60
+        },
+        "output/nominated_rank": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1200,
+          "files": 60
+        },
+        "output/nominated_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1200,
+          "files": 60
+        },
+        "output/nominated_tier": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 1200,
+          "files": 60
+        },
+        "output/raw_cos": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 103180,
+          "files": 60
+        },
+        "output/retrieval_rank": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1200,
+          "files": 60
+        },
+        "output/scores": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 1200,
+          "files": 60
+        },
+        "output/selected_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 480,
+          "files": 60
+        }
+      },
+      "elements": 540380,
+      "fields": 9,
+      "files": 60,
+      "ledgers": 0,
+      "run": "7375c77d7ce74d799dfa795295d7861d"
+    },
+    "p4B": {
+      "bad": 0,
+      "details": {
+        "evidence/components": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 212319,
+          "files": 60
+        },
+        "evidence/decision": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/eligible_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 83903,
+          "files": 60
+        },
+        "evidence/feature_values": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 18270,
+          "files": 60
+        },
+        "evidence/four_maps": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 421728,
+          "files": 60
+        },
+        "evidence/n_aligned": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/n_direct": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/n_match": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/n_usable": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/nominated_rank": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/nominated_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/nominated_tier": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/pair_map": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 5935951,
+          "files": 60
+        },
+        "evidence/raw_cos": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 105432,
+          "files": 60
+        },
+        "evidence/reasons": {
+          "bad": 0,
+          "dtype": "<u2",
+          "elements": 770400,
+          "files": 60
+        },
+        "evidence/retrieval": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/retrieval_rank": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/retrieval_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 70773,
+          "files": 60
+        },
+        "evidence/scores": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 1218,
+          "files": 60
+        },
+        "evidence/selected_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 497,
+          "files": 60
+        },
+        "evidence/tier": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 70773,
+          "files": 60
+        },
+        "output/align_conf": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/align_coverage": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/atom_mask": {
+          "bad": 0,
+          "dtype": "|b1",
+          "elements": 173596,
+          "files": 60
+        },
+        "output/coords": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 520788,
+          "files": 60
+        },
+        "output/cos_conf": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/coverage": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/frame_axes": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 390591,
+          "files": 60
+        },
+        "output/frame_mask": {
+          "bad": 0,
+          "dtype": "|b1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/frame_origin": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 130197,
+          "files": 60
+        },
+        "output/frame_source": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/map_support": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/mapped_mask": {
+          "bad": 0,
+          "dtype": "|b1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/seq_id": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/t3_score": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 497,
+          "files": 60
+        },
+        "output/template_aatype": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 43399,
+          "files": 60
+        },
+        "output/template_index": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 43399,
+          "files": 60
+        }
+      },
+      "elements": 9754681,
+      "fields": 37,
+      "files": 180,
+      "ledgers": 60,
+      "run": "5dd5114a9b80466d950340bd10794a23"
+    },
+    "p4C": {
+      "bad": 0,
+      "details": {
+        "output/feature_values": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 18000,
+          "files": 60
+        },
+        "output/four_maps": {
+          "bad": 0,
+          "dtype": "<i2",
+          "elements": 412720,
+          "files": 60
+        },
+        "output/nominated_rank": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1200,
+          "files": 60
+        },
+        "output/nominated_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1200,
+          "files": 60
+        },
+        "output/nominated_tier": {
+          "bad": 0,
+          "dtype": "|u1",
+          "elements": 1200,
+          "files": 60
+        },
+        "output/raw_cos": {
+          "bad": 0,
+          "dtype": "<f4",
+          "elements": 103180,
+          "files": 60
+        },
+        "output/retrieval_rank": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 1200,
+          "files": 60
+        },
+        "output/scores": {
+          "bad": 0,
+          "dtype": "<f8",
+          "elements": 1200,
+          "files": 60
+        },
+        "output/selected_rows": {
+          "bad": 0,
+          "dtype": "<i4",
+          "elements": 480,
+          "files": 60
+        }
+      },
+      "elements": 540380,
+      "fields": 9,
+      "files": 60,
+      "ledgers": 0,
+      "run": "207b7f4a6e3e4e43a456ddbf037af2ad"
+    }
+  },
+  "default_cache": true,
+  "files_checked": 13104,
+  "package_pass": true,
+  "passed": true,
+  "profile_coverage": [
+    0.9662759230768587,
+    0.9836291879854905,
+    0.965700222052878,
+    0.9819299963273347
+  ],
+  "pss_max_kib": 3577989,
+  "rfam": {
+    "dev240": {
+      "byte_equal": true,
+      "cli": [
+        17.87363937869668,
+        17.2124359048903,
+        17.115546733140945
+      ],
+      "direct": [
+        16.146575767546892,
+        16.10207513347268,
+        16.30659407004714
+      ],
+      "empty": 172,
+      "hashes": {
+        "canonical.json": "3d2200e53670619b6aa04ffd485ef0ff3a7ee4953e17e2d61aca13f4a9e79a6e",
+        "hit17.tsv": "dec62058aecb5cb98c4b863147ddb85115e9ed60d78f431093f8b62c2fb8717b",
+        "projection.json": "7ba43c53930eb7fa75414498a9a3ca658ff497198c8a55a157828bc21704432d"
+      },
+      "projected_sha256": "835dff888588f66c5e5de7f19763b6b727fb9ff3038e3edb20d720c09d4a97aa",
+      "ratio": 1.068957619574723,
+      "ratio_of_medians": 1.0660115279355815,
+      "ratios": [
+        1.1069616020147768,
+        1.068957619574723,
+        1.0496089287326857
+      ]
+    },
+    "dev60": {
+      "byte_equal": true,
+      "cli": [
+        12.511173322796822
+      ],
+      "direct": [
+        11.949029181152582
+      ],
+      "empty": 35,
+      "hashes": {
+        "canonical.json": "82d0b5b1a027fe708bfba235f78c6ed96cf83bd1895681d15842012194318bee",
+        "hit17.tsv": "4990afa016a8209ceef4764cc2b4ce4aeef7cff3acbe4983ad06bec23af16ea8",
+        "projection.json": "a02677d03f7e6a8da12d29cb5d5a9b6d1d4247f0beb63bf6c73865002202be67"
+      },
+      "projected_sha256": "73c60b4a12f013f150a6437634da5b1a425af90379e00ab7b1d8be4cd2c9dd93",
+      "ratio": 1.047045172718376,
+      "ratio_of_medians": 1.047045172718376,
+      "ratios": [
+        1.047045172718376
+      ]
+    },
+    "passed": true
+  },
+  "rss_peak_upper_kib": 15286620,
+  "search_metrics": {
+    "m4B": {
+      "avoided_per_cold_s": 2.1564975678920746,
+      "base": "P",
+      "break_even_batches": 7,
+      "candidate": "M",
+      "cold_base_s": 10.685183312743902,
+      "cold_pass": true,
+      "cold_pss_kib": [
+        2044878,
+        1709629
+      ],
+      "cold_ratios": [
+        0.7552200537485856,
+        0.7981787017804286,
+        0.7984253420537134
+      ],
+      "cold_rss_kib": [
+        7797440,
+        5403832
+      ],
+      "cold_speedup": 1.2528522720155097,
+      "cold_test_s": 8.528685744851828,
+      "cold_time_ratio": 0.7981787017804286,
+      "first_touch_s": 0.32559454441070557,
+      "hot_pass": true,
+      "hot_wins": 1,
+      "key_p50_ratio": 1.0319614812497924,
+      "key_p95_base_s": 1.0001095520332464,
+      "key_p95_ratio": 1.014703394687604,
+      "key_p95_test_s": 1.0148145575076342,
+      "keys_n": 300,
+      "mmap_s": 0.0024829916656017303,
+      "n_cold": 3,
+      "paired_warm_ratio": 1.0026119000553615,
+      "passed": true,
+      "tag": "m4B",
+      "total_s": 1.650318704545498,
+      "verify_s": 1.152929451316595,
+      "warm_base_s": 5.151754420250654,
+      "warm_n": 5,
+      "warm_ratio": 1.0060201268676994,
+      "warm_ratios": [
+        1.0135503387327798,
+        1.0024723855850968,
+        1.0026119000553615,
+        1.0271276184474079,
+        0.9966429428344542
+      ],
+      "warm_test_s": 5.182768635451794
+    },
+    "m4C": {
+      "avoided_per_cold_s": 2.2848538011312485,
+      "base": "P",
+      "break_even_batches": 7,
+      "candidate": "M",
+      "cold_base_s": 7.0281341299414635,
+      "cold_pass": true,
+      "cold_pss_kib": [
+        2063786,
+        1732916
+      ],
+      "cold_ratios": [
+        0.7240834992088601,
+        0.5925376028704805,
+        0.6560037204709858
+      ],
+      "cold_rss_kib": [
+        7866200,
+        3110020
+      ],
+      "cold_speedup": 1.5243815984489202,
+      "cold_test_s": 4.35723489895463,
+      "cold_time_ratio": 0.6560037204709858,
+      "first_touch_s": 0.2872513048350811,
+      "hot_pass": true,
+      "hot_wins": 2,
+      "key_p50_ratio": 1.025341180218061,
+      "key_p95_base_s": 0.20852024480700496,
+      "key_p95_ratio": 1.00968915926253,
+      "key_p95_test_s": 0.21054063066840173,
+      "keys_n": 300,
+      "mmap_s": 0.002226557582616806,
+      "n_cold": 3,
+      "paired_warm_ratio": 1.0116040433032438,
+      "passed": true,
+      "tag": "m4C",
+      "total_s": 1.3847324550151825,
+      "verify_s": 0.9215836487710476,
+      "warm_base_s": 1.42106843739748,
+      "warm_n": 5,
+      "warm_ratio": 1.0065726527671253,
+      "warm_ratios": [
+        0.9966542317519256,
+        1.0116040433032438,
+        1.0627595739982916,
+        1.028715038365292,
+        0.998956418974668
+      ],
+      "warm_test_s": 1.430408626794815
+    },
+    "p1B": {
+      "base": "D",
+      "candidate": "P",
+      "cold_base_s": 27.25076760724187,
+      "cold_pss_kib": [
+        1874778,
+        1874006
+      ],
+      "cold_ratios": [
+        1.0218636622081894,
+        0.9922289193582047,
+        1.0579160095399245
+      ],
+      "cold_rss_kib": [
+        1886240,
+        1885484
+      ],
+      "cold_speedup": 0.9786041298690049,
+      "cold_test_s": 27.43053825944662,
+      "cold_time_ratio": 1.0218636622081894,
+      "hot_pass": true,
+      "hot_wins": 2,
+      "key_p50_ratio": 0.9530031212192231,
+      "key_p95_base_s": 1.2001682393252853,
+      "key_p95_ratio": 0.9664644650547078,
+      "key_p95_test_s": 1.1599199553951625,
+      "keys_n": 300,
+      "n_cold": 3,
+      "paired_warm_ratio": 1.0103529309110972,
+      "passed": true,
+      "tag": "p1B",
+      "warm_base_s": 22.343615375459194,
+      "warm_n": 5,
+      "warm_ratio": 1.0005760904490124,
+      "warm_ratios": [
+        1.015777188988916,
+        0.9114129449577717,
+        0.9353103940354172,
+        1.0103529309110972,
+        1.0119329114446363
+      ],
+      "warm_test_s": 22.356487318873405
+    },
+    "p1C": {
+      "base": "D",
+      "candidate": "P",
+      "cold_base_s": 9.058118008077145,
+      "cold_pss_kib": [
+        1915815,
+        1914703
+      ],
+      "cold_ratios": [
+        1.0173163679880153,
+        1.0619180077958623,
+        0.9797296221171425
+      ],
+      "cold_rss_kib": [
+        1927128,
+        1925976
+      ],
+      "cold_speedup": 0.9829783845685461,
+      "cold_test_s": 9.340923216193914,
+      "cold_time_ratio": 1.0173163679880153,
+      "hot_pass": true,
+      "hot_wins": 2,
+      "key_p50_ratio": 0.9777962446874514,
+      "key_p95_base_s": 0.20823488123714926,
+      "key_p95_ratio": 1.0003285255840735,
+      "key_p95_test_s": 0.20830329172313214,
+      "keys_n": 300,
+      "n_cold": 3,
+      "paired_warm_ratio": 1.0033433862398526,
+      "passed": true,
+      "tag": "p1C",
+      "warm_base_s": 3.93025728687644,
+      "warm_n": 5,
+      "warm_ratio": 1.0021656898623383,
+      "warm_ratios": [
+        0.9025996720208292,
+        0.994117979179525,
+        1.0708087345248476,
+        1.0033433862398526,
+        1.0183219865663014
+      ],
+      "warm_test_s": 3.93876900523901
+    },
+    "p4B": {
+      "base": "D",
+      "candidate": "P",
+      "cold_base_s": 10.300904054194689,
+      "cold_pss_kib": [
+        2052697,
+        2047929
+      ],
+      "cold_ratios": [
+        0.9940053549821363,
+        1.125495020567862,
+        0.9988962879346791
+      ],
+      "cold_rss_kib": [
+        7803484,
+        7803848
+      ],
+      "cold_speedup": 1.00110493159165,
+      "cold_test_s": 11.037584222853184,
+      "cold_time_ratio": 0.9988962879346791,
+      "hot_pass": true,
+      "hot_wins": 4,
+      "key_p50_ratio": 1.0275833127548013,
+      "key_p95_base_s": 0.9788836266845466,
+      "key_p95_ratio": 1.0013433157601257,
+      "key_p95_test_s": 0.9801985764876009,
+      "keys_n": 300,
+      "n_cold": 3,
+      "paired_warm_ratio": 0.9936026868827141,
+      "passed": true,
+      "tag": "p4B",
+      "warm_base_s": 5.024381976574659,
+      "warm_n": 5,
+      "warm_ratio": 0.9904366700872449,
+      "warm_ratios": [
+        0.9936026868827141,
+        1.0121679489165116,
+        0.9999170622427338,
+        0.9777042374735688,
+        0.9805064171972654
+      ],
+      "warm_test_s": 4.976332154124975
+    },
+    "p4C": {
+      "base": "D",
+      "candidate": "P",
+      "cold_base_s": 6.699548702687025,
+      "cold_pss_kib": [
+        2063281,
+        2064535
+      ],
+      "cold_ratios": [
+        1.0325813444085108,
+        0.984913602772509,
+        1.0253425049790093
+      ],
+      "cold_rss_kib": [
+        7867612,
+        7867800
+      ],
+      "cold_speedup": 0.9752838638250658,
+      "cold_test_s": 6.8693320490419865,
+      "cold_time_ratio": 1.0253425049790093,
+      "hot_pass": true,
+      "hot_wins": 0,
+      "key_p50_ratio": 0.9985915453717454,
+      "key_p95_base_s": 0.212217222340405,
+      "key_p95_ratio": 1.0047123695897755,
+      "key_p95_test_s": 0.21321726832538856,
+      "keys_n": 300,
+      "n_cold": 3,
+      "paired_warm_ratio": 1.0283950970523017,
+      "passed": true,
+      "tag": "p4C",
+      "warm_base_s": 1.4086823910474777,
+      "warm_n": 5,
+      "warm_ratio": 1.028538809537095,
+      "warm_ratios": [
+        1.012577294723678,
+        1.006437056456693,
+        1.0990748427116128,
+        1.0342139975022642,
+        1.0283950970523017
+      ],
+      "warm_test_s": 1.4488845095038414
+    },
+    "s1B": {
+      "all_six_pass": true,
+      "base": "P",
+      "by_key": {
+        "2LJJ_A": {
+          "base_s": 5.2056305184960365,
+          "index": 4,
+          "median_ratio": 0.6374640635146764,
+          "mmap_s": 3.3418724685907364,
+          "ratios": [
+            0.6543511907003935,
+            0.6015133283564716,
+            0.6374640635146764
+          ]
+        },
+        "4JRC_B": {
+          "base_s": 5.136844631284475,
+          "index": 22,
+          "median_ratio": 0.5709231856609285,
+          "mmap_s": 3.192200545221567,
+          "ratios": [
+            0.5160992629553831,
+            0.5709231856609285,
+            0.6572175288076227
+          ]
+        },
+        "5FW3_A": {
+          "base_s": 5.754345189779997,
+          "index": 36,
+          "median_ratio": 0.6171210261025842,
+          "mmap_s": 3.623122401535511,
+          "ratios": [
+            0.6637159105039423,
+            0.6171210261025842,
+            0.6083691482654133
+          ]
+        },
+        "5XY3_4": {
+          "base_s": 5.333846069872379,
+          "index": 55,
+          "median_ratio": 0.7383351153202448,
+          "mmap_s": 4.157097224146128,
+          "ratios": [
+            0.6558269446494454,
+            0.7793808013371472,
+            0.7383351153202448
+          ]
+        },
+        "6ND4_2": {
+          "base_s": 5.998200140893459,
+          "index": 52,
+          "median_ratio": 0.6877569612269532,
+          "mmap_s": 4.125303901731968,
+          "ratios": [
+            0.6982199852101023,
+            0.6877569612269532,
+            0.6175146469073622
+          ]
+        },
+        "6Z1P_Aa": {
+          "base_s": 5.968330189585686,
+          "index": 58,
+          "median_ratio": 0.6076937792860981,
+          "mmap_s": 3.807988289743662,
+          "ratios": [
+            0.6076937792860981,
+            0.7217331957832428,
+            0.5791037315833754
+          ]
+        }
+      },
+      "candidate": "M",
+      "cold_base_s": 5.708966052159667,
+      "cold_pss_kib": [
+        1833620.5,
+        1489140.0
+      ],
+      "cold_ratios": [
+        0.6543511907003935,
+        0.5160992629553831,
+        0.6637159105039423,
+        0.6982199852101023,
+        0.6558269446494454,
+        0.6076937792860981,
+        0.6015133283564716,
+        0.5709231856609285,
+        0.6171210261025842,
+        0.6877569612269532,
+        0.7793808013371472,
+        0.7217331957832428,
+        0.6374640635146764,
+        0.6572175288076227,
+        0.6083691482654133,
+        0.6175146469073622,
+        0.7383351153202448,
+        0.5791037315833754
+      ],
+      "cold_rss_kib": [
+        1844956.0,
+        1500512.0
+      ],
+      "cold_speedup": 1.548473612794652,
+      "cold_test_s": 3.5459447223693132,
+      "cold_time_ratio": 0.645907627107535,
+      "first_touch_s": 0.285155626013875,
+      "median_of_six": 0.6272925448086304,
+      "mmap_s": 0.0022143125534057617,
+      "n_cold": 18,
+      "passed": true,
+      "tag": "s1B",
+      "total_s": 1.4048244580626488,
+      "verify_s": 0.948418628424406
+    },
+    "s1C": {
+      "all_six_pass": true,
+      "base": "P",
+      "by_key": {
+        "2LJJ_A": {
+          "base_s": 5.267706912010908,
+          "index": 4,
+          "median_ratio": 0.615475756936611,
+          "mmap_s": 3.2566815093159676,
+          "ratios": [
+            0.5800398673075925,
+            0.679858414817584,
+            0.615475756936611
+          ]
+        },
+        "4JRC_B": {
+          "base_s": 5.516081087291241,
+          "index": 22,
+          "median_ratio": 0.5663678405605174,
+          "mmap_s": 3.4647602662444115,
+          "ratios": [
+            0.5312359324830693,
+            0.5663678405605174,
+            0.6436819528509716
+          ]
+        },
+        "5FW3_A": {
+          "base_s": 5.4210823848843575,
+          "index": 36,
+          "median_ratio": 0.5752538208689751,
+          "mmap_s": 3.1367831975221634,
+          "ratios": [
+            0.6515309443129821,
+            0.5752538208689751,
+            0.5221072037099873
+          ]
+        },
+        "5XY3_4": {
+          "base_s": 5.499512862414122,
+          "index": 55,
+          "median_ratio": 0.5981651057303297,
+          "mmap_s": 3.3108821772038937,
+          "ratios": [
+            0.5981651057303297,
+            0.5761214363242132,
+            0.7228202546979166
+          ]
+        },
+        "6ND4_2": {
+          "base_s": 5.3196028135716915,
+          "index": 52,
+          "median_ratio": 0.5629104183278549,
+          "mmap_s": 2.994459845125675,
+          "ratios": [
+            0.584535267756105,
+            0.520813357470559,
+            0.5629104183278549
+          ]
+        },
+        "6Z1P_Aa": {
+          "base_s": 5.68766601011157,
+          "index": 58,
+          "median_ratio": 0.5654186994871202,
+          "mmap_s": 3.267800446599722,
+          "ratios": [
+            0.5555756957751351,
+            0.5654186994871202,
+            0.5745415502229217
+          ]
+        }
+      },
+      "candidate": "M",
+      "cold_base_s": 5.4602976236492395,
+      "cold_pss_kib": [
+        1835641.5,
+        1491444.5
+      ],
+      "cold_ratios": [
+        0.5800398673075925,
+        0.5312359324830693,
+        0.6515309443129821,
+        0.584535267756105,
+        0.5981651057303297,
+        0.5555756957751351,
+        0.679858414817584,
+        0.5663678405605174,
+        0.5752538208689751,
+        0.520813357470559,
+        0.5761214363242132,
+        0.5654186994871202,
+        0.615475756936611,
+        0.6436819528509716,
+        0.5221072037099873,
+        0.5629104183278549,
+        0.7228202546979166,
+        0.5745415502229217
+      ],
+      "cold_rss_kib": [
+        1846928.0,
+        1502818.0
+      ],
+      "cold_speedup": 1.7370541212971795,
+      "cold_test_s": 3.2083254233002663,
+      "cold_time_ratio": 0.5756876285965942,
+      "first_touch_s": 0.2873824369162321,
+      "median_of_six": 0.5708108307147463,
+      "mmap_s": 0.0023023411631584167,
+      "n_cold": 18,
+      "passed": true,
+      "tag": "s1C",
+      "total_s": 1.5255184844136238,
+      "verify_s": 1.0563403330743313
+    }
+  },
+  "trials": 180
+}

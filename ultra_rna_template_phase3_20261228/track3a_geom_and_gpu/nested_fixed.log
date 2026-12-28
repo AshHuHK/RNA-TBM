@@ -1,0 +1,2 @@
+2026-12-28T16:24:44.781328+00:00 cpu4 1.26.4 {'tolist': False, 'record': False, 'slice': False, 'np_array': False, 'object': False}
+2026-12-28T16:24:45.053553+00:00 cuda 1.26.4 {'tolist': False, 'record': False, 'slice': False, 'np_array': False, 'object': False}

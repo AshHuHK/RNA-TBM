@@ -1,0 +1,34 @@
+PHASE3_FROZEN_MANIFEST.json: OK
+PHASE3_FROZEN_INPUTS.sha256: OK
+/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_rna_tpl_m2_20261225/step1_pool_and_t3/rfam/Rfam.cm: OK
+/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_rna_tpl_m2_20261225/step1_pool_and_t3/rfam/Rfam.cm.i1f: OK
+/inspire/ssd/project/sais-bio/public/xiangwenkai/anaconda3/envs/RF2NA/bin/cmalign: OK
+/inspire/ssd/project/sais-bio/public/xiangwenkai/anaconda3/envs/RF2NA/bin/cmfetch: OK
+/inspire/ssd/project/sais-bio/public/xiangwenkai/anaconda3/envs/RF2NA/bin/cmscan: OK
+/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase1_exec/audit/PHASE1_FROZEN_MANIFEST.json: OK
+/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase1_exec/audit/affine_ref.so: OK
+/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase1_exec/audit/frozen_inputs/dev2171_rfam_pp.json: OK
+/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase1_exec/audit/frozen_inputs/dev60_manifest.json: OK
+/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase1_exec/audit/frozen_inputs/mode2_panel_12x8199.npz: OK
+/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase1_exec/track2_cuda_affine/libavx512.so: OK
+/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase2_exec/audit/AGY_INDEPENDENT_AUDIT_P2.json: OK
+/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase2_exec/audit/MASTER_PHASE2.sha256: OK
+/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase2_exec/audit/PHASE2_FROZEN_MANIFEST.json: OK
+/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase2_exec/audit/frozen_inputs/dev240_rfam.fa: OK
+/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase2_exec/audit/frozen_inputs/dev60_mode1_panel.npz: OK
+/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase2_exec/audit/frozen_inputs/dev60_rfam.fa: OK
+/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase2_exec/track2a_cuda_v2/libref_v2.so: OK
+/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase2_exec/track2a_cuda_v2/librigid_cpu.so: OK
+/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase2_exec/track2a_cuda_v2/librigid_gpu.so: OK
+/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase2_exec/track2a_cuda_v2/libultra_affine_v2.so: OK
+/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase2_exec/track2b_e2e_and_rfam/pair_c2f_exact.so: OK
+/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase3_discussion/CONVERGENCE_SIGN_OFF.sha256: OK
+/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase3_discussion/PHASE3_FROZEN_SPEC_v1.md: OK
+q_rows (12,) int32 (2, 9035)
+q_buckets (12,) <U9 labels
+q_off (13,) int64 (0, 1780)
+q_coords (1780, 3) float32 (-331.86993, 409.89804)
+q_scales (12,) float32 (0.008485326, 11.111111)
+tpl_rows (8199,) int32 (2, 12831)
+tpl_off (8200,) int64 (0, 539098)
+tpl_coords (539098, 3) float32 (-332.46274, 414.8673)

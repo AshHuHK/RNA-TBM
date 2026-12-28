@@ -1,0 +1,20 @@
+{
+  "bad_sha_rejected": true,
+  "hashes": {
+    "best_tm": "21257bb1388b7009a9c20a03cef1ba1d2c0f2a916b914ebf8a2e6fdd524a9ff6",
+    "cuts": "760efc2aa47e2fb1341cbd4b85d77597de00e0153ab05618ebdd289a8e69b382",
+    "order": "af8a44699e0fe2cbe8fcb03e513ef95500dcd533abce01646342d7d2d5dbc5d4",
+    "paths": "bb19dd8147044bd7497b09dc9c5a41c318d890c7200d23b33c5bc26ca4bc412e",
+    "result": "a42e1616cbb3ff01fe065420f4719ac5300d5e397efbba3fc3f1fbe49cbd1920"
+  },
+  "missing_rejected": true,
+  "modes": [
+    "relative",
+    "explicit_with_auto",
+    "env"
+  ],
+  "no_cuda": true,
+  "rss_kib": 59260,
+  "threads": 4,
+  "verdict": "PASS"
+}

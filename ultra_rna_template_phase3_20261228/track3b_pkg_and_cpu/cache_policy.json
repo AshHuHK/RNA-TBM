@@ -1,0 +1,43 @@
+{
+  "cache_sha256": "ae126a33e2b0ca025674a4e1c55c3e422aeef27745378b0b385e33a4736cfd65",
+  "changed": [
+    "api.py",
+    "cli.py"
+  ],
+  "enable": true,
+  "evidence_sha256": "2053133a25f8c123ee84f892b0a1ba9345c96e4f9558a7b53082fc8449a84917",
+  "measured_modules": {
+    "__init__.py": "6305c0bb7609a74a7c39e154ac7ea5ae9f993eaa86fc71a4707b08739a59c61b",
+    "__main__.py": "79ee6f134c5c5193377cf9b189cbdcc3e2095e49ba9cec310114441c15a917c4",
+    "_infernal.py": "e7cdb596fdce54bec571063d106cb3de0184bbd59009ece4f18dedeabb2fe637",
+    "api.py": "bb34bb2fc9fd54aa940d3095b97f6818998e682e5c42b78431e6ecc900e7fc69",
+    "assets.py": "e0ee4dff87e45a21ba9bf032a79924def2e2635bfabb45b26edfc1aaf7f68313",
+    "cache.py": "83e800f886a3f49f06cdee457b3c935688f0bd21ec98284d65fc8312dd1328ad",
+    "cli.py": "1cadd8ffd8777b2fdbd92805eb3c6ecdf39ecb136e0a10d8423b57163cf7c2cb",
+    "geom3d_engine.py": "feeb674b69850b96f9f97b56cc54f1e9c5089b1e6ed19c3f6c4fde7371eecc22",
+    "geometry.py": "8c857bde882e62547bb2481e882f96c2c43373456bb541b2513dcbe2ad8acd28",
+    "native.py": "ee0d9739ec0ea42965271f5e08b69d1fe0593fed9522d275b6429edb1ee11256",
+    "pool.py": "3c807fcc3e7f4fd051f7bab536a64d22be54d741300055522965109b54e39003",
+    "reference.py": "58c8dab57849c0a8c4beb38d8af373088e548086a56414aa6ef756dc41cdd3f4",
+    "rfam.py": "6a54e73400649fd87f975c92ad03368e1d1f3f13666b1b0955a31a5eb20eafd6",
+    "search.py": "648665c0fc274dcabb6ff311ee8c413d365e3d71077fdf59666056464bc9fb5c",
+    "standard.py": "959b2078fef1f01f8f9f119b68d6a14f7693cb69a68a8f8dfab52dcae83c86a4"
+  },
+  "released_modules": {
+    "__init__.py": "6305c0bb7609a74a7c39e154ac7ea5ae9f993eaa86fc71a4707b08739a59c61b",
+    "__main__.py": "79ee6f134c5c5193377cf9b189cbdcc3e2095e49ba9cec310114441c15a917c4",
+    "_infernal.py": "e7cdb596fdce54bec571063d106cb3de0184bbd59009ece4f18dedeabb2fe637",
+    "api.py": "8199b2f4e60d6cada6959a399aa2438a7fcb6aa1a4485bbf927ba63af3757263",
+    "assets.py": "e0ee4dff87e45a21ba9bf032a79924def2e2635bfabb45b26edfc1aaf7f68313",
+    "cache.py": "83e800f886a3f49f06cdee457b3c935688f0bd21ec98284d65fc8312dd1328ad",
+    "cli.py": "f2720fdc7903e2990c4ef5bf793cc87c5f073076834b11df59f05642c35ba117",
+    "geom3d_engine.py": "feeb674b69850b96f9f97b56cc54f1e9c5089b1e6ed19c3f6c4fde7371eecc22",
+    "geometry.py": "8c857bde882e62547bb2481e882f96c2c43373456bb541b2513dcbe2ad8acd28",
+    "native.py": "ee0d9739ec0ea42965271f5e08b69d1fe0593fed9522d275b6429edb1ee11256",
+    "pool.py": "3c807fcc3e7f4fd051f7bab536a64d22be54d741300055522965109b54e39003",
+    "reference.py": "58c8dab57849c0a8c4beb38d8af373088e548086a56414aa6ef756dc41cdd3f4",
+    "rfam.py": "6a54e73400649fd87f975c92ad03368e1d1f3f13666b1b0955a31a5eb20eafd6",
+    "search.py": "648665c0fc274dcabb6ff311ee8c413d365e3d71077fdf59666056464bc9fb5c",
+    "standard.py": "959b2078fef1f01f8f9f119b68d6a14f7693cb69a68a8f8dfab52dcae83c86a4"
+  }
+}

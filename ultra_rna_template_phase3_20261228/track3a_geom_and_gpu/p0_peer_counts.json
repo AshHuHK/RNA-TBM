@@ -1,0 +1,85 @@
+{
+  "default_change": false,
+  "modes": {
+    "fresh": {
+      "coverage": {
+        "classify": 0.9662759230768587,
+        "pack": 0.9836291879854905
+      },
+      "direct_pack_align": 3654,
+      "mode1": 200844,
+      "totals": {
+        "cells": 1689777235,
+        "classify_matrices": 193942,
+        "fp32_bytes": 6759108940,
+        "pack_path0": 3248
+      },
+      "waves": [
+        {
+          "cells": 603032992,
+          "classify_matrices": 70773,
+          "fp32_bytes": 2412131968,
+          "pack_path0": 1218,
+          "wave": 0
+        },
+        {
+          "cells": 584487916,
+          "classify_matrices": 69152,
+          "fp32_bytes": 2337951664,
+          "pack_path0": 1189,
+          "wave": 1
+        },
+        {
+          "cells": 502256327,
+          "classify_matrices": 54017,
+          "fp32_bytes": 2009025308,
+          "pack_path0": 841,
+          "wave": 2
+        }
+      ]
+    },
+    "reuse": {
+      "coverage": {
+        "classify": 0.965700222052878,
+        "pack": 0.9819299963273347
+      },
+      "direct_pack_align": 3654,
+      "mode1": 200844,
+      "totals": {
+        "cells": 1689777235,
+        "classify_matrices": 193942,
+        "fp32_bytes": 6759108940,
+        "pack_path0": 3248
+      },
+      "waves": [
+        {
+          "cells": 603032992,
+          "classify_matrices": 70773,
+          "fp32_bytes": 2412131968,
+          "pack_path0": 1218,
+          "wave": 0
+        },
+        {
+          "cells": 584487916,
+          "classify_matrices": 69152,
+          "fp32_bytes": 2337951664,
+          "pack_path0": 1189,
+          "wave": 1
+        },
+        {
+          "cells": 502256327,
+          "classify_matrices": 54017,
+          "fp32_bytes": 2009025308,
+          "pack_path0": 841,
+          "wave": 2
+        }
+      ]
+    }
+  },
+  "p1_disposition": "EXPERIMENTAL_ONLY",
+  "p1_execution": "NOT_RUN",
+  "reason": "Joint P0 gates pending, no controlled 1w or 4w GPU experiment in this delivery",
+  "scope": "cross-check of 3B P0 1-worker counters, payload excludes metadata and paths",
+  "source": "../track3b_pkg_and_cpu/profile_classify_pack.json",
+  "source_sha256": "cbf1e9caf6a645b9356eb6bcdb8099040394781d9b184a26bdfa1ad2b7bd19bc"
+}

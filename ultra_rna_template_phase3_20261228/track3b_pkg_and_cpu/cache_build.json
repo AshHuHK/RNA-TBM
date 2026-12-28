@@ -1,0 +1,21 @@
+{
+  "build_s": 12.25009124726057,
+  "bytes": 1319482826,
+  "directory": "/inspire/ssd/project/sais-bio/public/xiangwenkai_zh/work_ultra_rna_template_20261228/phase3_exec/track3b_pkg_and_cpu/mmap_dev",
+  "first_touch_s": 0.3094821274280548,
+  "key": "9d3a87d5cc891add989b41c3db88072c1ebafd3fd1fa01e53c5f7611276679fb",
+  "manifest_sha256": "ae126a33e2b0ca025674a4e1c55c3e422aeef27745378b0b385e33a4736cfd65",
+  "mmap_s": 0.003830987960100174,
+  "payload_digest": "b3d1f9bfc3af2e74a68f79bcbd0ad50c5c2633a09ca82ac444f8334a140b9497",
+  "publish_s": 13.854904346168041,
+  "rows": 7695,
+  "schema": "CacheManifestV1",
+  "source_tables_s": 3.5428726226091385,
+  "table_bytes": {
+    "adj": 72602702,
+    "geom": 580821616,
+    "unit": 661601280
+  },
+  "touch": 26042897,
+  "verify_s": 1.2533891424536705
+}
