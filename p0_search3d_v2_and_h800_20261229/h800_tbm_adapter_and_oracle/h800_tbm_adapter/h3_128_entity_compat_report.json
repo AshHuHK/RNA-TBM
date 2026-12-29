@@ -1,0 +1,1770 @@
+{
+ "build_id": "f7dfffe72180a504ae73164f2cd6c0f4c8e6d47624f61a49132d83af9374af95",
+ "counts": {
+  "bare_bridge_empty": 82,
+  "bare_bridge_positive": 46,
+  "bare_native_empty": 82,
+  "bare_native_positive": 46,
+  "bare_two_anchor_accept": 46,
+  "empty": 82,
+  "empty_augmentation_checks": 92,
+  "entities": 128,
+  "nonempty": 46,
+  "slots": 152,
+  "train_active": 46,
+  "train_draws": 46,
+  "verified_bridge_empty": 82,
+  "verified_bridge_positive": 46,
+  "verified_native_empty": 82,
+  "verified_native_positive": 46,
+  "verified_two_anchor_reject": 46
+ },
+ "entities": [
+  {
+   "K": 0,
+   "L": 11,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "1bmv_5156225884506db8",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 14,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "1rna_e79dc4e090feb481",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 12,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "1elh_a5fb33e72fe63556",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 94,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "1ser_5a7dd0370aa0c8e9",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 12,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "157d_1ebf43bc82c9eaa5",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 10,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "2bbv_baa4a0260b64d5b6",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 49,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "1rmn_415fa461bd67e2fc",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 29,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "1scl_adc5e0ee2c05f122",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 12,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6jvx_cfff94b74c221906",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 55,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6las_003390e3ae5f1faf",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 55,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6lau_003390e3ae5f1faf",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 55,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6lax_596cd6f711f0c7c1",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 55,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6laz_003390e3ae5f1faf",
+   "safe_active": false
+  },
+  {
+   "K": 4,
+   "L": 76,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6tbv_53ff85fa67bb86d7",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 54,
+     "entity": "928873f8fa5dd4362cae231fc869c406964787eca27197c9f026fdb46d97222a",
+     "k": 0,
+     "n": 66
+    }
+   ]
+  },
+  {
+   "K": 4,
+   "L": 76,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6tc3_53ff85fa67bb86d7",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 54,
+     "entity": "31d63a9a546d495c93040d7a6c4504b297539c7ab8565481854eb9ce06bacbdf",
+     "k": 0,
+     "n": 69
+    },
+    {
+     "aid": 54,
+     "entity": "928873f8fa5dd4362cae231fc869c406964787eca27197c9f026fdb46d97222a",
+     "k": 1,
+     "n": 68
+    },
+    {
+     "aid": 54,
+     "entity": "eb3b7b0c79383b6761703320f6c953b25376611e73aee9d0ec7ff2557a296b26",
+     "k": 2,
+     "n": 69
+    }
+   ]
+  },
+  {
+   "K": 4,
+   "L": 77,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6ugg_eb3b7b0c79383b67",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 0,
+     "entity": "928873f8fa5dd4362cae231fc869c406964787eca27197c9f026fdb46d97222a",
+     "k": 0,
+     "n": 67
+    },
+    {
+     "aid": 0,
+     "entity": "31d63a9a546d495c93040d7a6c4504b297539c7ab8565481854eb9ce06bacbdf",
+     "k": 1,
+     "n": 68
+    }
+   ]
+  },
+  {
+   "K": 0,
+   "L": 31,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6ugi_904c3bd3a8aaa4db",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 31,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6ugj_904c3bd3a8aaa4db",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 10,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6uv1_df621175cfd3824b",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 10,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6uv2_b81624eb1cbc1f86",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 10,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6uv3_5f605e1d74ef4b2c",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 10,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6uv4_a67d716529fec454",
+   "safe_active": false
+  },
+  {
+   "K": 2,
+   "L": 58,
+   "active_slots": 2,
+   "bare_active": true,
+   "key": "6prv_bd27ff13ec72e6fc",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 0,
+     "entity": "38fdae0a7850e39c8977dd6be683dc8a2b9da90b0423050ab2e4a42d5cfdb1c3",
+     "k": 0,
+     "n": 51
+    },
+    {
+     "aid": 0,
+     "entity": "00f7a5c40faa0257838abe122c51e2a9cada68e856d2024a6e5119d039103e5a",
+     "k": 1,
+     "n": 51
+    }
+   ]
+  },
+  {
+   "K": 4,
+   "L": 75,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6qdw_76788ab3b4ba8943",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 28,
+     "entity": "4ccdb37e7d835ed4c9c80b085ebcaf36f53c3911829429ebc475b54e2c602487",
+     "k": 0,
+     "n": 51
+    }
+   ]
+  },
+  {
+   "K": 4,
+   "L": 76,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6uz7_8ea80fe01c84a330",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 81,
+     "entity": "31d63a9a546d495c93040d7a6c4504b297539c7ab8565481854eb9ce06bacbdf",
+     "k": 0,
+     "n": 63
+    }
+   ]
+  },
+  {
+   "K": 0,
+   "L": 23,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6jbf_276dd8b0fd20fac9",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 22,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6jbg_fe2ea4491ca8e36c",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 61,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6vbw_b895b313a9586a44",
+   "safe_active": false
+  },
+  {
+   "K": 1,
+   "L": 43,
+   "active_slots": 1,
+   "bare_active": true,
+   "key": "6sy4_26ace48259fb239a",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 2,
+     "entity": "c4dea87dd79cc7a6187812ed5d5947126690238430d6313f4f819fbb202171e4",
+     "k": 0,
+     "n": 28
+    }
+   ]
+  },
+  {
+   "K": 0,
+   "L": 39,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6sy6_67e05bd5b9734310",
+   "safe_active": false
+  },
+  {
+   "K": 4,
+   "L": 77,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6v39_2448f605a1b19865",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 51,
+     "entity": "6ba7a439cd64ee18cba1ef9c31298def30dc87f53e4ced327ac7c475c1c0d7be",
+     "k": 0,
+     "n": 63
+    }
+   ]
+  },
+  {
+   "K": 0,
+   "L": 26,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6tph_8af61feb81ba8034",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 60,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6lnb_8e80a1f4c7e9338d",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 20,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6sw9_a2f77b06603b6c7c",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 20,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6swc_a2f77b06603b6c7c",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 20,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6swd_a2f77b06603b6c7c",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 60,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6v4x_ab9db65181c65192",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 14,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6jjh_89b695737ee49993",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 14,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6jji_89b695737ee49993",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 10,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6koq_7027487d3f22ae8d",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 19,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6kle_7eaa6cc04e1ca770",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 19,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6klh_7eaa6cc04e1ca770",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 69,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6r7g_9aa4922c0827520c",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 25,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6k84_96feb99be4f814dd",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 42,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6yal_6ee814d114e29dd0",
+   "safe_active": false
+  },
+  {
+   "K": 4,
+   "L": 75,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6yam_70e42ab758cf4ec5",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 0,
+     "entity": "494c9e7bfc24981da79fc14bd62299d4b8fd3ca8b90c04207ad267fcf9e010a5",
+     "k": 0,
+     "n": 67
+    }
+   ]
+  },
+  {
+   "K": 0,
+   "L": 36,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6yan_5baab52bf5c55bea",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 44,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6szu_8073d944a057d35e",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 14,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6szv_4b362d45751dda12",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 14,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6t0n_4b362d45751dda12",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 44,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6t0r_8073d944a057d35e",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 44,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6t0s_2615722e48a22339",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 44,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6t0u_2615722e48a22339",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 34,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6t0w_3b79b1336eda8338",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 34,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6t2c_3b79b1336eda8338",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 44,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6tw1_8073d944a057d35e",
+   "safe_active": false
+  },
+  {
+   "K": 4,
+   "L": 75,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6y57_70e42ab758cf4ec5",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 1,
+     "entity": "494c9e7bfc24981da79fc14bd62299d4b8fd3ca8b90c04207ad267fcf9e010a5",
+     "k": 0,
+     "n": 68
+    },
+    {
+     "aid": 1,
+     "entity": "cc475a9b8a945a883c44e3a620f744e2ab42cccbf51640858b77c11c6d8c16f4",
+     "k": 1,
+     "n": 68
+    },
+    {
+     "aid": 1,
+     "entity": "d218848231feef5354e6ddb4c1bfb6a4c42dde76842487badcf52d0ee66853c8",
+     "k": 2,
+     "n": 68
+    }
+   ]
+  },
+  {
+   "K": 4,
+   "L": 76,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6tnu_87ca17862c634879",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 35,
+     "entity": "ce894a25215d0927d690893945d3cdc9ccb6e783fec35b77fd3c972b4af79450",
+     "k": 0,
+     "n": 65
+    },
+    {
+     "aid": 35,
+     "entity": "eb3b7b0c79383b6761703320f6c953b25376611e73aee9d0ec7ff2557a296b26",
+     "k": 1,
+     "n": 65
+    },
+    {
+     "aid": 35,
+     "entity": "31d63a9a546d495c93040d7a6c4504b297539c7ab8565481854eb9ce06bacbdf",
+     "k": 2,
+     "n": 65
+    },
+    {
+     "aid": 35,
+     "entity": "1913b0fe9a792a688968cce7f1ecde585a4d63b4ed086fca8768a43a85c32a8c",
+     "k": 3,
+     "n": 65
+    }
+   ]
+  },
+  {
+   "K": 0,
+   "L": 20,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "7bv2_fceb4c42c08f8032",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 35,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6lse_26375cd3640be67c",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 35,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6lsf_26375cd3640be67c",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 35,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6lsg_26375cd3640be67c",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 34,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6lsh_a55f9e27a00412cd",
+   "safe_active": false
+  },
+  {
+   "K": 1,
+   "L": 34,
+   "active_slots": 1,
+   "bare_active": true,
+   "key": "6vu1_685d9ff8a3ab6a38",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 0,
+     "entity": "adc5e0ee2c05f122192b1d21d988908aad3a7d468a901517a8fcd6701e165843",
+     "k": 0,
+     "n": 22
+    }
+   ]
+  },
+  {
+   "K": 0,
+   "L": 49,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6mxq_e5f6d6203a6eddd7",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 21,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6sqn_83a32135ca0469df",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 21,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6sqq_83a32135ca0469df",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 60,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6whi_3fdb268ac71ed2c3",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 18,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6yyt_de4cff9bb8e2b8ff",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 28,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6v9b_363e201669deb4c9",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 28,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6v9d_363e201669deb4c9",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 11,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6va1_8e988c0a393d68ea",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 11,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6va2_8e988c0a393d68ea",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 11,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6va3_8e988c0a393d68ea",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 11,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6va4_8e988c0a393d68ea",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 47,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6wpi_ce17a8e2a05d9192",
+   "safe_active": false
+  },
+  {
+   "K": 1,
+   "L": 21,
+   "active_slots": 1,
+   "bare_active": true,
+   "key": "6tqa_83233bc33dcece56",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 1,
+     "entity": "0542e904aa84e09d26051b1ec4c2c17be80467283d0a798da7c56f3d8a160b1b",
+     "k": 0,
+     "n": 15
+    }
+   ]
+  },
+  {
+   "K": 1,
+   "L": 19,
+   "active_slots": 1,
+   "bare_active": true,
+   "key": "6tqb_a7627df67040647a",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 1,
+     "entity": "193f3a4d2cecad23d21862f9bde85e7cc903ee65b6c79fecdff559dbde1b912b",
+     "k": 0,
+     "n": 13
+    }
+   ]
+  },
+  {
+   "K": 1,
+   "L": 21,
+   "active_slots": 1,
+   "bare_active": true,
+   "key": "6xwj_83233bc33dcece56",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 0,
+     "entity": "0542e904aa84e09d26051b1ec4c2c17be80467283d0a798da7c56f3d8a160b1b",
+     "k": 0,
+     "n": 13
+    }
+   ]
+  },
+  {
+   "K": 1,
+   "L": 19,
+   "active_slots": 1,
+   "bare_active": true,
+   "key": "6xww_a7627df67040647a",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 0,
+     "entity": "193f3a4d2cecad23d21862f9bde85e7cc903ee65b6c79fecdff559dbde1b912b",
+     "k": 0,
+     "n": 15
+    }
+   ]
+  },
+  {
+   "K": 1,
+   "L": 21,
+   "active_slots": 1,
+   "bare_active": true,
+   "key": "6xxa_83233bc33dcece56",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 0,
+     "entity": "0542e904aa84e09d26051b1ec4c2c17be80467283d0a798da7c56f3d8a160b1b",
+     "k": 0,
+     "n": 13
+    }
+   ]
+  },
+  {
+   "K": 1,
+   "L": 19,
+   "active_slots": 1,
+   "bare_active": true,
+   "key": "6xxb_a7627df67040647a",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 0,
+     "entity": "193f3a4d2cecad23d21862f9bde85e7cc903ee65b6c79fecdff559dbde1b912b",
+     "k": 0,
+     "n": 13
+    }
+   ]
+  },
+  {
+   "K": 4,
+   "L": 76,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6vwl_be8e5d61e8e8867f",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 28,
+     "entity": "06d3b3a475f29260f889a998b7d803fc3c493f018b4a9196bafe6e1d8dbad44f",
+     "k": 0,
+     "n": 64
+    },
+    {
+     "aid": 28,
+     "entity": "2f52d24ffa3cc4ddf79e74e27b6101d3cc0055ca2b09854d1c0bda3843fd7799",
+     "k": 1,
+     "n": 62
+    },
+    {
+     "aid": 28,
+     "entity": "6ba7a439cd64ee18cba1ef9c31298def30dc87f53e4ced327ac7c475c1c0d7be",
+     "k": 2,
+     "n": 63
+    },
+    {
+     "aid": 28,
+     "entity": "0f0085ec47b2d24fc03ff16782af141b82d5f0aaa80eac71038554c66e9a15e0",
+     "k": 3,
+     "n": 63
+    }
+   ]
+  },
+  {
+   "K": 4,
+   "L": 76,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6vwm_be8e5d61e8e8867f",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 1,
+     "entity": "6ba7a439cd64ee18cba1ef9c31298def30dc87f53e4ced327ac7c475c1c0d7be",
+     "k": 0,
+     "n": 62
+    },
+    {
+     "aid": 1,
+     "entity": "0f0085ec47b2d24fc03ff16782af141b82d5f0aaa80eac71038554c66e9a15e0",
+     "k": 1,
+     "n": 62
+    }
+   ]
+  },
+  {
+   "K": 4,
+   "L": 76,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6vwn_8f304d38480c65a1",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 1,
+     "entity": "06d3b3a475f29260f889a998b7d803fc3c493f018b4a9196bafe6e1d8dbad44f",
+     "k": 0,
+     "n": 67
+    },
+    {
+     "aid": 1,
+     "entity": "2f52d24ffa3cc4ddf79e74e27b6101d3cc0055ca2b09854d1c0bda3843fd7799",
+     "k": 1,
+     "n": 65
+    },
+    {
+     "aid": 1,
+     "entity": "6ba7a439cd64ee18cba1ef9c31298def30dc87f53e4ced327ac7c475c1c0d7be",
+     "k": 2,
+     "n": 66
+    },
+    {
+     "aid": 1,
+     "entity": "0f0085ec47b2d24fc03ff16782af141b82d5f0aaa80eac71038554c66e9a15e0",
+     "k": 3,
+     "n": 66
+    }
+   ]
+  },
+  {
+   "K": 0,
+   "L": 31,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "7bzf_b25fec2c9029cb7d",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 29,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "7c2k_a688b2fdb1a644fb",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 10,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6upz_5a95ddc5ca96da0b",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 10,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6uq0_5a95ddc5ca96da0b",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 12,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6uq1_7f7d3e8d4764d4bf",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 11,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6uq3_0419a8231d58a6d9",
+   "safe_active": false
+  },
+  {
+   "K": 1,
+   "L": 52,
+   "active_slots": 1,
+   "bare_active": true,
+   "key": "6vrb_ba209a15590e956a",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 0,
+     "entity": "ced25b408c5d28185f7ad99edae714c97ffb3f6b5649bd5074b8113463902fa3",
+     "k": 0,
+     "n": 46
+    }
+   ]
+  },
+  {
+   "K": 1,
+   "L": 60,
+   "active_slots": 1,
+   "bare_active": true,
+   "key": "6vrc_57a0d90f1ed67d35",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 1,
+     "entity": "ced25b408c5d28185f7ad99edae714c97ffb3f6b5649bd5074b8113463902fa3",
+     "k": 0,
+     "n": 49
+    }
+   ]
+  },
+  {
+   "K": 0,
+   "L": 15,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6l5n_279e577ecb15dd41",
+   "safe_active": false
+  },
+  {
+   "K": 4,
+   "L": 76,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6of6_efc4a8a5c5413939",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 22,
+     "entity": "87ca17862c63487980fabcc3cf2501f38c4c74d75c381fc4e4ba29683c0d026b",
+     "k": 0,
+     "n": 61
+    }
+   ]
+  },
+  {
+   "K": 4,
+   "L": 77,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6oj2_cc475a9b8a945a88",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 21,
+     "entity": "d38b930615772f52a1e3c9ab422d8bc3feeb651c3aba057e9a098481f7bcc950",
+     "k": 0,
+     "n": 69
+    },
+    {
+     "aid": 21,
+     "entity": "70e42ab758cf4ec5e58036c9455bfcc1bdba69d5dfe8e0c7f92a31ff3aa8fd4a",
+     "k": 1,
+     "n": 67
+    }
+   ]
+  },
+  {
+   "K": 4,
+   "L": 77,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6ope_cc475a9b8a945a88",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 21,
+     "entity": "d38b930615772f52a1e3c9ab422d8bc3feeb651c3aba057e9a098481f7bcc950",
+     "k": 0,
+     "n": 70
+    },
+    {
+     "aid": 21,
+     "entity": "70e42ab758cf4ec5e58036c9455bfcc1bdba69d5dfe8e0c7f92a31ff3aa8fd4a",
+     "k": 1,
+     "n": 69
+    },
+    {
+     "aid": 21,
+     "entity": "1a7566dc058c59bd52d040a866358d808841c52a29364dbfda289af6e112da48",
+     "k": 2,
+     "n": 66
+    },
+    {
+     "aid": 21,
+     "entity": "2f52d24ffa3cc4ddf79e74e27b6101d3cc0055ca2b09854d1c0bda3843fd7799",
+     "k": 3,
+     "n": 67
+    }
+   ]
+  },
+  {
+   "K": 4,
+   "L": 77,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6ord_cc475a9b8a945a88",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 21,
+     "entity": "2f52d24ffa3cc4ddf79e74e27b6101d3cc0055ca2b09854d1c0bda3843fd7799",
+     "k": 0,
+     "n": 66
+    }
+   ]
+  },
+  {
+   "K": 0,
+   "L": 33,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6vuh_74587d4e5f92cb8e",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 33,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6vui_74587d4e5f92cb8e",
+   "safe_active": false
+  },
+  {
+   "K": 4,
+   "L": 77,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6waz_d93321467b1fd16b",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 3,
+     "entity": "1913b0fe9a792a688968cce7f1ecde585a4d63b4ed086fca8768a43a85c32a8c",
+     "k": 0,
+     "n": 61
+    },
+    {
+     "aid": 3,
+     "entity": "2af42dfab28438539d9cfeb851d53541bc11fdbc2ee87e1b5d97db4f5d1bdf5d",
+     "k": 1,
+     "n": 61
+    }
+   ]
+  },
+  {
+   "K": 4,
+   "L": 79,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6wb0_4a185f7e461dd1dc",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 3,
+     "entity": "8f304d38480c65a1254057127092e2f589f114c63a6df70f7c36c6f95255ecad",
+     "k": 0,
+     "n": 65
+    },
+    {
+     "aid": 3,
+     "entity": "1913b0fe9a792a688968cce7f1ecde585a4d63b4ed086fca8768a43a85c32a8c",
+     "k": 1,
+     "n": 67
+    },
+    {
+     "aid": 3,
+     "entity": "06d3b3a475f29260f889a998b7d803fc3c493f018b4a9196bafe6e1d8dbad44f",
+     "k": 2,
+     "n": 67
+    }
+   ]
+  },
+  {
+   "K": 4,
+   "L": 79,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6wb1_4a185f7e461dd1dc",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 1,
+     "entity": "06d3b3a475f29260f889a998b7d803fc3c493f018b4a9196bafe6e1d8dbad44f",
+     "k": 0,
+     "n": 58
+    }
+   ]
+  },
+  {
+   "K": 4,
+   "L": 79,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6wb2_4a185f7e461dd1dc",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 1,
+     "entity": "8f304d38480c65a1254057127092e2f589f114c63a6df70f7c36c6f95255ecad",
+     "k": 0,
+     "n": 63
+    },
+    {
+     "aid": 1,
+     "entity": "1913b0fe9a792a688968cce7f1ecde585a4d63b4ed086fca8768a43a85c32a8c",
+     "k": 1,
+     "n": 65
+    },
+    {
+     "aid": 1,
+     "entity": "2af42dfab28438539d9cfeb851d53541bc11fdbc2ee87e1b5d97db4f5d1bdf5d",
+     "k": 2,
+     "n": 65
+    }
+   ]
+  },
+  {
+   "K": 4,
+   "L": 77,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6wnw_cc475a9b8a945a88",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 54,
+     "entity": "d38b930615772f52a1e3c9ab422d8bc3feeb651c3aba057e9a098481f7bcc950",
+     "k": 0,
+     "n": 70
+    },
+    {
+     "aid": 54,
+     "entity": "2f52d24ffa3cc4ddf79e74e27b6101d3cc0055ca2b09854d1c0bda3843fd7799",
+     "k": 1,
+     "n": 67
+    }
+   ]
+  },
+  {
+   "K": 0,
+   "L": 78,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6x5m_cebad5a67b6fbee0",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 32,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6vff_ba043ce9b0cc6b67",
+   "safe_active": false
+  },
+  {
+   "K": 4,
+   "L": 77,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6wd0_cc475a9b8a945a88",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 54,
+     "entity": "d38b930615772f52a1e3c9ab422d8bc3feeb651c3aba057e9a098481f7bcc950",
+     "k": 0,
+     "n": 63
+    },
+    {
+     "aid": 54,
+     "entity": "70e42ab758cf4ec5e58036c9455bfcc1bdba69d5dfe8e0c7f92a31ff3aa8fd4a",
+     "k": 1,
+     "n": 63
+    },
+    {
+     "aid": 54,
+     "entity": "1a7566dc058c59bd52d040a866358d808841c52a29364dbfda289af6e112da48",
+     "k": 2,
+     "n": 61
+    },
+    {
+     "aid": 54,
+     "entity": "2f52d24ffa3cc4ddf79e74e27b6101d3cc0055ca2b09854d1c0bda3843fd7799",
+     "k": 3,
+     "n": 61
+    }
+   ]
+  },
+  {
+   "K": 4,
+   "L": 77,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6wd1_cc475a9b8a945a88",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 54,
+     "entity": "d38b930615772f52a1e3c9ab422d8bc3feeb651c3aba057e9a098481f7bcc950",
+     "k": 0,
+     "n": 66
+    },
+    {
+     "aid": 54,
+     "entity": "70e42ab758cf4ec5e58036c9455bfcc1bdba69d5dfe8e0c7f92a31ff3aa8fd4a",
+     "k": 1,
+     "n": 65
+    },
+    {
+     "aid": 54,
+     "entity": "1a7566dc058c59bd52d040a866358d808841c52a29364dbfda289af6e112da48",
+     "k": 2,
+     "n": 63
+    }
+   ]
+  },
+  {
+   "K": 4,
+   "L": 77,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6wdb_cc475a9b8a945a88",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 54,
+     "entity": "70e42ab758cf4ec5e58036c9455bfcc1bdba69d5dfe8e0c7f92a31ff3aa8fd4a",
+     "k": 0,
+     "n": 65
+    },
+    {
+     "aid": 54,
+     "entity": "2f52d24ffa3cc4ddf79e74e27b6101d3cc0055ca2b09854d1c0bda3843fd7799",
+     "k": 1,
+     "n": 63
+    }
+   ]
+  },
+  {
+   "K": 4,
+   "L": 77,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6wdc_cc475a9b8a945a88",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 54,
+     "entity": "1a7566dc058c59bd52d040a866358d808841c52a29364dbfda289af6e112da48",
+     "k": 0,
+     "n": 67
+    },
+    {
+     "aid": 54,
+     "entity": "2f52d24ffa3cc4ddf79e74e27b6101d3cc0055ca2b09854d1c0bda3843fd7799",
+     "k": 1,
+     "n": 68
+    }
+   ]
+  },
+  {
+   "K": 4,
+   "L": 77,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6wdd_cc475a9b8a945a88",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 54,
+     "entity": "70e42ab758cf4ec5e58036c9455bfcc1bdba69d5dfe8e0c7f92a31ff3aa8fd4a",
+     "k": 0,
+     "n": 60
+    },
+    {
+     "aid": 54,
+     "entity": "1a7566dc058c59bd52d040a866358d808841c52a29364dbfda289af6e112da48",
+     "k": 1,
+     "n": 60
+    }
+   ]
+  },
+  {
+   "K": 4,
+   "L": 77,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6wde_cc475a9b8a945a88",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 55,
+     "entity": "d38b930615772f52a1e3c9ab422d8bc3feeb651c3aba057e9a098481f7bcc950",
+     "k": 0,
+     "n": 69
+    },
+    {
+     "aid": 55,
+     "entity": "70e42ab758cf4ec5e58036c9455bfcc1bdba69d5dfe8e0c7f92a31ff3aa8fd4a",
+     "k": 1,
+     "n": 68
+    },
+    {
+     "aid": 55,
+     "entity": "1a7566dc058c59bd52d040a866358d808841c52a29364dbfda289af6e112da48",
+     "k": 2,
+     "n": 67
+    }
+   ]
+  },
+  {
+   "K": 4,
+   "L": 76,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6wdf_8f304d38480c65a1",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 56,
+     "entity": "2f52d24ffa3cc4ddf79e74e27b6101d3cc0055ca2b09854d1c0bda3843fd7799",
+     "k": 0,
+     "n": 61
+    }
+   ]
+  },
+  {
+   "K": 4,
+   "L": 76,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6wdg_8f304d38480c65a1",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 56,
+     "entity": "06d3b3a475f29260f889a998b7d803fc3c493f018b4a9196bafe6e1d8dbad44f",
+     "k": 0,
+     "n": 65
+    },
+    {
+     "aid": 56,
+     "entity": "2f52d24ffa3cc4ddf79e74e27b6101d3cc0055ca2b09854d1c0bda3843fd7799",
+     "k": 1,
+     "n": 63
+    },
+    {
+     "aid": 56,
+     "entity": "6ba7a439cd64ee18cba1ef9c31298def30dc87f53e4ced327ac7c475c1c0d7be",
+     "k": 2,
+     "n": 65
+    },
+    {
+     "aid": 56,
+     "entity": "0f0085ec47b2d24fc03ff16782af141b82d5f0aaa80eac71038554c66e9a15e0",
+     "k": 3,
+     "n": 64
+    }
+   ]
+  },
+  {
+   "K": 4,
+   "L": 77,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6wdh_cc475a9b8a945a88",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 54,
+     "entity": "d38b930615772f52a1e3c9ab422d8bc3feeb651c3aba057e9a098481f7bcc950",
+     "k": 0,
+     "n": 62
+    },
+    {
+     "aid": 54,
+     "entity": "70e42ab758cf4ec5e58036c9455bfcc1bdba69d5dfe8e0c7f92a31ff3aa8fd4a",
+     "k": 1,
+     "n": 61
+    }
+   ]
+  },
+  {
+   "K": 4,
+   "L": 77,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6wdi_cc475a9b8a945a88",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 54,
+     "entity": "d38b930615772f52a1e3c9ab422d8bc3feeb651c3aba057e9a098481f7bcc950",
+     "k": 0,
+     "n": 61
+    },
+    {
+     "aid": 54,
+     "entity": "70e42ab758cf4ec5e58036c9455bfcc1bdba69d5dfe8e0c7f92a31ff3aa8fd4a",
+     "k": 1,
+     "n": 61
+    },
+    {
+     "aid": 54,
+     "entity": "1a7566dc058c59bd52d040a866358d808841c52a29364dbfda289af6e112da48",
+     "k": 2,
+     "n": 59
+    },
+    {
+     "aid": 54,
+     "entity": "2f52d24ffa3cc4ddf79e74e27b6101d3cc0055ca2b09854d1c0bda3843fd7799",
+     "k": 3,
+     "n": 60
+    }
+   ]
+  },
+  {
+   "K": 4,
+   "L": 77,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6wdj_cc475a9b8a945a88",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 54,
+     "entity": "70e42ab758cf4ec5e58036c9455bfcc1bdba69d5dfe8e0c7f92a31ff3aa8fd4a",
+     "k": 0,
+     "n": 65
+    },
+    {
+     "aid": 54,
+     "entity": "1a7566dc058c59bd52d040a866358d808841c52a29364dbfda289af6e112da48",
+     "k": 1,
+     "n": 63
+    },
+    {
+     "aid": 54,
+     "entity": "2f52d24ffa3cc4ddf79e74e27b6101d3cc0055ca2b09854d1c0bda3843fd7799",
+     "k": 2,
+     "n": 64
+    }
+   ]
+  },
+  {
+   "K": 4,
+   "L": 77,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6wdl_cc475a9b8a945a88",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 55,
+     "entity": "70e42ab758cf4ec5e58036c9455bfcc1bdba69d5dfe8e0c7f92a31ff3aa8fd4a",
+     "k": 0,
+     "n": 67
+    }
+   ]
+  },
+  {
+   "K": 4,
+   "L": 77,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6wdm_cc475a9b8a945a88",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 55,
+     "entity": "d38b930615772f52a1e3c9ab422d8bc3feeb651c3aba057e9a098481f7bcc950",
+     "k": 0,
+     "n": 64
+    },
+    {
+     "aid": 55,
+     "entity": "70e42ab758cf4ec5e58036c9455bfcc1bdba69d5dfe8e0c7f92a31ff3aa8fd4a",
+     "k": 1,
+     "n": 64
+    },
+    {
+     "aid": 55,
+     "entity": "2f52d24ffa3cc4ddf79e74e27b6101d3cc0055ca2b09854d1c0bda3843fd7799",
+     "k": 2,
+     "n": 62
+    }
+   ]
+  },
+  {
+   "K": 0,
+   "L": 78,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6x5n_cebad5a67b6fbee0",
+   "safe_active": false
+  },
+  {
+   "K": 4,
+   "L": 77,
+   "active_slots": 4,
+   "bare_active": true,
+   "key": "6y69_ad7f18d7611822a9",
+   "safe_active": true,
+   "train_dropped": [],
+   "train_kept": [
+    {
+     "aid": 52,
+     "entity": "5be18f57fa79fbf485f3ed750efb3ca5876f6a9b623c96f0b32f68fd4ffac282",
+     "k": 0,
+     "n": 65
+    },
+    {
+     "aid": 52,
+     "entity": "d38b930615772f52a1e3c9ab422d8bc3feeb651c3aba057e9a098481f7bcc950",
+     "k": 1,
+     "n": 64
+    }
+   ]
+  },
+  {
+   "K": 0,
+   "L": 51,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6s6b_152133e6e4005111",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 46,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6s8b_854f0c27ac6e2fc7",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 50,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6s8e_cd2c0cc9684b293a",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 46,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6s91_854f0c27ac6e2fc7",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 46,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6sh8_854f0c27ac6e2fc7",
+   "safe_active": false
+  },
+  {
+   "K": 0,
+   "L": 46,
+   "active_slots": 0,
+   "bare_active": false,
+   "key": "6shb_854f0c27ac6e2fc7",
+   "safe_active": false
+  }
+ ],
+ "high_id": 0,
+ "max_abs_delta_outside_rna_support": 0.0,
+ "pass_all": true,
+ "policy": {
+  "fixture_uncalibrated": true,
+  "max_k": 4,
+  "production_enabled": false,
+  "source": "seqonly",
+  "tau": 0.25,
+  "track": "V1-0630 engineering"
+ },
+ "reader_errors": 0,
+ "reader_sha256": [
+  "59178ab9411d9820bd9f83135b7c00941bf94b1460b8bcadbce4c99dad4e5226",
+  "55e1f54b213a85c4a16de17bd7af8cae2738420e2fbb477d8c8709719cb85e36"
+ ],
+ "rejected_slots_exposed": 0,
+ "sample": "one unique entity per PDB, first 8 before 2020 + first 120 from 2020 onward, manifest order, 10..96 nt",
+ "scope": "Read-only train entities, synthetic untrained host/representative token arrays and three non-RNA padding tokens. No live model, no performance claim.",
+ "structure_from_pass1": 0
+}

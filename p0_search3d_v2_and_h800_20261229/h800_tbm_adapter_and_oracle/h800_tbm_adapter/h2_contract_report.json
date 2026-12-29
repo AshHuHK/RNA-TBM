@@ -1,0 +1,126 @@
+{
+ "branches": {
+  "108": {
+   "cap_stress_pass": null,
+   "columns": 108,
+   "frozen_host_sha256": "12947b7f3618f4baa1722cfdaea753512d2b4d8f531322ba62e42453694aaac5",
+   "inactive_checks_per_step": 7,
+   "insertion": "Pre-MSA, init_zero_u=True",
+   "step0_bitwise": true,
+   "steps": [
+    {
+     "max_abs_off_support": 0.0,
+     "max_inner_gradient": 0.0,
+     "projection_gradient": 0.0712505578994751,
+     "relative_rms": [
+      0.0,
+      0.0
+     ],
+     "step": 1,
+     "support_pairs": 85,
+     "total_nonzero": 1
+    },
+    {
+     "max_abs_off_support": 0.0,
+     "max_inner_gradient": 0.00046573803410865366,
+     "projection_gradient": 0.07063685357570648,
+     "relative_rms": [
+      0.003755629761144519,
+      0.0037640545051544905
+     ],
+     "step": 2,
+     "support_pairs": 85,
+     "total_nonzero": 9
+    }
+   ],
+   "trainable_synthetic_params": 31872
+  },
+  "111": {
+   "cap_stress_pass": true,
+   "columns": 111,
+   "frozen_host_sha256": "12947b7f3618f4baa1722cfdaea753512d2b4d8f531322ba62e42453694aaac5",
+   "inactive_checks_per_step": 7,
+   "insertion": "last-cycle Post-MSA",
+   "step0_bitwise": true,
+   "steps": [
+    {
+     "max_abs_off_support": 0.0,
+     "max_inner_gradient": 0.0,
+     "projection_gradient": 0.048428818583488464,
+     "relative_rms": [
+      0.0,
+      0.0
+     ],
+     "step": 1,
+     "support_pairs": 85,
+     "total_nonzero": 1
+    },
+    {
+     "max_abs_off_support": 0.0,
+     "max_inner_gradient": 0.0005161124863661826,
+     "projection_gradient": 0.04832486808300018,
+     "relative_rms": [
+      0.0017019201768562198,
+      0.001660769572481513
+     ],
+     "step": 2,
+     "support_pairs": 85,
+     "total_nonzero": 4
+    }
+   ],
+   "trainable_synthetic_params": 15301
+  }
+ },
+ "ddp": {
+  "backend": "CPU ProcessGroupGloo, loopback, one worker per rank",
+  "both_empty_no_step": true,
+  "evidence": [
+   {
+    "fingerprints": [
+     "d322aa0f12093b0f7b2cff9b1106a5cdfb312b5978e6b02856bd555e641e9df6",
+     "6b0a7e6f4478153addd350225e992bd4f096a9e2ecc6162d330b4bff5566a7da",
+     "d0fef5c97dd5f405d2fc485a4249087de7ec73fc38b62d0b056aa4812a566b90"
+    ],
+    "grad_sha": "16687c692805e0749c8a5e9d495007804cdc80cfcee3779f2f116a7174e83a4d",
+    "gradient": 0.047467850148677826,
+    "kind": "111"
+   },
+   {
+    "fingerprints": [
+     "6b6a0f94c9dbd9f1355171ef998df84e4b3413ee1fc98aa81c6c05b97ee06fbd",
+     "4a544893f9b34db4d159a64116e88e28a94da50ec01515582a3b131eba20ade1",
+     "e19d2ec816346e2ba69cb52e86e94e98d6513897c9ba9cdea48176f4ad86fd32"
+    ],
+    "grad_sha": "ac5d7c6e1d38ee4ec2e74c3637267b9cdc3558e94dbf717b7cea8daa658f1e74",
+    "gradient": 0.07012437283992767,
+    "kind": "108"
+   }
+  ],
+  "identical_to_single_active_gradient": true,
+  "one_empty_synced": true,
+  "world_size": 2
+ },
+ "device": "NVIDIA GeForce RTX 4090",
+ "frame_107": {
+  "fixed_changes": 0,
+  "isolated_variant_sha256": "1fc3fd926fffa961a016f10dce793b1ec7db4551c3317e3b8464947c4c2d64dd",
+  "only_zeroed": [
+   [
+    0,
+    38
+   ],
+   [
+    104,
+    106
+   ]
+  ],
+  "original_changes": 13,
+  "same_mask": true
+ },
+ "passed": true,
+ "peak_allocated_bytes": 19237376,
+ "peak_reserved_bytes": 25165824,
+ "scope": "synthetic host and tensors, exact reader code except isolated Bridge frame control; no training weights",
+ "torch": "2.4.0",
+ "visible_device": "1"
+}

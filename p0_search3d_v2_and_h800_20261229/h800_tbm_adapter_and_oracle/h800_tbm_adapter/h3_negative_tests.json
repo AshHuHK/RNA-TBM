@@ -1,0 +1,334 @@
+{
+ "build_id": "f7dfffe72180a504ae73164f2cd6c0f4c8e6d47624f61a49132d83af9374af95",
+ "failures": 0,
+ "fixture_uncalibrated": true,
+ "n": 65,
+ "n_passed": 65,
+ "tests": [
+  {
+   "case": "cutoff exact Q-60 leap day",
+   "observed": null,
+   "passed": true
+  },
+  {
+   "case": "release Q-59",
+   "observed": null,
+   "passed": true
+  },
+  {
+   "case": "revision alone Q-59",
+   "observed": null,
+   "passed": true
+  },
+  {
+   "case": "revision before release",
+   "observed": null,
+   "passed": true
+  },
+  {
+   "case": "global cap",
+   "observed": null,
+   "passed": true
+  },
+  {
+   "case": "malformed leap day",
+   "observed": "day is out of range for month",
+   "passed": true
+  },
+  {
+   "case": "self PDB trim and case",
+   "observed": null,
+   "passed": true
+  },
+  {
+   "case": "length lower violation",
+   "observed": null,
+   "passed": true
+  },
+  {
+   "case": "length upper violation",
+   "observed": null,
+   "passed": true
+  },
+  {
+   "case": "banned",
+   "observed": "excluded",
+   "passed": true
+  },
+  {
+   "case": "schemeI_rd",
+   "observed": "excluded",
+   "passed": true
+  },
+  {
+   "case": "late_rev",
+   "observed": "excluded",
+   "passed": true
+  },
+  {
+   "case": "allowed=1",
+   "observed": "allowlist",
+   "passed": true
+  },
+  {
+   "case": "allowed='True'",
+   "observed": "allowlist",
+   "passed": true
+  },
+  {
+   "case": "allowed=False",
+   "observed": "allowlist",
+   "passed": true
+  },
+  {
+   "case": "allowed=None",
+   "observed": "allowlist",
+   "passed": true
+  },
+  {
+   "case": "tampered genuine snapshot",
+   "observed": "snapshot",
+   "passed": true
+  },
+  {
+   "case": "19/20 exact boundary",
+   "observed": null,
+   "passed": true
+  },
+  {
+   "case": "20/21 exceeds",
+   "observed": null,
+   "passed": true
+  },
+  {
+   "case": "same sequence excluded even with gaps",
+   "observed": null,
+   "passed": true
+  },
+  {
+   "case": "alignment less than two",
+   "observed": null,
+   "passed": true
+  },
+  {
+   "case": "boolean integer refused",
+   "observed": null,
+   "passed": true
+  },
+  {
+   "case": "prefix collision",
+   "observed": "prefix_collision",
+   "passed": true
+  },
+  {
+   "case": "threshold equality",
+   "observed": "pass",
+   "passed": true
+  },
+  {
+   "case": "one ULP below despite printed 0.25",
+   "observed": "score",
+   "passed": true
+  },
+  {
+   "case": "nonfinite score",
+   "observed": "score",
+   "passed": true
+  },
+  {
+   "case": "all N never credited",
+   "observed": "no_independent_support",
+   "passed": true
+  },
+  {
+   "case": "missing RiNALMo",
+   "observed": "missing_rinalmo_uncalibrated",
+   "passed": true
+  },
+  {
+   "case": "equal seq into std",
+   "observed": "not_std",
+   "passed": true
+  },
+  {
+   "case": "short template alignment",
+   "observed": "template_coverage",
+   "passed": true
+  },
+  {
+   "case": "3 direct anchors minimum",
+   "observed": "few_direct",
+   "passed": true
+  },
+  {
+   "case": "CM boundary independent support",
+   "observed": "pass",
+   "passed": true
+  },
+  {
+   "case": "Rfam unverified",
+   "observed": "no_independent_support",
+   "passed": true
+  },
+  {
+   "case": "Rfam wrong family",
+   "observed": "no_independent_support",
+   "passed": true
+  },
+  {
+   "case": "Rfam bad E",
+   "observed": "no_independent_support",
+   "passed": true
+  },
+  {
+   "case": "Rfam one short domain",
+   "observed": "no_independent_support",
+   "passed": true
+  },
+  {
+   "case": "Rfam negative E",
+   "observed": "no_independent_support",
+   "passed": true
+  },
+  {
+   "case": "CM cannot relax coverage",
+   "observed": "query_coverage",
+   "passed": true
+  },
+  {
+   "case": "CM cannot relax t3",
+   "observed": "score",
+   "passed": true
+  },
+  {
+   "case": "structure source disguised as seqonly",
+   "observed": "source",
+   "passed": true
+  },
+  {
+   "case": "structural sidecar",
+   "observed": "source",
+   "passed": true
+  },
+  {
+   "case": "nonmonotone",
+   "observed": "mapping order",
+   "passed": true
+  },
+  {
+   "case": "out_of_bounds",
+   "observed": "mapping order",
+   "passed": true
+  },
+  {
+   "case": "duplicate_index",
+   "observed": "mapping order",
+   "passed": true
+  },
+  {
+   "case": "negative T index below -1",
+   "observed": "mapping type",
+   "passed": true
+  },
+  {
+   "case": "high_id in training",
+   "observed": "mixed_tier",
+   "passed": true
+  },
+  {
+   "case": "train include_high misuse",
+   "observed": "high_id templates are strictly forbidden during training!",
+   "passed": true
+  },
+  {
+   "case": "corrupt shape",
+   "observed": "dtype_shape coords",
+   "passed": true
+  },
+  {
+   "case": "K>0 NPZ absent",
+   "observed": "content_digest",
+   "passed": true
+  },
+  {
+   "case": "K>0 NPZ corrupt",
+   "observed": "content_digest",
+   "passed": true
+  },
+  {
+   "case": "ledger mutated",
+   "observed": "ledger digest",
+   "passed": true
+  },
+  {
+   "case": "empty key no NPZ",
+   "observed": null,
+   "passed": true
+  },
+  {
+   "case": "K=0 provider skip",
+   "observed": null,
+   "passed": true
+  },
+  {
+   "case": "valid three-point control",
+   "observed": null,
+   "passed": true
+  },
+  {
+   "case": "PDB same key, different date",
+   "observed": "query binding",
+   "passed": true
+  },
+  {
+   "case": "stale blocks",
+   "observed": "stale_input",
+   "passed": true
+  },
+  {
+   "case": "post-crop only 2",
+   "observed": null,
+   "passed": true
+  },
+  {
+   "case": "ambiguous multi-token duplicate C1",
+   "observed": null,
+   "passed": true
+  },
+  {
+   "case": "single-token missing C1 fallback removed",
+   "observed": null,
+   "passed": true
+  },
+  {
+   "case": "all occluded empty",
+   "observed": null,
+   "passed": true
+  },
+  {
+   "case": "two after stochastic occlusion",
+   "observed": 0,
+   "passed": true
+  },
+  {
+   "case": "empty RNA rank",
+   "observed": null,
+   "passed": true
+  },
+  {
+   "case": "no protein/cross-chain residue",
+   "observed": null,
+   "passed": true
+  },
+  {
+   "case": "DDP one empty rank synchronized",
+   "observed": null,
+   "passed": true
+  },
+  {
+   "case": "DDP both empty no step",
+   "observed": null,
+   "passed": true
+  }
+ ]
+}
